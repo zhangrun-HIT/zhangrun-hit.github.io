@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>部署记录 · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="1ac639e4daa1bf6a0364" data-note-title="部署记录"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details ><summary>工程手册</summary><ul><li><details ><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details ><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details ><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details open><summary>松延动力</summary><ul><li><details open><summary>张润</summary><ul><li><details open><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details open><summary><a aria-current="page" href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details ><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details ><summary>项目</summary><ul><li><details ><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details ><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details ><summary>VLN视觉语言导航</summary><ul><li><details ><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details ><summary>资料</summary><ul><li><details ><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details ><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>松延动力</span><span>张润</span><span>视觉语言导航</span></nav>
+<div class="article-title"><h1>部署记录</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><h1 id="1119">11/19</h1>
+<pre><code class="language-Bash"># 创建容器
+docker create -it --init \
+  --name noetix-e1-sim \
+  --gpus all --shm-size=2g \
+  --network host --hostname "$(hostname)" \
+  -e ACCEPT_EULA=Y -e DISPLAY="$DISPLAY" \
+  -e XAUTHORITY=/tmp/host-xauthority \
+  --mount type=bind,source=/tmp/.X11-unix,target=/tmp/.X11-unix,readonly \
+  --mount "type=bind,source=${XAUTHORITY:-$HOME/.Xauthority},target=/tmp/host-xauthority,readonly" \
+  --mount type=bind,source=/home/zhangrun/code,target=/workspace/code \
+  --mount type=bind,source=/home/zhangrun/Noetix,target=/workspace/Noetix \
+  --mount type=bind,source=/home/zhangrun/Noetix/TRAIN_E1Lab,target=/workspace/e1 \
+  --mount type=volume,source=noetix-e1-kit-cache,target=/isaac-sim/kit/cache \
+  --mount type=volume,source=noetix-e1-ov-cache,target=/root/.cache/ov \
+  --workdir /workspace/e1 \
+  noetix-isaaclab:e1-train bash
+  
+  # 启动容器
+  docker start -ai noetix-e1-sim
+  
+</code></pre>
+<pre><code class="language-Python">
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/27/272380ba47376dd84af62fad4a90056328c643e0886ccb0e5f21bd0c1cb049c5.png" alt="这是一份11月19日的部署工作相关截图，呈现了某3D场景编辑软件的操作界面。界面上方的双视图窗口同步展示了虚拟办公前台场景，左侧视图可见带棕格纹的白地砖、引导红绳与白色虚拟人物，右侧视图呈现场景内的黑色沙发、墙面标牌、落地窗与盆栽布置。界面右侧与下方分布着各类参数设置面板，可对渲染、场景属性等内容进行配置，直观呈现了本次部署对应的虚拟空间搭建效果。" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/a2/a2250c57a5f50f69330f110735e5b8d5e166337d713733a949de91d41657ec33.png" alt="这是一张深色终端命令行界面的截图，整体背景为深紫色，界面顶部显示当前登录的用户与主机标识。界面中大量滚动输出浮点数值、数组类运行数据、参数配置信息，最底部的高亮行清晰显示“Navigation starting”字样，标注导航进程已启动，和后续两段步行导航视频的部署场景相呼应，是本次导航部署记录里运行阶段的状态输出画面。" loading="lazy" decoding="async"></p>
+<p><a href="https://feishu.cn/file/NvysbL8IzoJ0pmxLszHcdZfLnmw">稍向右转，走到前台旁的空地.mp4</a><br>
+<a href="https://feishu.cn/file/QtlRbwTpHoQYxtxmA91cIU3xnEc">沿前台走向玻璃门旁的盆栽.mp4</a><br>
+<a href="https://feishu.cn/file/BtpLbtFj4o7HwXxfrxccEcRlnIg">原地转身 180°，走到前台前停下.mp4</a></p>
+<h1 id="1120">11/20</h1>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/1a/1a26bb4e4655c1f889a99a7aab3aebdf76e1ce5441a5ab0dcf03196f3737f3de.png" alt="这是一张Isaac Sim仿真环境的办公室地面层俯视布局图，对应11月20日的部署记录内容，整体采用坐标系标注布局尺寸。图中上方是完整的办公室地面层俯视总图，标注有前台区、等候区、办公工位区、沙发等候区等功能区域；下方是前台和门厅的放大局部视图，清晰呈现环形前台的周边布局。右下角设置图例，分别用不同颜色标识墙/门窗楼梯、桌柜、接待台、沙发、盆栽、排队栏杆等元素，图中注明该几何图形仅用于查看布局，仅进行非写实绘制。" loading="lazy" decoding="async"></p>
+<p>和游戏手柄蓝牙连接成功，并读出数据</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/34/344a1e03b4649a024a4a591e7aca7cecf3cbfe96f56264dc355f8fcad4be7f76.jpg" alt="这是一款主题风格为机甲科技风的游戏手柄，主体以白色为基底，搭配灰色线条与青绿色的装饰元素。手柄顶部设有四个功能按键，右上方依次排布着Y、X、B、A四颗动作按键，左右各配置一枚灰色的操纵摇杆，左侧摇杆旁设有一个带有反光质感的圆形银色特殊按键。手柄左侧握把处印有字符“S-01”，右侧握把印有方形图案标识，整体外观充满科技感，对应文档中“和游戏手柄蓝牙连接成功，并读出数据”的相关部署记录内容。" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/93/938e0333fef9b93f692ca60aa8570bfbf5df6bedf796620bcdccb61668d59cc3.jpg" alt="这张图片展示的是一款浅灰色游戏手柄的背面，手柄两侧握持区域带有防滑纹理，顶端左右两侧为银色的握柄装饰。手柄背部中央贴有黑色的信息标签，标注了品牌标识、型号、参数等内容，还附带一枚用于扫码连接的二维码，标签下方对称分布着标注有M2、M1的两个自定义功能背键，中部还设有两枚功能按键，对应部署记录里“和游戏手柄蓝牙连接成功，并读出数据”的相关验证环节。" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/3d/3dcd846b7e8362e8e2d3b8e549fabe75554762180927927e6c52c7346d478d92.jpg" alt="这是一张设备局部实拍图，对应11月20日“游戏手柄蓝牙连接成功并读出数据”的部署记录内容。画面主体是一台外壳带有白底色斑点与橙红色泼溅涂装的设备，上部设有密集圆孔的出声孔，中部外露的接口区插接有多根线材，接口区下方贴有醒目的黄色标签，标注有“已升级固件”的字样，下方面板配有一枚电源按键和两枚红色功能按钮，直观呈现出完成固件升级后、接线调试读取数据的工作状态。" loading="lazy" decoding="async"></p>
+<p><img src="https://feishu.cn/file/GUjAbNqsVoZfoHxBDGscBdXFnEh" alt="这是一张游戏手柄蓝牙连接成功后的数据读取终端界面截图，顶部显示“Gamepad 11:43:12 Ctrl+C 退出”的标识，标注了当前摇杆轴的数据输出区间为-1, 1、且死区处于关闭状态。界面依次展示8个摇杆轴的实时数值，大部分轴数值接近0，仅axes4和axes5的数值为+1.0000；下方同步显示16个按键的状态，标注0代表松开、1代表按下，当前所有按键的数值均为0，均处于松开状态。" loading="lazy" decoding="async"></p>
+<h3 id="isaac-sim的一些仿真环境俯视图">Isaac-sim的一些仿真环境俯视图</h3>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/16/16cef051ad16b35d4b68990bdfabf7527a83516f5444f059649da4726c39c11e.png" alt="这是一张Isaac Sim仿真环境的Simple Room地面层俯视图，标题标注为“Isaac Sim Simple Room · 地面层俯视”，坐标系单位为米，横向与纵向的量程均为-4至4米。图中用不同色块对区域做了区分：浅青蓝色区域代表室内地面，深青色区域标识场景中的墙体，外围浅蓝色轮廓对应玻璃与窗框，图中心的棕褐色工字造型区域代表场景里的矮桌。右侧配套图例对各类色块含义逐一说明，该图用于清晰呈现这一Isaac-sim仿真场景的俯视平面布局。" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/77/77ec334b4d2b29543f6efa6d1288568215e45acb12910060d7273291ecf74259.png" alt="这是一张Isaac Sim仿真环境的地面层俯视平面图，对应文档中提及的Isaac-sim仿真环境俯视图相关内容。图的标题为“Isaac Sim Flat Grid · 地面层俯视”，背景是100×100米的浅灰色空白网格地图，以米为单位设置了USD-X轴和USD-Y轴的双向刻度。网格中心标注有“USD原点”标识，右侧的图例注明浅灰色区域对应网格地图，底部补充说明该平面为可自主搭建虚拟厂房、测试通行路径的平铺几何面，图内网格仅作几何参照。" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/02/020254a94a61228618889c58418d4adbc7c13a468456d8f2036cdd7c188b9363.png" alt="这是Isaac Sim仿真环境下的Warehouse仓库地面层俯视图，整体基于Isaac 3.5版本搭建，采用USD坐标系呈现场景布局。上方主视图以中央空地为主体，用不同标识明确划分出场景内的狭窄走廊、电箱位置，同时标注出了坐标范围。下方设置有顶架与标线的放大细节图，额外标注了货架、地贴标线以及安装位置的视觉摄像头，右下角配有完整图例对地图、墙体立柱、货架等元素对应的标识样式逐一说明，清晰展示该仿真仓库的场地结构细节。" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/d6/d6747af6a0810c3706d4b1291b8278c08742332596d756d4b3b34f0473e3677c.png" alt="这是一张Isaac仿真医院的地面层俯视平面图，对应文档中提及的Isaac-sim仿真环境俯视图内容。图的主部分呈现了整层医院的整体布局，标注了坐标系与单位尺寸，还单独设置了接待台与邻近通道的放大示意区域，右下角配有图例，用不同色块分别对应墙面、门/门框/窗、接待台/吧台、病床/轮椅/推车、座椅与柜子、绿植等不同场景元素，直观清晰地呈现出该仿真医院地面层的空间结构。" loading="lazy" decoding="async"></p>
+<h1 id="1124">11/24</h1>
+<p>simpleVLN在orin上的推理时延</p>
+<table>
+<thead>
+<tr>
+<th>测试配置</th>
+<th>4B</th>
+<th>8B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BF16，640×480，2 帧，完整动作序列</td>
+<td>2.51 s</td>
+<td>2.87 s</td>
+</tr>
+<tr>
+<td>BF16，640×480，9 帧，完整动作序列</td>
+<td>3.73 s</td>
+<td>5.14 s</td>
+</tr>
+<tr>
+<td>FP16，640×480，9 帧，完整动作序列</td>
+<td>4.53 s</td>
+<td>5.18 s</td>
+</tr>
+<tr>
+<td>INT4，640×480，9 帧，完整动作序列</td>
+<td>10.90 s</td>
+<td>18.47 s</td>
+</tr>
+<tr>
+<td>BF16，384×288，3 帧，完整动作序列</td>
+<td>2.18 s</td>
+<td>2.36 s</td>
+</tr>
+<tr>
+<td>BF16，384×288，3 帧，只返回首条动作</td>
+<td>0.876 s</td>
+<td>1.134 s</td>
+</tr>
+<tr>
+<td>BF16，256×192，1 帧，只返回首条动作</td>
+<td>0.805 s</td>
+<td>0.883 s</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>用什么数据</th>
+<th>模型从中学什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 模仿学习（IL）</td>
+<td>R2R、RxR、ScaleVLN 的专家示范。每个样本包含指令、视觉上下文和专家动作块。</td>
+<td>看到这些画面时，应该怎么走。</td>
+</tr>
+<tr>
+<td>2. DAgger 微调</td>
+<td>原有专家示范 + 当前模型在仿真里实际走出来的新轨迹。模型走偏时，专家可以介入纠正。</td>
+<td>自己走到示范没覆盖的位置时，应该怎么继续或纠正。</td>
+</tr>
+<tr>
+<td>3. 强化学习（RL）</td>
+<td>在已有训练场景里重新选起点和终点，生成新指令。模型自己在仿真里执行这些任务，产生新的轨迹。</td>
+<td>根据整个回合的成败改进策略。成功奖励为 1，失败为 0。</td>
+</tr>
+</tbody>
+</table>
+<h3 id="simplevln和lightnav-0的对比">simpleVLN和lightnav-0的对比</h3>
+<p><strong>同一台 <code>ECS-L20-000</code>、同样 8 张 L20，SimpleVLN 4B 在 R2R 上的成功率高 9.90 个百分点，整轮评测吞吐约为 LightNav-0 的 2.28 倍。</strong><br>
+已逐条核对，两轮 Habitat R2R-CE <code>val_unseen</code> 覆盖相同的 <strong>11 个场景、1,839 条 episode</strong>。起点、朝向、目标和指令一致，成功距离阈值均为 3 m。</p>
+<table>
+<thead>
+<tr>
+<th>R2R 指标</th>
+<th>LightNav-0</th>
+<th>SimpleVLN Qwen3.5-4B-RL（BF16，pass@1）</th>
+<th>SimpleVLN 差值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>成功率 SR ↑</td>
+<td>68.19%（1,254 条）</td>
+<td>78.09%（1,436 条）</td>
+<td>+9.90 个百分点</td>
+</tr>
+<tr>
+<td>Oracle 成功率 OS ↑</td>
+<td>73.03%</td>
+<td>81.19%</td>
+<td>+8.16 个百分点</td>
+</tr>
+<tr>
+<td>SPL ↑</td>
+<td>62.59%</td>
+<td>72.84%</td>
+<td>+10.25 个百分点</td>
+</tr>
+<tr>
+<td>导航误差 NE ↓</td>
+<td>3.940 m</td>
+<td>2.790 m</td>
+<td>−1.150 m</td>
+</tr>
+<tr>
+<td>nDTW ↑</td>
+<td>63.44%</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>评测循环耗时 ↓</td>
+<td>1 小时 17 分 22 秒</td>
+<td>约 34 分钟</td>
+<td>约 2.28 倍吞吐</td>
+</tr>
+</tbody>
+</table>
+<p>逐条看，<strong>348 条只有 SimpleVLN 成功，166 条只有 LightNav-0 成功</strong>，SimpleVLN 净多完成 182 条。<br>
+<strong>耗时反映的是整套评测流水线。</strong> SimpleVLN 用 32 个 Habitat worker 向 8 个 vLLM 服务发请求，LightNav-0 用 8 个分片，各卡运行一个内嵌 vLLM 客户端。两者的相机视场、动作空间和步数上限也不同。因此，这组结果支持比较两个项目按各自配置运行时的导航表现和评测吞吐。单次推理延迟需要单独测量。<br>
+SimpleVLN 还跑完了 <strong>RxR 英文 <code>val_unseen</code></strong> 的 3,669 条，SR <strong>78.20%</strong>、nDTW <strong>80.07%</strong>。其中 99 条的 SPL 和 NE 出现非有限值，导致两项汇总失效。LightNav-0 这轮只跑了 R2R。<br>
+服务器原始结果分别位于 <code>/DATA/disk0/zhangrun/runs/lightnav-r2r/20261124_210943/summary.json</code> 和 <code>/DATA/disk0/zhangrun/runs/simplevln-qwen35-4b-bf16/qwen35_4b_bf16/r2r_pass1/result.json</code>。</p>
+<h1 id="1125">11/25</h1>
+<p>Orin上连接相机出现读取不到，实际切换相机上面的档位后依旧连接不上，再次切换上边相机档位到U档（USB）后相机正常，怀疑是上面的开关接触不良<br>
+目前相机连接正常，取图正常<br>
+orin和i9的通信也有问题，orin作为设备模式必须要插在40针GPIO旁边的typec口，插上后，可以正常通信</p>
+<ul>
+<li><strong>i9 → Orin（USB IPv4）</strong>：指定 USB 网卡后，`192.168.55.1` 的 3 次 ping 全通，平均 <strong>2.56 ms</strong>，TCP <code>22</code> 和 <code>8050</code> 均可连接。</li>
+</ul>
+<h3 id="准备lightnav-0的真机部署">准备lightnav-0的真机部署</h3>
+<h4 id="遥控手柄的按键映射">遥控手柄的按键映射</h4>
+<p>调试的操作步骤：</p>
+<ol>
+<li><strong>吊架承重时</strong>启动运控</li>
+</ol>
+<pre><code class="language-Plain">cd ~/tan/CTRL_Robot_FrameWork
+./real_23dof.sh teleop_type:=joy joy_device_name:=Gamepad \
+  "teleop_config:=$HOME/aolion_joy.yaml"
+</code></pre>
+<ol>
+<li><strong>吊架承重时，短按一次 MENU/START。</strong> 这是狮标下方<strong>右边的三横线键</strong>。关节向0角度移动</li>
+<li>吊架下方到脚接触平地，吊架仍然称重，短按一次 <strong>VIEW/BACK</strong>，也就是狮标下方<strong>左边的双方框键</strong>，从 <code>LIE</code> 切到 <code>STAND</code>（模式 <code>1</code>）。站立状态过渡成功后，吊架缓慢去掉</li>
+<li>站立稳定后，<strong>短按 <code>LB</code></strong>，进入WALK行走模式</li>
+<li><strong>结束操作，按X从WALK切回STAND，吊架慢慢承重但不要让机器人离开地面，按一次 MENU/START 失能，吊架完全称重，脚离开地面</strong></li>
+</ol>
+<h4 id="视觉里程计">视觉里程计</h4>
+<h4 id="模型推理速度">模型推理速度</h4>
+<p><strong>Hugging Face Transformers + CUDA BF16 + SDPA</strong>，视觉 patch embedding 用 <code>Conv3d</code>，推理一次<strong>9.23 秒，其中模型生成占 9.22 秒</strong>。排队约 0.9 ms，航点解码约 0.64 ms。<br>
+使用等价线性投影后，<strong>0.95 秒返回 10 个航点</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>输入</th>
+<th>原版 Conv3d</th>
+<th>线性投影</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直行指令</td>
+<td>9.11 秒</td>
+<td>0.77 秒</td>
+</tr>
+<tr>
+<td>左转指令</td>
+<td>9.29 秒</td>
+<td>0.71 秒</td>
+</tr>
+<tr>
+<td>带历史帧的输入</td>
+<td>17.64 秒</td>
+<td>0.83 秒</td>
+</tr>
+<tr>
+<td>中位数</td>
+<td>9.29 秒</td>
+<td>0.77 秒</td>
+</tr>
+</tbody>
+</table>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/54/54a81068188bc3b424389037032724c96825778bdd109047a0dd2fbbacf4816c.png" alt="这张流程图展示了原版Conv3d与新版Linear两种处理方式的并行运算逻辑。流程从将相机图像切成N个小块开始，左侧原版Conv3d路径里，每个小块按3×2×16×16的规格交给卷积算子，卷积核在唯一位置做乘加运算，最终为每个小块输出1024个特征值。右侧新版Linear路径则将每个小块摊平为1536列的行向量，把1024个卷积核也同步摊平，通过一次矩阵乘法运算得到全部结果。两路运算最终汇合，后续模型会利用得到的特征值生成航点，该流程对应文档中记录的模型推理速度对比内容，直观呈现了线性投影优化实现推理提速的底层逻辑。" loading="lazy" decoding="async"></p>
+<p>进入这一层之前，图像已经被分成独立的 patch。每个 patch 的形状是 <code>3 × 2 × 16 × 16</code>，正好等于卷积核尺寸。原卷积无填充，因此每个 patch 只产生一个空间位置的输出。对每个输出通道，卷积做的就是把 patch 元素与对应权重逐一相乘、求和、再加偏置。把 patch 和权重按相同顺序展平，计算就是：</p>
+<section><eqn><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>X</mi><msup><mi>W</mi><mi>T</mi></msup><mo>+</mo><mi>b</mi><mo>,</mo><mspace></mspace><mi>X</mi><mo>∈</mo><msup><mi>R</mi><mrow><mi>N</mi><mo>×</mo><mn>1536</mn></mrow></msup><mo>,</mo><mspace></mspace><mi>W</mi><mo>∈</mo><msup><mi>R</mi><mrow><mn>1024</mn><mo>×</mo><mn>1536</mn></mrow></msup></mrow><annotation encoding="application/x-tex">Y = XW^\mathsf{T} + b,\qquad X\in\mathbb{R}^{N\times1536},\quad W\in\mathbb{R}^{1024\times1536}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.22222em">Y</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.9824em;vertical-align:-0.0833em"></span><span class="mord mathnormal" style="margin-right:0.07847em">X</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em">W</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em"><span style="top:-3.113em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em"></span><span class="mord mathnormal">b</span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em"></span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathnormal" style="margin-right:0.07847em">X</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:1.0858em;vertical-align:-0.1944em"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em"><span style="top:-3.113em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.10903em">N</span><span class="mbin mtight">×</span><span class="mord mtight">1536</span></span></span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:1em"></span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathnormal" style="margin-right:0.13889em">W</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.8641em"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em"><span style="top:-3.113em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1024</span><span class="mbin mtight">×</span><span class="mord mtight">1536</span></span></span></span></span></span></span></span></span></span></span></span></span></eqn></section><p>新实现直接复用原权重和偏置，精度仍是 BF16。浮点累加顺序可能因算子而异，这次三组服务输出实测完全一致。<br>
+<strong>乘加次数相同，变化的是 GPU 执行这些乘加的方式。</strong> 原实现把每个已切好的 patch 作为一个五维卷积样本，进入通用 3D 卷积路径，而卷积核在每个 patch 上只取一个位置。线性版把所有 patch 排成矩阵，让 GPU 直接执行批量 BF16 矩阵乘法。此前的隔离实验里，视觉分支中位耗时从 <strong>4.60 秒降到 47 毫秒</strong>，与这次服务对照的提速方向一致。本次底层 profiler 超时，具体慢在哪个卷积内核仍未确认。</p>
+<h4 id="测试e1本体里程计">测试E1本体里程计</h4>
+<p><strong>回放结果和你描述的动作顺序一致。</strong> 两段直行估计为 <strong>1.96 米</strong>和 <strong>2.07 米</strong>，左转方向正确。这个包可以作为本体里程计的第一份真机基线。</p>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>离线估计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一次直行</td>
+<td>前进 1.96 m，相对起步方向向左偏 0.02 m</td>
+</tr>
+<tr>
+<td>原地左转</td>
+<td>IMU 航向变化 +118°，估计平移 0.10 m</td>
+</tr>
+<tr>
+<td>第二次直行</td>
+<td>沿转后的方向前进 2.07 m，向左偏 0.09 m</td>
+</tr>
+<tr>
+<td>四段静站</td>
+<td>每段平面位置最大偏移约 6 mm</td>
+</tr>
+</tbody>
+</table>
+<p>关节和 IMU 共 <strong>26,940 对</strong>，时间戳完全一致。走动和转向时，估计器在支撑脚判定不可靠的时刻暂停输出，最长间隔 <strong>78 ms</strong>，随后恢复，全程没有重置。<br>
+两段距离和你目测的约 2 米吻合。<strong>118° 是包里的 IMU 估计值</strong>，现场角度只有目测，暂时无法区分实际转了多少和航向估计误差。现有参数先保留，可以进入实时旁路验证，订阅 <code>/e1_proprio/odom</code> 检查输出和相机时间戳对齐，再决定是否接入 MPC。</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/54/54216cbdcf33bbd09389a5a0a0951b08852ed7878ef4d05926fd722a7049bd5f.png" alt="这张图对应部署记录中E1本体里程计的测试环节，整体分为左右两个子图。左侧子图为“E1本体里程计离线回放”的分段轨迹图，横轴为odom X轴坐标，纵轴为odom Y轴坐标，用不同颜色曲线标注出第一次直行、原地左转、第二次直行的运行轨迹，还明确标注了轨迹的起点与终点位置。右侧子图为“IMU航向与支撑有效性”图，横轴为录包时间，纵轴为航向角度，用不同色块标注不同时段，底部的橙线标识该时刻未输出里程计，直观呈现IMU航向数据的变化与里程计输出的对应状态。" loading="lazy" decoding="async"></p>
+<h4 id="lightnav0命令测试">lightnav0命令测试</h4>
+<ol>
+<li>Walk toward the open space in front of you.</li>
+</ol>
+<p><a href="https://feishu.cn/file/GaZ3bzCwwoagrhxFWumc7YaJndG">simplescreenrecorder-2026-11-26_00.39.54.mkv</a></p>
+<ol>
+<li>Walk straight toward the trash can in front of you. Stop about one meter before reaching it.</li>
+</ol>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/f7/f70c8732be73f8395eab1d7215c09356fa41e25fe7c62c0a0157ed93a6380173.png" alt="这组四格时序记录图对应机器人朝前方垃圾桶直行的测试过程，按时间顺序呈现不同阶段的场景状态：左上角0.0秒标注为首次推理图像，画面里机器人尚未启动，银色垃圾桶旁还没有橙色标识物；右上角3.7秒标注为行进中，机器人向前移动后，垃圾桶旁已出现橙色标识物；左下角8.3秒标注为触发停止的图像，机器人已靠近摆放着白色微波炉的矮柜旁，正式触发停止指令；右下角10.7秒标注为停稳后，机器人完全停稳，所处位置距离前方垃圾桶恰好约一米，契合本次里程计测试的直行停靠要求。" loading="lazy" decoding="async"></p>
+<p><a href="https://feishu.cn/file/TQefb20OQolRa2x9nPRcng00nlx">27c7f699b5beb5ba0a0d967b30ca1671.mp4</a><br>
+<a href="https://feishu.cn/file/DGBDbBGspoVxttxIYIgcjgmknve">录屏 2026-11-25 21-55-58.mp4</a></p>
+<h1 id="1127">11/27</h1>
+<h3 id="更改i9到orin的通信链路">更改i9到orin的通信链路</h3>
+<table>
+<thead>
+<tr>
+<th>方向</th>
+<th>地址和端口</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>i9 → Orin</td>
+<td>192.168.77.2 → 192.168.77.1:45832</td>
+<td>里程计和运控遥测</td>
+</tr>
+<tr>
+<td>Orin → i9</td>
+<td>192.168.77.1 → 192.168.77.2:45842</td>
+<td>导航就绪和 MPC 控制报文</td>
+</tr>
+</tbody>
+</table>
+<h3 id="目前的启动测试需要启动的命令">目前的启动测试需要启动的命令</h3>
+<pre><code class="language-Bash"># i9
+## 运控
+cd ~/zhangrun/e1-control
+ROS_LOG_DIR="$HOME/zhangrun/e1-lightnav-data/logs" \
+  ./real_23dof.sh teleop_type:=joy joy_device_name:=Gamepad \
+  "teleop_config:=$HOME/zhangrun/e1-lightnav-i9/e1_proprio_odom/lightnav_bridge/aolion_lightnav.yaml"
+
+## 启动里程计、遥测发送和导航速度接收
+E1_USB_BIND=192.168.77.2 E1_USB_ORIN=192.168.77.1 \
+  ~/zhangrun/e1-lightnav-i9/e1_proprio_odom/lightnav_bridge/start_i9_lightnav.sh --grounded
+
+# orin
+## 相机、跟人客户端和 MPC
+E1_USB_BIND=192.168.77.1 E1_USB_I9=192.168.77.2 \
+  ~/zhangrun/e1-lightnav-orin/e1_lightnav_observer/orin.sh start --mode track
+  
+## 录制包
+~/zhangrun/e1-lightnav-orin/e1_lightnav_observer/orin.sh record tracking_static
+
+## 发布命令
+E1_USB_BIND=192.168.77.1 E1_USB_I9=192.168.77.2 \
+  ~/zhangrun/e1-lightnav-orin/e1_lightnav_observer/orin.sh drive \
+  "Follow the person in front of you wearing a black shirt and black pants." \
+  --mode track 
+</code></pre>
+</article><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-1ac639e4daa1bf6a0364"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-3" href="#isaac-sim%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BF%E7%9C%9F%E7%8E%AF%E5%A2%83%E4%BF%AF%E8%A7%86%E5%9B%BE">Isaac-sim的一些仿真环境俯视图</a><a class="depth-3" href="#simplevln%E5%92%8Clightnav-0%E7%9A%84%E5%AF%B9%E6%AF%94">simpleVLN和lightnav-0的对比</a><a class="depth-3" href="#%E5%87%86%E5%A4%87lightnav-0%E7%9A%84%E7%9C%9F%E6%9C%BA%E9%83%A8%E7%BD%B2">准备lightnav-0的真机部署</a><a class="depth-4" href="#%E9%81%A5%E6%8E%A7%E6%89%8B%E6%9F%84%E7%9A%84%E6%8C%89%E9%94%AE%E6%98%A0%E5%B0%84">遥控手柄的按键映射</a><a class="depth-4" href="#%E8%A7%86%E8%A7%89%E9%87%8C%E7%A8%8B%E8%AE%A1">视觉里程计</a><a class="depth-4" href="#%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E9%80%9F%E5%BA%A6">模型推理速度</a><a class="depth-4" href="#%E6%B5%8B%E8%AF%95e1%E6%9C%AC%E4%BD%93%E9%87%8C%E7%A8%8B%E8%AE%A1">测试E1本体里程计</a><a class="depth-4" href="#lightnav0%E5%91%BD%E4%BB%A4%E6%B5%8B%E8%AF%95">lightnav0命令测试</a><a class="depth-3" href="#%E6%9B%B4%E6%94%B9i9%E5%88%B0orin%E7%9A%84%E9%80%9A%E4%BF%A1%E9%93%BE%E8%B7%AF">更改i9到orin的通信链路</a><a class="depth-3" href="#%E7%9B%AE%E5%89%8D%E7%9A%84%E5%90%AF%E5%8A%A8%E6%B5%8B%E8%AF%95%E9%9C%80%E8%A6%81%E5%90%AF%E5%8A%A8%E7%9A%84%E5%91%BD%E4%BB%A4">目前的启动测试需要启动的命令</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>

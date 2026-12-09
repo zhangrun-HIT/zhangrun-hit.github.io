@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>orin-lidar-01控制架构调整对比 · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="cb80960f2f678b9e8fd2" data-note-title="orin-lidar-01控制架构调整对比"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details ><summary>工程手册</summary><ul><li><details ><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details ><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details ><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details ><summary>松延动力</summary><ul><li><details ><summary>张润</summary><ul><li><details ><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details ><summary><a href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details ><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details open><summary>项目</summary><ul><li><details ><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details open><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a aria-current="page" href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details ><summary>VLN视觉语言导航</summary><ul><li><details ><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details ><summary>资料</summary><ul><li><details ><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details ><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>项目</span><span>FastDrone-XI35</span></nav>
+<div class="article-title"><h1>orin-lidar-01控制架构调整对比</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><p>FAST LIVO2外部定位-&gt;PX4 EKF2 融合-&gt;PX4 原生 MPC</p>
+<h1 id="结论与适用范围">结论与适用范围</h1>
+<p>**结论：**当前飞机应保留 <strong>PX4 原生位置控制架构</strong>。**FAST-LIVO2 **负责输出飞控 IMU 机体位姿、速度和姿态，<strong>PX4 EKF2</strong> 负责统一融合，<strong>PX4 MPC</strong> 负责位置和速度闭环；Orin 侧不再使用 PX4Ctrl 直接计算姿态与推力。EGO-Planner 等上层规划器只向 PX4 提供位置、速度和加速度期望。</p>
+<p>迁移后的主要收益不是简单地更换一组 PID，而是<strong>缩短控制闭环</strong>、<strong>统一估计状态</strong>和<strong>时间基准</strong>，并把限幅、模式管理、失效保护和内外环协调<strong>交还给 PX4</strong>。当前实飞已经验证 Position 模式定点、OFFBOARD 悬停、连续圆周飞行、egoplanner外部轨迹规划器，动态表现稳定。</p>
+<p>本文记录两种架构的数据流、控制边界、已调整参数、实测曲线和后续调参顺序。曲线来自不同日期和电池条件，不构成严格的同条件 A B 基准；它们用于说明控制特征及迁移后的总体改善。</p>
+<p><strong>目的：</strong></p>
+<ol>
+<li>消除 <strong>ROS 外环</strong>对消息抖动、速度噪声和 D 项放大的敏感性。</li>
+<li>让 PX4 使用与姿态内环一致的状态估计、限幅和实时调度。</li>
+<li>让 Position 模式和 OFFBOARD 模式<strong>共用同一套原生位置控制器</strong>。</li>
+<li>为 EGO-Planner 提供稳定的标准位置、速度和加速度指令入口。</li>
+<li>在规划器停止、指令超时或模式退出时仍可由 PX4 保持位置或由飞手接管。</li>
+</ol>
+<p><strong>架构调整前后控制层级对比：</strong></p>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th>调整前</th>
+<th>调整后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定位</td>
+<td>FAST-LIVO2输出ROS里程计</td>
+<td>FAST-LIVO2输出机体ODOMETRY并送入PX4 EKF2</td>
+</tr>
+<tr>
+<td>位置与速度外环</td>
+<td>PX4Ctrl 在 Orin 上计算</td>
+<td>PX4 MPC 在飞控上计算</td>
+</tr>
+<tr>
+<td>姿态与角速度内环</td>
+<td>PX4</td>
+<td>PX4</td>
+</tr>
+<tr>
+<td>规划接口</td>
+<td>进入 PX4Ctrl 的 cmd 控制</td>
+<td>经安全桥接进入 PX4 OFFBOARD 本地期望</td>
+</tr>
+</tbody>
+</table>
+<p><strong>之前的架构：</strong></p>
+<p>PX4Ctrl 同时承担状态机、自动起降、遥控速度模式、位置与速度 PID、几何姿态解算、推力模型和电池补偿。其最终输出是<strong>姿态与归一化推力</strong>，而 PX4 只继续执行<strong>姿态与角速度内环</strong>。</p>
+<p>主要数据流如下：</p>
+<ol>
+<li>FAST-LIVO2 通过 /LIVO2/imu_propagate 提供位置、速度和机体姿态。</li>
+<li>PX4Ctrl 读取里程计、遥控器、飞控 IMU、电池和状态消息。</li>
+<li>位置误差和速度误差经 Kp Ki Kd 形成期望加速度。</li>
+<li>几何姿态解算把期望加速度转换成 roll pitch yaw 和推力。</li>
+<li>通过 /mavros/setpoint_raw/attitude 发送至 PX4 姿态与角速度内环。
+<strong>之前架构的问题：</strong></li>
+</ol>
+<ul>
+<li>FAST-LIVO2 <strong>速度</strong>在悬停时存在厘米每秒量级的噪声，速度 D 项会把噪声转成姿态修正。</li>
+<li>ROS 回调、网络传输和 200 Hz 控制循环不完全同相，消息时间戳与到达时间不均匀会形成附加相位延迟。</li>
+<li>推力模型、电压补偿、位置积分、速度滤波和 PX4 内环同时影响最终响应，<strong>调参耦合较强</strong>。</li>
+<li>外环和飞控内环处于<strong>不同计算机与时间基准</strong>，饱和和抗积分饱和难以做到全链路一致。</li>
+<li>摇杆回中、速度停止和位置捕获逻辑需要在 ROS 侧额外维护。</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/70/703051551798081dba4e8f16b934400ee7b052da8d49c95cd91d8c6bdd0851af.jpeg" alt="1790041207142-e198ebb0-2d3e-41b4-884a-31-41d02574b3be.jpeg" loading="lazy" decoding="async"></p>
+<blockquote>
+<p>语雀画板 ·</p>
+</blockquote>
+<p><a href="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/c2/c2724a606000a40312fd2c2f4b5299adc0f8be9012487b1d9455a4fb7927ad9e.canvas">打开并编辑画板</a></p>
+<blockquote>
+<p>[!note]- Obsidian 画板预览
+<a href="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/c2/c2724a606000a40312fd2c2f4b5299adc0f8be9012487b1d9455a4fb7927ad9e.canvas">orin-lidar-01控制架构调整对比 01.canvas</a></p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/a4/a4bfe6260a70f045bdf8066aa2c60cdc89df0a406357f1bb8fe005b718384bcf.jpg" alt="board-1a9c832a0afecb50.jpg" loading="lazy" decoding="async"></p>
+<p><a href="https://cdn.nlark.com/yuque/0/2026/jpeg/8427069/1790041207142-e198ebb0-2d3e-41b4-884a-31c2acd40161.jpeg">查看原始大图</a> · <a href="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/fe/fec0aef882a06e052c102c589333c56bebc72f385c7aee278f1c0134c287ecbe.json">画板源文件</a></p>
+<p><strong>现在的架构：</strong></p>
+<p>FAST-LIVO2 先使用雷达 IMU 到飞控 IMU 的标定外参，把状态<strong>转换到飞机机体系</strong>，再通过 /mavros/odometry/out 发送 ODOMETRY。MAVROS 完成 ROS ENU FLU 与 PX4 NED FRD 的标准坐标转换，PX4 EKF2 融合位置、速度和姿态，原生 MPC 使用融合后的本地状态完成位置与速度闭环。</p>
+<p>在 Position 模式中，遥控器由 PX4 直接生成位置和速度期望。在 OFFBOARD 模式中，规划器通过安全桥接提供本地位置、速度、加速度、yaw 和 yaw rate 期望。两种模式使用相同的 EKF2 状态和 MPC 控制器，因此模式切换时<strong>控制结构不变</strong>。</p>
+<table>
+<thead>
+<tr>
+<th><strong>环节</strong></th>
+<th><strong>输入</strong></th>
+<th><strong>输出</strong></th>
+<th><strong>运行位置</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FAST-LIVO2</td>
+<td>MID360 IMU 点云 D455</td>
+<td>机体位姿速度协方差</td>
+<td>Orin</td>
+</tr>
+<tr>
+<td>MAVROS</td>
+<td>ROS ODOMETRY</td>
+<td>MAVLink ODOMETRY</td>
+<td>Orin</td>
+</tr>
+<tr>
+<td>EKF2</td>
+<td>外部视觉和飞控 IMU</td>
+<td>PX4 本地状态</td>
+<td>飞控</td>
+</tr>
+<tr>
+<td>MPC</td>
+<td>位置速度加速度期望</td>
+<td>姿态与推力期望</td>
+<td>飞控</td>
+</tr>
+<tr>
+<td>姿态与角速度内环</td>
+<td>姿态与推力期望</td>
+<td>电机控制量</td>
+<td>飞控</td>
+</tr>
+</tbody>
+</table>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/9b/9b56ffba3ac31fbac5f9fe2f8839224dafae3c67137c15c9de253ac48b095f28.jpeg" alt="1790041876704-2fb9e0dd-28c3-4c82-9750-de-abe0cf1bd22c.jpeg" loading="lazy" decoding="async"></p>
+<blockquote>
+<p>语雀画板 ·</p>
+</blockquote>
+<p><a href="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/b7/b76d0739b709846ed76774bd35797c5b4fefd3a400a4be6100f94c5e46faba2a.canvas">打开并编辑画板</a></p>
+<blockquote>
+<p>[!note]- Obsidian 画板预览
+<a href="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/b7/b76d0739b709846ed76774bd35797c5b4fefd3a400a4be6100f94c5e46faba2a.canvas">orin-lidar-01控制架构调整对比 02.canvas</a></p>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/7c/7c6ff2a94e61433151b1d11957ad00823488ac019a2aff0c041724a62452a8b1.jpg" alt="board-a52e521a480d8e1b.jpg" loading="lazy" decoding="async"></p>
+<p><a href="https://cdn.nlark.com/yuque/0/2026/jpeg/8427069/1790041876704-2fb9e0dd-28c3-4c82-9750-def2d641b8c5.jpeg">查看原始大图</a> · <a href="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/36/361a267af7c33ba33329d83232da5fed1bb29fba0a4092793c9f8faa7edf22ca.json">画板源文件</a></p>
+<h1 id="架构对比">架构对比</h1>
+<table>
+<thead>
+<tr>
+<th><strong>比较项</strong></th>
+<th><strong>PX4Ctrl 方案</strong></th>
+<th><strong>PX4 原生方案</strong></th>
+<th><strong>迁移收益</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>状态估计</td>
+<td>ROS 里程计直接进入控制器</td>
+<td>EKF2 融合后统一提供状态</td>
+<td>状态、协方差和有效性由飞控统一管理</td>
+</tr>
+<tr>
+<td>位置控制周期</td>
+<td>受 ROS 调度与消息到达影响</td>
+<td>运行在 PX4 实时控制周期</td>
+<td>延迟和周期抖动更可控</td>
+</tr>
+<tr>
+<td>速度噪声</td>
+<td>直接进入 Kd，需额外低通</td>
+<td>由 EKF2 和 MPC 统一处理</td>
+<td>降低高频姿态修正</td>
+</tr>
+<tr>
+<td>推力处理</td>
+<td>自定义电压模型与在线估计</td>
+<td>PX4 悬停推力和原生控制</td>
+<td>参数更少，控制链更一致</td>
+</tr>
+<tr>
+<td>饱和与积分</td>
+<td>ROS 外环和 PX4 内环分离</td>
+<td>MPC 内统一限幅与抗饱和</td>
+<td>减少积分积累和恢复振荡</td>
+</tr>
+<tr>
+<td>模式与失效保护</td>
+<td>PX4Ctrl FSM 自行管理</td>
+<td>PX4 Position OFFBOARD 和 failsafe</td>
+<td>飞手接管路径更直接</td>
+</tr>
+<tr>
+<td>规划器接入</td>
+<td>规划器依赖 PX4Ctrl</td>
+<td>标准本地 setpoint 接入 MPC</td>
+<td>EGO-Planner 接口更清晰</td>
+</tr>
+<tr>
+<td>维护成本</td>
+<td>控制器、推力模型和飞控均需调</td>
+<td>重点调整 EKF2 与 MPC</td>
+<td>减少重复控制逻辑</td>
+</tr>
+</tbody>
+</table>
+<h2 id="表现上的优点">表现上的优点</h2>
+<ul>
+<li>悬停姿态修正幅度降低，飞行中不再出现明显的高频来回纠正。</li>
+<li>Position 模式、OFFBOARD 悬停和圆周轨迹共用 PX4 MPC，动态响应连续。</li>
+<li>位置指令丢失时，桥接节点可以锁存当前位置，PX4 继续执行原生定点。</li>
+<li>规划器不需要知道电机推力、机体质量、电压曲线或姿态内环参数。</li>
+<li>后续更换 EGO-Planner 或其他规划器时，只需保持本地轨迹期望接口一致。</li>
+</ul>
+<h1 id="实测曲线日志对比">实测曲线日志对比</h1>
+<h2 id="调整架构前px4ctrl-auto-hover">调整架构前<strong>PX4Ctrl AUTO HOVER</strong></h2>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/77/7716ce537644fa62a7d7d56f103ac36ec969ae3debb58ae2ad8748d1418f675d.png" alt="1790042349394-ae91e8ea-fd34-4e5a-909c-96-2597b2c935b1.png" loading="lazy" decoding="async"></p>
+<p>该片段来自 hover_voltage_20260919_222405.bag。X 方向存在较明显的低频偏差恢复过程；三轴速度在零附近持续变化，姿态误差曲线中可见由速度和位置反馈触发的连续修正。</p>
+<h2 id="调整架构后px4原生position控制">调整架构后<strong>PX4原生Position控制</strong></h2>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/1e/1e483dd1cfc9cdadd5eeaf19cbd7af4fb5981f9f3fd232f7cd6b9b9d7fe97fa5.png" alt="1790042446038-6e63dd78-9e24-42da-9fbe-99-ae62ea3fb2a6.png" loading="lazy" decoding="async"></p>
+<p>该片段来自 2026-09-21_08_31_32.ulg。位置误差仍存在低频变化，但垂向误差和速度明显收敛；姿态误差多数时间保持在较小范围，推力期望稳定在约 0.44。虚线为 PX4 内部速度期望，实线为融合后的本地速度。</p>
+<h2 id="量化指标对比">量化指标对比</h2>
+<table>
+<thead>
+<tr>
+<th><strong>指标</strong></th>
+<th><strong>PX4Ctrl</strong></th>
+<th><strong>PX4 原生</strong></th>
+<th><strong>相对变化</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X 位置误差 RMS cm</td>
+<td>4.86</td>
+<td>1.79</td>
+<td>+63%</td>
+</tr>
+<tr>
+<td>Y 位置误差 RMS cm</td>
+<td>1.42</td>
+<td>1.92</td>
+<td>-36%</td>
+</tr>
+<tr>
+<td>Z 位置误差 RMS cm</td>
+<td>1.30</td>
+<td>0.58</td>
+<td>+56%</td>
+</tr>
+<tr>
+<td>X 速度 RMS cm s</td>
+<td>2.35</td>
+<td>1.58</td>
+<td>+33%</td>
+</tr>
+<tr>
+<td>Y 速度 RMS cm s</td>
+<td>2.46</td>
+<td>1.58</td>
+<td>+36%</td>
+</tr>
+<tr>
+<td>Z 速度 RMS cm s</td>
+<td>2.89</td>
+<td>0.80</td>
+<td>+72%</td>
+</tr>
+<tr>
+<td>Roll 姿态误差 RMS deg</td>
+<td>0.581</td>
+<td>0.165</td>
+<td>+72%</td>
+</tr>
+<tr>
+<td>Pitch 姿态误差 RMS deg</td>
+<td>0.515</td>
+<td>0.231</td>
+<td>+55%</td>
+</tr>
+</tbody>
+</table>
+<p>**结果解读：**迁移后 X 位置误差、Z 位置误差、三轴速度和姿态误差在所选片段中整体下降，其中 Z 速度 RMS 从约 2.89 cm/s 降至约 0.80 cm/s。Y 位置误差 RMS 略有增加，且峰峰值受到低频运动和两个测试片段不同初始条件影响，说明当前剩余问题主要是低频位置估计和外部视觉融合，而不是姿态内环高频不稳定。</p>
+<h1 id="架构调整前后参数对比">架构调整前后参数对比</h1>
+<h2 id="调整前">调整前</h2>
+<p>这些参数保留在 ctrl_param_fpv.yaml 中用于历史对照，但在当前 PX4 原生位置控制架构中不再参与位置外环。正常飞行时不要同时启动 px4ctrl_node。</p>
+<table>
+<thead>
+<tr>
+<th><strong>参数组</strong></th>
+<th><strong>当前记录值</strong></th>
+<th><strong>作用</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>控制频率</td>
+<td>ctrl_freq_max 200 Hz</td>
+<td>ROS 位置外环最大运行频率</td>
+</tr>
+<tr>
+<td>质量与姿态解算</td>
+<td>mass 1.32 kg  pose_solver 1</td>
+<td>加速度到姿态推力的几何解算</td>
+</tr>
+<tr>
+<td>位置 P</td>
+<td>Kp 3.5 3.5 4.0</td>
+<td>位置误差到期望速度或加速度</td>
+</tr>
+<tr>
+<td>位置 I</td>
+<td>Ki 0.15 0.15 0.0</td>
+<td>消除水平稳态位置偏差</td>
+</tr>
+<tr>
+<td>速度 D</td>
+<td>Kd 4.0 4.0 4.0</td>
+<td>速度误差反馈阻尼项</td>
+</tr>
+<tr>
+<td>速度滤波</td>
+<td>3.0 Hz</td>
+<td>抑制 FAST-LIVO2 速度噪声</td>
+</tr>
+<tr>
+<td>手动速度</td>
+<td>2.0 m/s  1.0 m/s2</td>
+<td>遥控最大速度和加减速度</td>
+</tr>
+<tr>
+<td>悬停捕获</td>
+<td>0.08 m/s</td>
+<td>回中停稳后捕获实际位置</td>
+</tr>
+<tr>
+<td>电池补偿</td>
+<td>20 V 时 0.4685  指数 -1.1121</td>
+<td>根据电池电压前馈悬停油门</td>
+</tr>
+<tr>
+<td>在线推力估计</td>
+<td>AUTO_HOVER 3 s 后启用</td>
+<td>速度稳定时才允许 RLS 更新</td>
+</tr>
+</tbody>
+</table>
+<p>这些补偿使 PX4Ctrl 方案能够飞行，但也增加了状态机、滤波、积分、油门估计与飞控内环之间的耦合。调整后不应继续通过修改这些增益来改善 Position 或 OFFBOARD 悬停。</p>
+<h2 id="调整后">调整后</h2>
+<h3 id="fast-livo2机体输出">FAST LIVO2机体输出</h3>
+<table>
+<thead>
+<tr>
+<th><strong>参数</strong></th>
+<th><strong>值</strong></th>
+<th><strong>作用</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>body_pose enabled</td>
+<td>true</td>
+<td>启用雷达 IMU 到飞控 IMU 的刚体变换</td>
+</tr>
+<tr>
+<td>zero_initial_position</td>
+<td>true</td>
+<td>启动时将飞控机体位置定义为局部原点</td>
+</tr>
+<tr>
+<td>px4_external_odometry enabled</td>
+<td>true</td>
+<td>发布 MAVROS ODOMETRY 输入</td>
+</tr>
+<tr>
+<td>topic</td>
+<td>/mavros/odometry/out</td>
+<td>送入 PX4 EKF2 的标准接口</td>
+</tr>
+<tr>
+<td>rate_hz</td>
+<td>0</td>
+<td>每个新鲜 IMU 传播状态均发布 约 80 到 100 Hz</td>
+</tr>
+<tr>
+<td>position stddev</td>
+<td>0.05 m</td>
+<td>发送给 EKF2 的位置不确定度</td>
+</tr>
+<tr>
+<td>linear velocity stddev</td>
+<td>0.10 m/s</td>
+<td>发送给 EKF2 的速度不确定度</td>
+</tr>
+<tr>
+<td>orientation stddev</td>
+<td>0.05 rad</td>
+<td>发送给 EKF2 的姿态不确定度</td>
+</tr>
+</tbody>
+</table>
+<p>外参使用 Kalibr 标定的 R_fcu_livox 和 t_fcu_livox。该变换确保 FAST-LIVO2 发布的是飞控 IMU 机体位姿，而不是倾斜安装的雷达 IMU 位姿。</p>
+<h3 id="px4-ekf2-外部视觉融合">PX4 EKF2 外部视觉融合</h3>
+<table>
+<thead>
+<tr>
+<th><strong>PX4 参数</strong></th>
+<th><strong>最新</strong>** ULog 值**</th>
+<th><strong>作用</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EKF2_EV_CTRL</td>
+<td>15</td>
+<td>融合外部视觉水平位置垂直位置三维速度和 yaw</td>
+</tr>
+<tr>
+<td>EKF2_EVP_NOISE</td>
+<td>0.05 m</td>
+<td>外部视觉位置观测噪声</td>
+</tr>
+<tr>
+<td>EKF2_EVV_NOISE</td>
+<td>0.15 m/s</td>
+<td>外部视觉速度观测噪声</td>
+</tr>
+<tr>
+<td>EKF2_EVA_NOISE</td>
+<td>0.05 rad</td>
+<td>外部视觉姿态观测噪声</td>
+</tr>
+<tr>
+<td>EKF2_EV_NOISE_MD</td>
+<td>1</td>
+<td>选择 EVP EVV EVA 配置参数作为不确定度来源</td>
+</tr>
+<tr>
+<td>EKF2_HGT_REF</td>
+<td>3</td>
+<td>以外部视觉作为高度参考</td>
+</tr>
+<tr>
+<td>EKF2_OF_CTRL</td>
+<td>0</td>
+<td>不融合光流</td>
+</tr>
+<tr>
+<td>EKF2_RNG_CTRL</td>
+<td>0</td>
+<td>不融合对地测距</td>
+</tr>
+</tbody>
+</table>
+<h3 id="px4-mpc-位置和速度参数">PX4 MPC 位置和速度参数</h3>
+<table>
+<thead>
+<tr>
+<th><strong>PX4 参数</strong></th>
+<th><strong>最新</strong>** ULog 值**</th>
+<th><strong>调整作用</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MPC_XY_P</td>
+<td>0.95</td>
+<td>水平位置误差到速度期望的比例</td>
+</tr>
+<tr>
+<td>MPC_XY_VEL_P_ACC</td>
+<td>2.40</td>
+<td>水平速度误差到加速度期望的比例</td>
+</tr>
+<tr>
+<td>MPC_XY_VEL_I_ACC</td>
+<td>0.30</td>
+<td>消除水平速度稳态偏差</td>
+</tr>
+<tr>
+<td>MPC_XY_VEL_D_ACC</td>
+<td>0.20</td>
+<td>水平速度环阻尼对速度噪声敏感</td>
+</tr>
+<tr>
+<td>MPC_Z_P</td>
+<td>1.00</td>
+<td>高度误差到垂直速度期望</td>
+</tr>
+<tr>
+<td>MPC_Z_VEL_P_ACC</td>
+<td>4.00</td>
+<td>垂直速度比例增益</td>
+</tr>
+<tr>
+<td>MPC_Z_VEL_I_ACC</td>
+<td>2.00</td>
+<td>垂直速度积分增益</td>
+</tr>
+<tr>
+<td>MPC_Z_VEL_D_ACC</td>
+<td>0.00</td>
+<td>垂直速度微分项当前关闭</td>
+</tr>
+<tr>
+<td>MPC_THR_HOVER</td>
+<td>0.45</td>
+<td>PX4 悬停推力基准</td>
+</tr>
+</tbody>
+</table>
+<p>调参关系：MPC_XY_P 决定位置回正强度；MPC_XY_VEL_P_ACC 决定速度环响应；I 项消除持续偏差；D 项提供阻尼但会放大速度噪声。FAST-LIVO2 的低频漂移不能仅靠继续提高 P 或 I 消除，否则可能把估计误差变成可见的机体摆动。</p>
+<h1 id="最终结论"><strong>最终结论</strong></h1>
+<p>此次迁移把 Orin 从直接飞行控制器调整为定位与规划计算机，把状态融合、位置速度闭环、限幅和失效保护集中到 PX4。它减少了重复控制逻辑和跨计算机闭环，提高了 Position 与 OFFBOARD 模式的一致性，并为 EGO-Planner 提供了更清晰、更安全的接入方式。现阶段应继续保留该架构，将后续工作集中在 FAST-LIVO2 速度与延迟、EKF2 外部视觉融合质量以及 EGO-Planner 轨迹安全验证。</p>
+<h1 id="代码解读">代码解读</h1>
+<h2 id="配置文件">配置文件</h2>
+<pre><code class="language-plain">schema_version: 1
+</code></pre>
+<p>配置文件版本。用于防止误加载旧版 PX4Ctrl 配置，不要修改。</p>
+<pre><code class="language-plain">node:
+  control_rate: 50.0
+  status_rate: 10.0
+  start_enabled: true
+  prestream_when_ready: true
+  prestream_min_time: 1.2
+  request_offboard_automatically: false
+</code></pre>
+<ul>
+<li>
+<p><code>control_rate</code>：向 PX4 发布 OFFBOARD setpoint 的频率，50 Hz 合适。</p>
+</li>
+<li>
+<p><code>status_rate</code>：发布状态和诊断信息的频率。</p>
+</li>
+<li>
+<p><code>start_enabled</code>：节点启动后是否立即启用状态机。</p>
+</li>
+<li>
+<p><code>prestream_when_ready</code>：进入 OFFBOARD 前是否持续发送当前位置。通常必须为 <code>true</code>。</p>
+</li>
+<li>
+<p><code>prestream_min_time</code>：至少预发送多少秒后才允许自动请求 OFFBOARD。</p>
+</li>
+<li>
+<p><code>request_offboard_automatically</code>：</p>
+</li>
+<li>
+<p><code>false</code>：由遥控器切换 OFFBOARD，更安全。</p>
+</li>
+<li>
+<p><code>true</code>：收到起飞指令后节点会调用 MAVROS 自动切换 OFFBOARD。</p>
+</li>
+</ul>
+<pre><code class="language-plain">topics:
+  mavros_state: "/mavros/state"
+  extended_state: "/mavros/extended_state"
+  px4_odometry: "/mavros/local_position/odom"
+  livo_odometry: "/LIVO2/imu_propagate"
+  rc_input: "/mavros/rc/in"
+  planner_command: "/position_cmd"
+  planner_emergency_hover: "/planning/Emergency_hover"
+  fsm_command: "/offboard_fsm/command"
+  planner_lifecycle: "/px4ctrl/takeoff_land"
+  setpoint: "/mavros/setpoint_raw/local"
+  status: "/offboard_fsm/status"
+  reference: "/offboard_fsm/reference"
+  diagnostics: "/diagnostics"
+</code></pre>
+<p>节点订阅的topic的名字</p>
+<ul>
+<li><code>mavros_state</code>：PX4连接、解锁和模式状态。</li>
+<li><code>extended_state</code>：判断在地面、起飞中、空中或降落中。</li>
+<li><code>px4_odometry</code>：PX4 EKF 融合后的本地位置、速度和姿态，状态机的主要反馈。</li>
+<li><code>livo_odometry</code>：FAST-LIVO 原始里程计，用于计算规划器坐标系到 PX4 坐标系的对齐关系。</li>
+<li><code>rc_input</code>：遥控器通道。</li>
+<li><code>planner_command</code>：EGO-Planner等规划器输出的位置、速度、加速度指令。</li>
+<li><code>planner_emergency_hover</code>：规划器紧急悬停信号。</li>
+<li><code>fsm_command</code>：起飞、降落、悬停等状态机命令。</li>
+<li><code>planner_lifecycle</code>：通知规划器起飞或降落。</li>
+<li><code>setpoint</code>：发送给 PX4 的 OFFBOARD 控制目标。</li>
+<li><code>status</code>：状态机当前状态。</li>
+<li><code>reference</code>：状态机当前发送的目标位置、速度和姿态。</li>
+<li><code>diagnostics</code>：诊断信息。</li>
+</ul>
+<pre><code class="language-plain">services:
+  arming: "/mavros/cmd/arming"
+  set_mode: "/mavros/set_mode"
+  message_interval: "/mavros/set_message_interval"
+</code></pre>
+<p>分别用于：</p>
+<ul>
+<li>解锁/上锁</li>
+<li>设置 PX4 模式</li>
+<li>设置 MAVLink 消息频率</li>
+</ul>
+<pre><code class="language-plain">timeouts:
+  mavros_state: 0.5
+  extended_state: 1.0
+  px4_odometry: 0.30
+  livo_odometry: 0.30
+  planner_command: 0.25
+  rc_input: 0.5
+  arm_request: 5.0
+  disarm_request: 5.0
+  takeoff: 10.0
+  landing: 30.0
+</code></pre>
+<ul>
+<li><code>mavros_state</code>：PX4连接状态最大允许间隔。</li>
+<li><code>extended_state</code>：起飞/着陆状态最大允许间隔。</li>
+<li><code>px4_odometry</code>：PX4里程计超时阈值。超时会进入失效保护。</li>
+<li><code>livo_odometry</code>：FAST-LIVO里程计超时阈值。</li>
+<li><code>planner_command</code>：规划指令超时阈值，超时进入 <code>BRAKE → HOVER</code>。</li>
+<li><code>rc_input</code>：遥控器数据超时阈值。</li>
+<li><code>arm_request</code>：解锁请求最大等待时间。</li>
+<li><code>disarm_request</code>：上锁请求最大等待时间。</li>
+<li><code>takeoff</code>：自动起飞最长允许时间。</li>
+<li><code>landing</code>：自动降落最长允许时间。</li>
+</ul>
+<pre><code class="language-plain">rc:
+  enabled: false
+  index_base: 1
+  debounce_time: 0.15
+  require_release_before_trigger: true
+</code></pre>
+<ul>
+<li><code>enabled</code>：是否允许遥控器通道触发自动起降。</li>
+<li><code>index_base</code>：通道编号从 0 还是 1 开始。通常用户习惯使用 <code>1</code>。</li>
+<li><code>debounce_time</code>：开关保持多久才认为有效。</li>
+<li><code>require_release_before_trigger</code>：启动节点后，开关必须先回到释放位置，才能触发。</li>
+</ul>
+<pre><code class="language-plain">takeoff:
+  channel: 7
+  reversed: false
+  trigger_pwm: 1700
+  release_pwm: 1300
+</code></pre>
+<ul>
+<li><code>channel</code>：遥控器通道。</li>
+<li><code>reversed</code>：是否反向。</li>
+<li><code>trigger_pwm</code>：触发阈值。</li>
+<li><code>release_pwm</code>：释放阈值。
+当前 <code>enabled: false</code>，因此遥控器自动起降尚未启用。</li>
+</ul>
+<pre><code class="language-plain">takeoff:
+  relative_height: 0.7
+  max_velocity: 0.4
+  max_acceleration: 0.5
+  max_jerk: 1.0
+  position_tolerance: 0.08
+  velocity_tolerance: 0.12
+  stable_time: 1.0
+</code></pre>
+<ul>
+<li><code>relative_height</code>：相对起飞点的目标高度。</li>
+<li><code>max_velocity</code>：最大上升速度。</li>
+<li><code>max_acceleration</code>：最大垂直加速度。</li>
+<li><code>max_jerk</code>：加速度最大变化速度，让起飞更平滑。</li>
+<li><code>position_tolerance</code>：高度误差小于该值才认为接近目标。</li>
+<li><code>velocity_tolerance</code>：垂直速度小于该值才认为稳定。</li>
+<li><code>stable_time</code>：连续满足位置和速度条件多久后进入 <code>HOVER</code>。</li>
+</ul>
+<pre><code class="language-plain">planner:
+  activation_messages: 3
+  max_position_jump: 0.5
+  max_yaw_jump_deg: 30.0
+  max_velocity: 3.0
+  max_acceleration: 4.0
+  brake_acceleration: 1.0
+  brake_velocity_tolerance: 0.15
+  brake_stable_time: 0.5
+</code></pre>
+<ul>
+<li><code>activation_messages</code>：连续收到多少条有效指令后才进入外部规划控制。</li>
+<li><code>max_position_jump</code>：第一条规划目标相对当前位置允许的最大跳变。</li>
+<li><code>max_yaw_jump_deg</code>：进入规划控制时允许的最大 yaw 跳变。</li>
+<li><code>max_velocity</code>：规划器允许输出的最大三维速度。</li>
+<li><code>max_acceleration</code>：规划器允许输出的最大三维加速度。</li>
+<li><code>brake_acceleration</code>：规划指令中断后的刹停减速度。</li>
+<li><code>brake_velocity_tolerance</code>：速度低于该值认为基本停稳。</li>
+<li><code>brake_stable_time</code>：持续停稳多久后进入 <code>HOVER</code>。</li>
+</ul>
+<pre><code class="language-plain">landing:
+  strategy: "offboard_descent"
+  max_velocity: 0.30
+  max_acceleration: 0.40
+  flare_height: 0.30
+  flare_velocity: 0.15
+  touchdown_confirm_time: 1.0
+  auto_disarm: true
+  disarm_delay: 1.0
+  max_descent_distance: 10.0
+</code></pre>
+<ul>
+<li><code>strategy</code>：当前仅支持 OFFBOARD 垂直下降。</li>
+<li><code>max_velocity</code>：正常下降速度。</li>
+<li><code>max_acceleration</code>：下降加速度限制。</li>
+<li><code>flare_height</code>：距离起飞地面低于该高度后减速。</li>
+<li><code>flare_velocity</code>：接近地面时的下降速度。</li>
+<li><code>touchdown_confirm_time</code>：PX4连续报告落地多久才确认着陆。</li>
+<li><code>auto_disarm</code>：落地后是否自动上锁。</li>
+<li><code>disarm_delay</code>：确认落地后等待多久再上锁。</li>
+<li><code>max_descent_distance</code>：无法获得起飞原点时，允许生成的最大下降距离。</li>
+</ul>
+<pre><code class="language-plain">frames:
+  align_planner_on_offboard_entry: true
+</code></pre>
+<ul>
+<li><code>true</code>：进入悬停时，根据 FAST-LIVO 和 PX4 当前位姿计算水平 yaw 与位置偏移，再转换规划器指令。</li>
+<li><code>false</code>：认为规划器世界系与 PX4 本地世界系已经完全一致。</li>
+</ul>
+<pre><code class="language-plain">limits:
+  max_horizontal_distance: 10.0
+  max_height_above_origin: 3.0
+  min_height_below_origin: -0.30
+</code></pre>
+<p>相对于进入地面状态时记录的安全原点：</p>
+<ul>
+<li><code>max_horizontal_distance</code>：最大水平飞行半径。</li>
+<li><code>max_height_above_origin</code>：最大飞行高度。</li>
+<li><code>min_height_below_origin</code>：允许低于原点的最低高度。
+超出范围的规划指令会被拒绝并进入刹停悬停。</li>
+</ul>
+<pre><code class="language-plain">failsafe:
+  stop_setpoints_on_critical_failure: true
+</code></pre>
+<p>当 MAVROS 断开或 PX4里程计超时时：</p>
+<ul>
+<li><code>true</code>：停止发送 OFFBOARD setpoint，让 PX4 的 OFFBOARD-loss failsafe 接管。</li>
+<li><code>false</code>：继续发送最后目标，不推荐。</li>
+</ul>
+<pre><code class="language-plain">requests:
+  retry_interval: 1.0
+</code></pre>
+<p>调用解锁、上锁或模式切换服务失败后，两次请求之间的最小时间。</p>
+<h3 id="message-intervals"><code>message_intervals</code></h3>
+<ul>
+<li><code>enabled</code>：是否启用整组消息频率设置。</li>
+<li><code>reapply_on_reconnect</code>：MAVROS重新连接后是否重新设置。</li>
+<li><code>retry_count</code>：每条消息最多尝试次数。</li>
+<li><code>retry_delay</code>：重试间隔。</li>
+<li><code>messages</code>：需要设置频率的可变长度消息列表。</li>
+</ul>
+</article><section class="related"><h2>引用本文</h2><ul><li><a href="../cb3ff386ebd7836c753a/">261021无人机会</a></li></ul></section><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-cb80960f2f678b9e8fd2"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-2" href="#%E8%A1%A8%E7%8E%B0%E4%B8%8A%E7%9A%84%E4%BC%98%E7%82%B9">表现上的优点</a><a class="depth-2" href="#%E8%B0%83%E6%95%B4%E6%9E%B6%E6%9E%84%E5%89%8Dpx4ctrl-auto-hover">调整架构前PX4Ctrl AUTO HOVER</a><a class="depth-2" href="#%E8%B0%83%E6%95%B4%E6%9E%B6%E6%9E%84%E5%90%8Epx4%E5%8E%9F%E7%94%9Fposition%E6%8E%A7%E5%88%B6">调整架构后PX4原生Position控制</a><a class="depth-2" href="#%E9%87%8F%E5%8C%96%E6%8C%87%E6%A0%87%E5%AF%B9%E6%AF%94">量化指标对比</a><a class="depth-2" href="#%E8%B0%83%E6%95%B4%E5%89%8D">调整前</a><a class="depth-2" href="#%E8%B0%83%E6%95%B4%E5%90%8E">调整后</a><a class="depth-3" href="#fast-livo2%E6%9C%BA%E4%BD%93%E8%BE%93%E5%87%BA">FAST LIVO2机体输出</a><a class="depth-3" href="#px4-ekf2-%E5%A4%96%E9%83%A8%E8%A7%86%E8%A7%89%E8%9E%8D%E5%90%88">PX4 EKF2 外部视觉融合</a><a class="depth-3" href="#px4-mpc-%E4%BD%8D%E7%BD%AE%E5%92%8C%E9%80%9F%E5%BA%A6%E5%8F%82%E6%95%B0">PX4 MPC 位置和速度参数</a><a class="depth-2" href="#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6">配置文件</a><a class="depth-3" href="#message-intervals">message_intervals</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>

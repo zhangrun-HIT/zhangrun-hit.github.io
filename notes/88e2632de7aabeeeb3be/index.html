@@ -1,0 +1,1761 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工程手册 · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="88e2632de7aabeeeb3be" data-note-title="工程手册"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details open><summary>工程手册</summary><ul><li><details ><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details ><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a aria-current="page" href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details ><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details ><summary>松延动力</summary><ul><li><details ><summary>张润</summary><ul><li><details ><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details ><summary><a href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details ><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details ><summary>项目</summary><ul><li><details ><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details ><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details ><summary>VLN视觉语言导航</summary><ul><li><details ><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details ><summary>资料</summary><ul><li><details ><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details ><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>工程手册</span></nav>
+<div class="article-title"><h1>工程手册</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><h1 id="配置">配置</h1>
+<h1 id="orin-nx">Orin NX</h1>
+<blockquote>
+<p>[!note]- 飞机组装流程</p>
+<ul>
+<li>
+<p>机架上穿进两根电池绑带
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/b8/b86d1ece612b670212d7bcb6b290bf9c7e86a7b6e843e7d4e498f18bbafeae7d.jpg" alt="1760341972118-cc9c7bd6-f6d2-4d28-9c80-b4-717a43a4f07e.jpg" loading="lazy" decoding="async"></p>
+</li>
+<li>
+<p>电调安装
+电调上加4个减震橡胶柱，M2*12四个，固定电调到机架下方中央</p>
+</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/1f/1fa5aaf08c0bc96e294d2d8bb75a56b491120c7fc1e0dbf7bdebb56288a27c0d.jpg" alt="1760340246611-5f92f1da-0d76-42a1-9488-dd-1967f2cdf0fc.jpg" loading="lazy" decoding="async">
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/8f/8fc27b5cc0b57e56438c01139d738ad9e85d9971254409e179673b56cc922580.jpg" alt="1760340254524-bbe7eced-9139-48d6-a0ca-7c-25a160a5a248.jpg" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/9b/9b69d5697713f9215fbb2150d1f81a69701d7a17391c51de70805934f00e1bbc.jpg" alt="1765804436739-18341939-b10d-4bec-bda1-0c-7788b4ebed27.jpg" loading="lazy" decoding="async">
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/99/9923947277281a610698e2b14ee18fd1a1a1a16b85a520841610e13a729c9965.jpg" alt="1765804447455-32d68421-ccb2-4bc6-a5a4-d2-78e009d8d054.jpg" loading="lazy" decoding="async">
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/db/db000f67485df34f6f996a30c4661d7bd3e1fe815ee85d4a365f3d57e58c7c24.jpg" alt="1765804458725-b9ea440b-05ff-421e-9f1f-31-6c0ac50ddd5a.jpg" loading="lazy" decoding="async"></p>
+<ul>
+<li>
+<p>风扇和主板固定
+自带的四个螺丝和一个X型铁片</p>
+</li>
+<li>
+<p>主板的网卡和硬盘
+M2*3，2个螺丝</p>
+</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/f4/f49fa3df378ccfe36e048426b0b49f1064ad1abe42eb9b4a0c3235476c402ce7.jpg" alt="1760340330639-64110d1d-81e5-4134-9e87-a3-39a31f550a70.jpg" loading="lazy" decoding="async"></p>
+<ol>
+<li>载板和主板固定
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/67/67b831abf46e82854cc48bca8ec1c3423ea2c576359991ad27da727616caf25b.png" alt="1760340471753-ec1b4243-76e3-4d5e-b3b3-4c-252d685ec7e2.png" loading="lazy" decoding="async"></li>
+</ol>
+<p>M2*3，2个</p>
+<ol>
+<li>
+<p>风扇的线插到载板上
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/13/134bb60cbf0353a4a7a0b0e5b34201fa2a20f138a2394d2baa22d7097b9e042c.png" alt="1760340635628-32facb5c-a1c4-47d1-806b-6c-45e3bdb362bf.png" loading="lazy" decoding="async"></p>
+</li>
+<li>
+<p>前侧两个电机固定
+M2*8，8个，固定电机同时固定拓展小板</p>
+</li>
+</ol>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/5d/5de5b82358a94179bc0a8257054d7a05aeb79824137a8af89fc93553f346fc02.jpg" alt="1760342711482-2424266e-8711-4d3b-8c5b-c6-129934883eb5.jpg" loading="lazy" decoding="async"></p>
+<ol>
+<li>后侧两个电机固定
+电机自带螺丝的长的（M2*6，8个）</li>
+</ol>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/0f/0f78f938bbd83eb79b398f5b98e4bc70000d8be7e070eb42089836b5487f55bd.jpg" alt="1760344213732-fdeace6f-45ea-4887-84e4-21-965cf83ef462.jpg" loading="lazy" decoding="async"></p>
+<ol>
+<li>焊接电调和电机
+电机的线留有余量</li>
+</ol>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/3a/3a6c97e454061f2ff168c79524b709e4ec7b158bbd33dc272697b83463052b72.jpg" alt="1760346260545-7f76eeda-5ac5-4fef-b523-ec-091651a9ae80.jpg" loading="lazy" decoding="async"></p>
+<ol>
+<li>安装机架和保护圈中间的螺柱
+正面螺丝M3*14，螺柱M3*15</li>
+</ol>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/28/28e9c11d5a9a85c7b4d7af47425a9334ed744b617359cf45aaa697cc5469d147.png" alt="1760351819062-219791c5-33c5-4b53-afae-cb-6bbe5b96c96f.png" loading="lazy" decoding="async"></p>
+<ul>
+<li>安装飞控
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/00/00d033573a4396ebea391edc4a60a65082655c39f038e00110ad33b986d498fb.jpg" alt="1765808207612-008c8b0c-109c-49da-80e6-45-fa4db1cdfa59.jpg" loading="lazy" decoding="async"></li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/50/5006ff35e614d211624f47def54d0fc70fe42988c4c6c714a34c118051225463.jpg" alt="1765808215487-1611e9b1-e639-41e3-8aba-87-91e24241f2e3.jpg" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/03/03628b176266a9283e4599bd106209b02e94081e6fcbf1985aed7b66679beaf9.jpg" alt="1765808223712-63e21c06-a237-48e3-ae62-8d-2ae8093e608f.jpg" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/fd/fd4020c737e61d56537f64c76f47c231c33b5d81f18bb0398691e68629d74164.jpg" alt="1765808230370-d4e6b7df-d80f-49b1-a218-d0-5dc57457d711.jpg" loading="lazy" decoding="async"></p>
+<ul>
+<li>
+<p>连接飞控和电调数据线
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/06/067773252b97d41baf4f4b2af85cb70d859a78616ac02b85474af2d09a0fdee9.jpg" alt="1765808699272-fe4a1897-8871-442c-87a5-9b-807824a10d2b.jpg" loading="lazy" decoding="async"></p>
+</li>
+<li>
+<p>连接接收机和数传
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/61/61624f3f740b6806fc500b29d9a6158763bc483c7b52d743fa18ce0beda1e6b9.jpg" alt="1765808717736-0691e6d6-81f6-400e-b1ec-3b-6d9be307216a.jpg" loading="lazy" decoding="async"></p>
+</li>
+<li>
+<p>装下边的保护圈和底板和起落架
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/16/166fa98c40a178a5eaf807957e3bf09fec4a800ada829ad2e778350c1ea50106.jpg" alt="1765809248726-eb932f4d-5767-4d44-9a75-e4-b0ec3c9a2560.jpg" loading="lazy" decoding="async"></p>
+</li>
+<li>
+<p>固定NX板
+底部，M3*5母对母螺柱</p>
+</li>
+</ul>
+<p>上部，M3*20公对母螺柱</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/05/0501ac9511caba5725d63cf96f0e55a969c48dfb8e7377dc8e261e76eb801a54.png" alt="1760352643405-6c036956-84ce-487f-9735-0c-d7672276b02a.png" loading="lazy" decoding="async"></p>
+<p>第二层m3*30</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/fd/fde862d7939199a0a1f7c8c4daaa56fe56adcbbc293e17b37fe03eca1289e42a.jpg" alt="1766065409330-1582483e-9af4-43ea-ad28-57-e0b43f7c1eed.jpg" loading="lazy" decoding="async"></p>
+<ul>
+<li>安装相机
+m3*6</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/80/805e895e0feae3dfddf3db32e8e15a49d56f77fe577079ef36f9133b6cd4b738.jpg" alt="1766065820492-d48df64f-4227-439c-8e43-ff-de10aaef16b4.jpg" loading="lazy" decoding="async"></p>
+<ul>
+<li>
+<p>安装顶板
+m3*6</p>
+</li>
+<li>
+<p>安装下底板和保护圈
+M3*15</p>
+</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/9d/9d157a89492c92b1839b618ad396a2800f80a84b88f3a7a352aebabc28cadc5a.png" alt="1760353038732-af28abb4-4f5d-45ec-86c5-d8-3a5f178840a4.png" loading="lazy" decoding="async"></p>
+</blockquote>
+<h1 id="orin-nx-配置">orin NX 配置</h1>
+<h2 id="刷机">刷机</h2>
+<h3 id="在ubuntu系统上下载并安装官方-sdk-manager">在ubuntu系统上下载并安装官方 SDK Manager</h3>
+<p>下载链接：<a href="https://developer.nvidia.cn/sdk-manager">https://developer.nvidia.cn/sdk-manager</a><br>
+官方文档：<a href="https://docs.nvidia.com/sdk-manager/">https://docs.nvidia.com/sdk-manager/</a></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/dc/dcc4a3170b119ab5fc100ddaf837708609e65432917cd087065427df351a9016.png" alt="1758535630709-c3714b3f-b737-460b-bae3-04-e1e72c1eb74f.png" loading="lazy" decoding="async"></p>
+<pre><code class="language-plain">sudo dpkg -i 安装包.deb
+</code></pre>
+<h3 id="配置orin-nx到刷机模式">配置orin NX到刷机模式</h3>
+<p><strong>开发板：</strong></p>
+<p>用杜邦线或短接帽将 REC 引脚 与 GND 短接（左数3和4引脚），然后接上电源，插上外接屏幕，并通过USB线（TYPE C口连接Jetson，USB方口连接到电脑）连接到自己的Linux电脑上，通电，开机。</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/fb/fb9fd19a1b3bfddcc18c3de4ecea09c29cc0686da50cbe571944c4158f10ee63.jpg" alt="1758537409002-f4ea3332-ecc4-4edd-82ca-a6-58423bf87ec2.jpg" loading="lazy" decoding="async"></p>
+<p><strong>小的载板：</strong></p>
+<p>按住REC按键通电开机</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/5f/5f51a2574d339e85647c5008ef6bb2cc61baba163305d2a4568e9902943a658a.jpg" alt="1761293581152-9c3252df-0b26-4375-90fa-92-e687e221a75b.jpg" loading="lazy" decoding="async"></p>
+<h3 id="打开之前安装的-sdk-manager-开始重装系统">打开之前安装的 SDK Manager 开始重装系统</h3>
+<ol>
+<li></li>
+</ol>
+<p>选择 Jetson</p>
+<p><strong>取消</strong> Host Machine的 勾选，此时 Target Hardware 那里会自动识别到连接的 Jetson 设备</p>
+<p>第三行使用JetPack 5.1.5的SDK</p>
+<p>点击continue</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/12/12890942c3b531df2720ef032d8a028f609732baa562ce4caba05fa597dcc090.png" alt="1761281129861-b0fc12f2-b64c-4317-b369-4e-aaa6ca08f34d.png" loading="lazy" decoding="async"></p>
+<ol>
+<li>按图中选择安装的组件（全装）
+点击continue刷机</li>
+</ol>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/ef/ef35aac1afe0a9d184a1fc4a34b93c436202a813772f0d4d4dbd2bf7f105a845.jpeg" alt="1758538562009-94c95b09-8446-4571-808d-58-e25363155830.jpeg" loading="lazy" decoding="async"></p>
+<ol>
+<li>
+<p>等待过程
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/4f/4fb9c962a5c8a916bff36a0e0e659c2db6c3ae60d9dd891d4fb1a5e86662cc3a.jpeg" alt="1758541969205-474c6ec8-4790-40a9-9a9b-6e-7a93e7af4fc6.jpeg" loading="lazy" decoding="async"></p>
+</li>
+<li></li>
+</ol>
+<p>填写系统中的用户名和密码</p>
+<p>无人机默认用户名：orinXX，其中XX为编号，如orin10</p>
+<p>无人机默认密码：123456</p>
+<p>点击flash</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/6a/6a8166c9545ee8f3ccda9d876825cdff0922cbe0dc94dbf55ed6cb0d077009bd.jpeg" alt="1758542310521-ff019937-c6de-4d0a-94c6-08-f0833ac6e8aa.jpeg" loading="lazy" decoding="async"></p>
+<ol>
+<li>
+<p>点install
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/6b/6bf4e8eaa4f4113b0c3c1c1a1803f03c1c48976e097690270a046eb6857256c2.jpeg" alt="1758543251533-7cc85c66-d908-4888-a136-e5-1937edfa4134.jpeg" loading="lazy" decoding="async"></p>
+</li>
+<li>
+<p>点finish
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/db/dbb42cb3c828c6c5dba7c04d712ea0066dd1576e10c8b6711ec889606a51688e.png" alt="1761294727414-7b82ae83-2945-4685-9411-88-3133e921ba69.png" loading="lazy" decoding="async"></p>
+</li>
+</ol>
+<h2 id="配置-2">配置</h2>
+<h3 id="远程ssh连接配置">远程ssh连接配置</h3>
+<ol>
+<li>NX板无线网卡外接天线连接好</li>
+<li>连接microHDMI接口到显示器</li>
+<li>输入密码进入桌面</li>
+<li>连接WIFI</li>
+<li>ctrl+alt+t打开一个终端获取本机ip，例如192.168.31.97</li>
+</ol>
+<pre><code class="language-plain">ifconfig
+</code></pre>
+<ol>
+<li>生成ssh密钥</li>
+</ol>
+<pre><code class="language-plain">ssh-keygen -t ed25519
+</code></pre>
+<ol>
+<li>添加主机（笔记本）的公钥到orin NX上，便于后续免密连接</li>
+</ol>
+<pre><code class="language-plain"># 主机（笔记本）默认已经在终端或git-bash页面生成过ssh密钥，若没有，参考上一步
+ssh-copy-id orin10@192.168.31.97
+# 输入yes，然后输入orin NX的密码
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/3f/3f4f4dec1c6e929c54df94eabae70fb23bd28e50320285ff31cd5163765a9e29.png" alt="1761305024670-6116ab88-7a3d-4ed1-bb5a-63-49a82abb3db3.png" loading="lazy" decoding="async"></p>
+<ol>
+<li>配置主机（笔记本）的.ssh/config文件</li>
+</ol>
+<pre><code class="language-plain">Host orin10
+    HostName 192.168.31.97
+    User orin10
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519
+</code></pre>
+<ol>
+<li>在VScode中使用ssh进行连接
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/59/59db46665a5d45dc2ca6c210771a37ad285e9eebc33681d1e74a0899607a8433.png" alt="1761305189967-9d413fd1-ffd9-492f-9faf-aa-df7b9159a67a.png" loading="lazy" decoding="async"></li>
+</ol>
+<h3 id="软件源更换">软件源更换</h3>
+<pre><code class="language-plain">sudo vim /etc/apt/sources.list
+</code></pre>
+<pre><code class="language-plain">deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-updates main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-updates main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-backports main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-backports main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-security main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-security main restricted universe multiverse
+# 预发布软件源，不建议启用
+# deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ focal-proposed main restricted universe multiverse
+# # deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ focal-proposed main restricted universe multiverse
+</code></pre>
+<h3 id="安装jtop可选">安装jtop（可选）</h3>
+<pre><code class="language-plain">sudo apt update &amp;&amp; sudo apt upgrade
+sudo apt install python3-pip -y
+sudo pip3 install -U jetson-stats
+sudo systemctl enable jtop.service #（设置开机自启）
+sudo systemctl start jtop.service #（立即启动服务）
+</code></pre>
+<h3 id="安装docker">安装docker</h3>
+<ol>
+<li>安装，orin NX有可能已经预装了docker</li>
+</ol>
+<pre><code class="language-plain">sudo apt-get update
+sudo apt-get install -y apt-transport-https ca-certificates curl gnupg lsb-release
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] \
+  https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/ubuntu \
+  $(lsb_release -cs) \
+  stable" | sudo tee /etc/apt/sources.list.d/docker.list &gt; /dev/null
+
+
+sudo apt-get update
+sudo apt-get install -y docker-ce docker-ce-cli containerd.io
+</code></pre>
+<ol>
+<li>添加用户到docker用户组</li>
+</ol>
+<pre><code class="language-plain">sudo groupadd docker     #添加docker用户组
+sudo gpasswd -a $USER docker     #将登陆用户加入到docker用户组中
+newgrp docker     #更新用户组
+docker ps    #测试docker命令是否可以使用sudo正常使用
+</code></pre>
+<h3 id="安装配置git">安装&amp;配置git</h3>
+<ol>
+<li>安装git，orin NX有可能已经预装了git</li>
+</ol>
+<pre><code class="language-plain">sudo apt-get install git
+</code></pre>
+<ol>
+<li>配置代理</li>
+</ol>
+<pre><code class="language-plain">配置git代理
+ git config --global http.proxy 192.168.31.6:7897
+ git config --global https.proxy 192.168.31.6:7897
+ 取消代理
+ git config --global --unset http.proxy
+ git config --global --unset https.proxy
+</code></pre>
+<ol>
+<li>配置用户名和邮箱</li>
+</ol>
+<pre><code class="language-plain">git config --global user.name "zhangrun"
+git config --global user.email zhangrun.hit@qq.com
+</code></pre>
+<ol>
+<li>配置默认编辑器vim</li>
+</ol>
+<pre><code class="language-plain">git config --global core.editor vim
+</code></pre>
+<ol>
+<li>将本机的公钥内容复制到github的设置中</li>
+</ol>
+<pre><code class="language-plain">cat ~/.ssh/id_ed25519.pub
+</code></pre>
+<blockquote>
+<p>[!note]- FastDrone-XI35 构建与飞控固件</p>
+<h2 id="拉取代码">拉取代码</h2>
+<pre><code class="language-plain">cd ~
+git clone git@github.com:Longer95479/Fast-Drone-XI35.git
+</code></pre>
+<h2 id="构建基础镜像">构建基础镜像</h2>
+<pre><code class="language-plain">cd ~/Fast-Drone-XI35/Docker/Dockerfile
+make jetson_base
+</code></pre>
+<p>构建成功后，会在orin NX中有一个镜像</p>
+<pre><code class="language-plain">docker image ls #查看orin NX中已有的镜像
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/8a/8a19d3d33bd5287a612307644876c75d0b139838d4a13832714c0c03d38d6552.png" alt="1761320691676-57658418-5bb1-4bbf-b325-75-23d76c5be6cb.png" loading="lazy" decoding="async"></p>
+<h2 id="构建工程镜像">构建工程镜像</h2>
+<ol>
+<li>加一个别名给基础镜像</li>
+</ol>
+<pre><code class="language-plain">docker tag fastdronexi35:orin_base_35.3.1 local/fastdronexi35:orin_base_35.3.1
+</code></pre>
+<ol>
+<li>构建工程镜像</li>
+</ol>
+<pre><code class="language-plain">make jetson
+</code></pre>
+<h2 id="构建容器">构建容器</h2>
+<ol>
+<li>进入目录执行脚本，会构建出一个容器</li>
+</ol>
+<pre><code class="language-plain">cd /home/orin10/Fast-Drone-XI35/Docker/Dockerfile
+./container_run.sh
+</code></pre>
+<h1 id="飞控烧录固件">飞控烧录固件</h1>
+<p>下载源码</p>
+<p>git clone git@github.com:PX4/PX4-Autopilot.git  --recursive</p>
+<p>安装依赖</p>
+<p>bash ./Tools/setup/ubuntu.sh</p>
+<p>安装zadig（安装DFU驱动）</p>
+<p><a href="https://micoair.com/download/4010/">https://micoair.com/download/4010/</a></p>
+<p>安装ST的官方烧录工具，可用于飞控的Bootloader和固件烧录</p>
+<p><a href="https://www.st.com/en/development-tools/stm32cubeprog.html#get-software">https://www.st.com/en/development-tools/stm32cubeprog.html#get-software</a></p>
+<p>安装QGround（PX4飞控的地面站软件）</p>
+<p><a href="http://qgroundcontrol.com/">http://qgroundcontrol.com/</a></p>
+<p>由于PX4官方的release的bootloader后缀名是.px4，烧录后不能用，所以bootloader需要自己编译</p>
+<p><a href="https://github.com/PX4/PX4-Autopilot/releases/tag/v1.16.1">https://github.com/PX4/PX4-Autopilot/releases/tag/v1.16.1</a><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/40/40c964fb75465274304223a7368fbbf89f69bcbeb40d67dfbe9291f5dcde3212.png" alt="1769476112529-400310f2-4c31-4829-ba3c-98-a9a1ca05835a.png" loading="lazy" decoding="async"></p>
+<p>make hkust_nxt-dual_bootloader</p>
+<p>make hkust_nxt-dual_default</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/b4/b41d88eadfbf47c7012614f18fa9db8313ed0c7c997f262a15741e237253c2ac.png" alt="1765801066584-4cde62b5-e3a8-48ea-8788-18-bffc527fdb8e.png" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/32/32edb508b1b19e09587c4b94a10901c2bd30a20db20fc3c6bd6eb9362431ace8.png" alt="1765801132099-ae0de793-a5d3-4ad3-bbb0-db-da7c0720434f.png" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/28/280c1f015be428ddea49a96cbcc4528d8365896d7254f81bb10230fc48988e8e.png" alt="1765801169035-ffb15e3d-b38a-4c24-a6c9-e2-e688a63e0794.png" loading="lazy" decoding="async"></p>
+<p>烧录编译的bootloader.elf</p>
+<p>通过QGround烧录github上的.px4固件</p>
+</blockquote>
+<blockquote>
+<p>[!note]- Orin NX刷机</p>
+<h1 id="orin-nx刷机">Orin NX刷机</h1>
+<p>官方教程提取码ntgy</p>
+<p><a href="https://www.yahboom.com/study/Orin-NX-SUPER">https://www.yahboom.com/study/Orin-NX-SUPER</a></p>
+<ul>
+<li>下载并安装官方 SDK Manager
+下载链接：<a href="https://developer.nvidia.cn/sdk-manager">https://developer.nvidia.cn/sdk-manager</a><br>
+官方文档：<a href="https://docs.nvidia.com/sdk-manager/">https://docs.nvidia.com/sdk-manager/</a></li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/dc/dcc4a3170b119ab5fc100ddaf837708609e65432917cd087065427df351a9016.png" alt="1758535630709-c3714b3f-b737-460b-bae3-04-e1e72c1eb74f.png" loading="lazy" decoding="async"></p>
+<p>sudo dpkg -i 安装</p>
+<ul>
+<li>配置 Jetson 到刷机模式
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/fb/fb9fd19a1b3bfddcc18c3de4ecea09c29cc0686da50cbe571944c4158f10ee63.jpg" alt="1758537409002-f4ea3332-ecc4-4edd-82ca-a6-58423bf87ec2.jpg" loading="lazy" decoding="async"></li>
+</ul>
+<p><strong>开发板：</strong></p>
+<p>用杜邦线或短接帽将 REC 引脚 与 GND 短接（左数3和4引脚），然后接上电源，插上外接屏幕，并通过USB线（TYPE C口连接Jetson，USB方口连接到电脑）连接到自己的Linux电脑上，通电，开机</p>
+<p><strong>小的载板：</strong></p>
+<p>按住REC按键通电开机</p>
+<ul>
+<li>打开之前安装的 SDK Manager 开始重装系统
+选择 Jetson，<strong>取消</strong> Host Machine的 勾选，此时 Target Hardware 那里会自动识别到连接的 Jetson 设备</li>
+</ul>
+<p>无人机上是5.1.5的环境</p>
+<p>具体步骤</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/12/12890942c3b531df2720ef032d8a028f609732baa562ce4caba05fa597dcc090.png" alt="1761281129861-b0fc12f2-b64c-4317-b369-4e-aaa6ca08f34d.png" loading="lazy" decoding="async"></p>
+<p>点击continue</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/ef/ef35aac1afe0a9d184a1fc4a34b93c436202a813772f0d4d4dbd2bf7f105a845.jpeg" alt="1758538562009-94c95b09-8446-4571-808d-58-e25363155830.jpeg" loading="lazy" decoding="async"></p>
+<p>点击continue刷机</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/4f/4fb9c962a5c8a916bff36a0e0e659c2db6c3ae60d9dd891d4fb1a5e86662cc3a.jpeg" alt="1758541969205-474c6ec8-4790-40a9-9a9b-6e-7a93e7af4fc6.jpeg" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/6a/6a8166c9545ee8f3ccda9d876825cdff0922cbe0dc94dbf55ed6cb0d077009bd.jpeg" alt="1758542310521-ff019937-c6de-4d0a-94c6-08-f0833ac6e8aa.jpeg" loading="lazy" decoding="async"></p>
+<p>点击flash</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/6b/6bf4e8eaa4f4113b0c3c1c1a1803f03c1c48976e097690270a046eb6857256c2.jpeg" alt="1758543251533-7cc85c66-d908-4888-a136-e5-1937edfa4134.jpeg" loading="lazy" decoding="async"></p>
+<p>点install</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/44/4451344cbcf1e65fedd20394de051522d0fe25a0b1d70822ffe092e2625ad31f.jpeg" alt="1758545224251-6f7c122c-8327-4175-866e-57-438d4ead380f.jpeg" loading="lazy" decoding="async"></p>
+<p>点finish</p>
+<ul>
+<li>换源</li>
+</ul>
+<pre><code class="language-bash">sudo vim /etc/apt/sources.list
+
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-updates main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-updates main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-backports main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-backports main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-security main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/ focal-security main restricted universe multiverse
+# 预发布软件源，不建议启用
+# deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ focal-proposed main restricted universe multiverse
+# # deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ focal-proposed main restricted universe multiverse
+</code></pre>
+<ul>
+<li>安装jtop</li>
+</ul>
+<pre><code class="language-bash">sudo apt update &amp;&amp; sudo apt upgrade
+sudo apt install python3-pip -y
+sudo pip3 install -U jetson-stats
+sudo systemctl enable jtop.service（设置开机自启）
+sudo systemctl start jtop.service（立即启动服务）
+</code></pre>
+</blockquote>
+<hr>
+<h1 id="ubuntu-2004">Ubuntu 20.04</h1>
+<h2 id="常用命令">常用命令</h2>
+<h3 id="必装">必装</h3>
+<ol>
+<li>
+<p>使用系统自动推荐最佳源服务器，或者手动编辑/etc/apt/source/list文件</p>
+</li>
+<li>
+<p>安装openssh-server</p>
+</li>
+<li>
+<p>安装clash-verge特殊版本</p>
+</li>
+<li>
+<p>生成ssh-key  <a href="#cgqnm">https://www.yuque.com/musk.zhang/vkgcww/lvi47mpgxdcbl8rh#CGQNM</a></p>
+</li>
+<li>
+<p>将client端的公钥内容复制到服务端的 ~/.ssh/authorized_keys</p>
+</li>
+<li>
+<p>vscode的config文件配置</p>
+</li>
+</ol>
+<pre><code class="language-bash">Host ubuntu-tp
+    HostName 192.168.31.23
+    User zhangrun
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519
+</code></pre>
+<ol>
+<li>安装必备软件</li>
+</ol>
+<pre><code class="language-bash">sudo apt install -y git vim net-tools curl wget build-essential htop unzip
+</code></pre>
+<h3 id="环境变量设置方法">环境变量设置方法</h3>
+<p>方法一：</p>
+<pre><code class="language-bash">export PATH=命令行路径:$PATH
+# 配置完后可以通过echo $PATH查看配置结果。
+# 生效方法：立即生效
+# 有效期限：临时改变，只能在当前的终端窗口中有效，当前窗口关闭后就会恢复原有的path配置
+# 用户局限：仅对当前用户
+</code></pre>
+<p>方法二：</p>
+<pre><code class="language-bash"># 通过修改.bashrc文件:
+sudo vim ~/.bashrc 
+# 在最后一行添上：
+export PATH=命令行路径:$PATH
+# 生效方法：（有以下两种）
+# 1、关闭当前终端窗口，重新打开一个新终端窗口就能生效
+# 2、输入“source ~/.bashrc”命令，立即生效
+# 有效期限：永久有效
+# 用户局限：仅对当前用户
+</code></pre>
+<p>方法三：</p>
+<pre><code class="language-bash"># 通过修改profile文件:
+sudo vim /etc/profile
+export PATH=命令行路径:$PATH
+# 生效方法（有以下两种）
+# 1：source /etc/profile
+# 有效性：只在当前终端生效
+# 2：系统重启
+# 有效期限：永久有效
+# 用户局限：对所有用户
+</code></pre>
+<p>方法四：</p>
+<pre><code class="language-bash"># 通过修改environment文件:
+sudo vim /etc/environment
+在PATH="/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin"中加入 
+":命令行路径"
+# 生效方法：系统重启
+# 有效期限：永久有效
+# 用户局限：对所有用户
+</code></pre>
+<h3 id="解压">解压</h3>
+<p>.tar文件</p>
+<pre><code class="language-bash">tar -xvf FileName.tar         # 解包
+tar -cvf FileName.tar DirName # 将DirName和其下所有文件（夹）打包
+</code></pre>
+<p>.gz</p>
+<pre><code class="language-bash">gunzip FileName.gz  # 解压1
+gzip -d FileName.gz # 解压2
+gzip FileName       # 压缩，只能压缩文件
+</code></pre>
+<p>.tar.gz .tgz</p>
+<pre><code class="language-bash">tar -zxvf FileName.tar.gz               # 解压
+tar -zcvf FileName.tar.gz DirName       # 将DirName和其下所有文件（夹）压缩
+tar -C DesDirName -zxvf FileName.tar.gz # 解压到目标路径
+</code></pre>
+<p>.zip</p>
+<pre><code class="language-bash">unzip FileName.zip          # 解压
+zip FileName.zip DirName    # 将DirName本身压缩
+zip -r FileName.zip DirName # 压缩，递归处理，将指定目录下的所有文件和子目录一并压缩
+</code></pre>
+<p>.rar</p>
+<pre><code class="language-bash">rar x FileName.rar      # 解压
+rar a FileName.rar DirName # 压缩
+</code></pre>
+<h3 id="查看用户目录剩余空间">查看用户目录剩余空间</h3>
+<pre><code class="language-bash">df -h ~
+</code></pre>
+<h3 id="查看指定位置的占用情况">查看指定位置的占用情况</h3>
+<pre><code class="language-bash"># 指定目录 按大小排序（替换路径即可）
+du -h --max-depth=1 /path/to/your/dir | sort -hr
+</code></pre>
+<h3 id="ubuntu连接硬盘挂载">ubuntu连接硬盘挂载</h3>
+<pre><code class="language-bash"># 硬盘接入后确认设备
+lsblk
+
+sda      931.5G  
+├─sda1   200M  
+└─sda2   931.3G  
+
+# 创建挂载点目录
+sudo mkdir -p /mnt/mydisk
+
+# 挂载
+sudo mount /dev/sda1 /mnt/mydisk
+
+# 检查挂载是否成功
+df -h | grep mydisk
+
+# 拷贝结束后卸载
+sudo umount /mnt/mydisk
+</code></pre>
+<h3 id="带进度条的copy命令">带进度条的copy命令</h3>
+<pre><code class="language-bash">rsync -ah --progress /mnt/mydisk/* ./
+</code></pre>
+<h3 id="查看文件大小">查看文件大小</h3>
+<pre><code class="language-bash">ls -lh fastdronexi35_orin.tar
+</code></pre>
+<h3 id="局域网内传输文件">局域网内传输文件</h3>
+<pre><code class="language-bash">rsync -avz --progress /path/to/local/file username@target_ip:/path/to/remote/directory/
+scp -v /path/to/local/file username@target_ip:/path/to/remote/directory/
+</code></pre>
+<h3 id="代理">代理</h3>
+<pre><code class="language-bash"># APT代理 重要 必须单独配
+sudo vim /etc/apt/apt.conf.d/proxy.conf
+Acquire::http::Proxy "http://127.0.0.1:7897";
+Acquire::https::Proxy "http://127.0.0.1:7897";
+
+sudo tee /etc/apt/apt.conf.d/95proxies &gt; /dev/null &lt;&lt;'EOF'
+Acquire::http::Proxy "http://127.0.0.1:7897";
+Acquire::https::Proxy "http://127.0.0.1:7897";
+EOF
+
+
+# 命令行设置代理，当前终端临时生效
+export DISPLAY=:1
+export http_proxy="http://127.0.0.1:7897"
+export https_proxy="http://127.0.0.1:7897"
+export all_proxy="socks5://127.0.0.1:7897"
+export HTTP_PROXY="$http_proxy"
+export HTTPS_PROXY="$https_proxy"
+export ALL_PROXY="$all_proxy"
+
+# 终端永久生效
+cat &lt;&lt;'EOF' &gt;&gt; ~/.bashrc
+export DISPLAY=:1
+export http_proxy="http://127.0.0.1:7897"
+export https_proxy="http://127.0.0.1:7897"
+export all_proxy="socks5://127.0.0.1:7897"
+export HTTP_PROXY="$http_proxy"
+export HTTPS_PROXY="$https_proxy"
+export ALL_PROXY="$all_proxy"
+EOF
+</code></pre>
+<h3 id="终端测试本地代理连接">终端测试本地代理连接</h3>
+<pre><code class="language-plain">curl -I -x http://127.0.0.1:7897 https://www.google.com
+</code></pre>
+<h3 id="服务器添加用户及权限">服务器添加用户及权限</h3>
+<pre><code class="language-bash">sudo adduser alice #添加新用户
+sudo usermod -aG sudo alice #添加权限
+su - k1928-c #切换用户
+</code></pre>
+<h3 id="ubuntu立刻关机">ubuntu立刻关机</h3>
+<pre><code class="language-bash">sudo shutdown now
+sudo poweroff
+</code></pre>
+<hr>
+<h2 id="miniconda">Miniconda</h2>
+<p>下载最新版 Miniconda（Python 3，x86_64）</p>
+<pre><code class="language-bash">wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+</code></pre>
+<p>安装程序</p>
+<pre><code class="language-bash">bash Miniconda3-latest-Linux-x86_64.sh
+</code></pre>
+<p>**阅读并接受协议，**输入 <code>Enter</code> 翻页，最后输入：yes</p>
+<p><strong>安装路径</strong>，默认路径：</p>
+<pre><code class="language-plain">/home/你的用户名/miniconda3
+</code></pre>
+<p>直接回车即可（推荐）</p>
+<p><strong>是否初始化 conda</strong></p>
+<pre><code class="language-plain">Do you wish the installer to initialize Miniconda3 by running conda init? [yes|no]
+</code></pre>
+<p><strong>建议输入：yes</strong></p>
+<hr>
+<p>激活并验证安装</p>
+<ol>
+<li>重新加载 shell</li>
+</ol>
+<pre><code class="language-bash">source ~/.bashrc
+</code></pre>
+<ol>
+<li>验证 conda 是否可用</li>
+</ol>
+<pre><code class="language-bash">conda --version
+</code></pre>
+<p>若输出类似：</p>
+<pre><code class="language-plain">conda 24.x.x
+</code></pre>
+<p>说明安装成功。</p>
+<hr>
+<p>基础配置（强烈建议）</p>
+<ol>
+<li>配置国内镜像（清华源）</li>
+</ol>
+<pre><code class="language-bash">conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/
+conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/
+conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/r/
+conda config --set show_channel_urls yes
+</code></pre>
+<hr>
+<ol>
+<li>禁止默认进入 base 环境（推荐）</li>
+</ol>
+<pre><code class="language-bash">conda config --set auto_activate_base false
+</code></pre>
+<p>重新打开终端后，base 不会自动激活。</p>
+<hr>
+<p>创建与使用环境（示例）</p>
+<ol>
+<li>创建 Python 3.9 环境</li>
+</ol>
+<pre><code class="language-bash">conda create -n py39 python=3.9
+</code></pre>
+<ol>
+<li>激活环境</li>
+</ol>
+<pre><code class="language-bash">conda activate py39
+</code></pre>
+<ol>
+<li>退出环境</li>
+</ol>
+<pre><code class="language-bash">conda deactivate
+</code></pre>
+<hr>
+<p>卸载 Miniconda（如需要）</p>
+<pre><code class="language-bash">rm -rf ~/miniconda3
+rm -f ~/.condarc
+rm -f ~/.bashrc
+</code></pre>
+<p>然后重新打开终端。</p>
+<p>常用命令</p>
+<pre><code class="language-plain"># 查看所有环境
+conda env list
+
+# 创建新环境
+conda create -n 环境名 python=3.10
+
+# 激活、退出环境
+conda activate 环境名
+conda deactivate
+
+# 删除环境
+conda remove -n 环境名 --all
+
+# 查看当前环境安装的包
+conda list
+
+# 导出环境配置
+conda env export &gt; environment.yml
+
+# 从配置文件创建环境
+conda env create -f environment.yml
+
+# 配置代理
+conda config --set proxy_servers.http http://192.168.31.6:7897
+conda config --set proxy_servers.https http://192.168.31.6:7897
+conda config --set ssl_verify false
+
+# pip配置代理
+mkdir -p ~/.pip
+nano ~/.pip/pip.conf
+
+[global]
+proxy = http://127.0.0.1:7897
+
+</code></pre>
+<p>conda的虚拟环境迁移到另一台设备的conda中</p>
+<pre><code class="language-bash"># 旧设备上
+conda activate 你的环境名
+conda export --from-history --format=environment-yaml --file environment.yml
+# 新设备
+conda create --file environment.yml
+
+# 尽可能全部一致，包括平台
+conda activate 你的环境名
+conda export --format=explicit --file explicit.txt
+# 新机器
+conda create -n 新环境名 --file explicit.txt
+
+</code></pre>
+<h2 id="cuda和cudnn">CUDA和cuDNN</h2>
+<p>GTX 1660 Super（Turing）支持：</p>
+<p>命令行输入nvidia-smi</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/3c/3cc5130b0474e7022c9b4698988ed6b629bee69111f8619f000932474724ef9b.png" alt="1768480054996-05ef94d0-004d-454e-8e95-51-94e0f8aa5b17.png" loading="lazy" decoding="async"></p>
+<p>右边的CUDA Version:12.2是指显卡支持的最高CUDA版本，并不是当前的安装版本</p>
+<p>安装CUDA11.8，CUDA的版本和使用的pytorch版本有关，YOPO的pytorch使用的是torch==2.4.1+cu118，所以安装这个版本的CUDA</p>
+<p>CUDA和cuDNN安装在宿主机上，pytorch安装在conda的虚拟环境里</p>
+<pre><code class="language-plain">wget https://developer.download.nvidia.com/compute/cuda/11.8.0/local_installers/cuda_11.8.0_520.61.05_linux.run
+
+sudo sh cuda_11.8.0_520.61.05_linux.run
+
+</code></pre>
+<p>注意里面会提示显卡驱动冲突，选择continue，在后面的时候不要安装NVIDIA Driver</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/4c/4c74018165e0c43b392004def2247d588e269f42fb6c4fc3217d2cf42a982d32.png" alt="1768481392944-021822e6-04a4-42f8-ac0e-14-cac3b8ea6a5a.png" loading="lazy" decoding="async"></p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/fa/fab611ff653096dee2079784913afa80fa1f348c9748f5d1e81e8c5b2ffd5a32.png" alt="1768481412447-b2a7c56d-2810-4489-91cb-d1-ff8a3dab517f.png" loading="lazy" decoding="async"></p>
+<p>accept</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/89/89c47b10245333dcd950944101addc219862e447a333d22ef7addf82c88721f0.png" alt="1768481489937-c4e1f107-6242-43fe-875c-67-02a01fbaa511.png" loading="lazy" decoding="async"></p>
+<p>只选择CUDA Toolkit 11.8，选择install</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/3f/3f43533b040c05df490e9d4d5d98073fefad8462f7c9dbe03411ae856ac66238.png" alt="1768481663804-70ceede3-6256-4748-9d24-8e-c62b4bf5568e.png" loading="lazy" decoding="async"></p>
+<p>安装成功</p>
+<p>配置环境变量：</p>
+<pre><code class="language-plain"> vim ~/.bashrc
+</code></pre>
+<p>添加</p>
+<pre><code class="language-plain"># CUDA
+export CUDA_HOME=/usr/local/cuda-11.8
+export PATH=$CUDA_HOME/bin:$PATH
+export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$LD_LIBRARY_PATH
+# CUDA
+</code></pre>
+<pre><code class="language-plain">source ~/.bashrc
+</code></pre>
+<p>验证：nvcc -V</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/d6/d6b1b558fd4cc186ad2a9c01e210cb8b0276f98ba93a532ebdd1b860b026816c.png" alt="1768481809887-53b340e3-b2d0-4de4-bf4e-1d-427c53f26fec.png" loading="lazy" decoding="async"></p>
+<p>安装cuDNN</p>
+<p><a href="https://developer.nvidia.com/cudnn">https://developer.nvidia.com/cudnn</a></p>
+<p>如果你只用 PyTorch 进行训练 / 推理，实际上可以“完全不安装系统级 cuDNN，PyTorch cu118 wheel <strong>自带 cuDNN</strong></p>
+<h2 id="tensorrt">tensorRT</h2>
+<p>在 Conda 环境里安装 TensorRT Python wheel</p>
+<pre><code class="language-plain"># 1. 建议先升级 pip 确保兼容性
+pip install --upgrade pip
+# 2. 安装 TensorRT (这会默认安装最新的稳定版)
+pip install nvidia-tensorrt
+# 3. (可选) 如果你需要额外的插件或推理工具，可以安装：
+pip install nvidia-tensorrt[extra]
+</code></pre>
+<p>测试</p>
+<pre><code class="language-plain">python -c "import tensorrt; print('TensorRT 版本:', tensorrt.__version__)"
+</code></pre>
+<h2 id="torch2trt">torch2trt</h2>
+<p>在虚拟环境中安装，虚拟环境需要有torch和tensorrt</p>
+<pre><code class="language-plain">conda activate &lt;your_env&gt;
+
+git clone https://github.com/NVIDIA-AI-IOT/torch2trt
+cd torch2trt
+python setup.py install
+
+</code></pre>
+<h2 id="clangd">Clangd</h2>
+<pre><code class="language-bash"># 下载 LLVM 官方签名密钥
+wget https://apt.llvm.org/llvm-snapshot.gpg.key
+sudo apt-key add llvm-snapshot.gpg.key
+
+# 添加 LLVM 仓库（以 clang 16 为例）
+sudo add-apt-repository "deb http://apt.llvm.org/focal/ llvm-toolchain-focal-16 main"
+
+# 更新 apt 索引
+sudo apt update
+
+sudo apt install clangd-16
+# 创建软链接
+sudo update-alternatives --install /usr/bin/clangd clangd /usr/bin/clangd-16 100
+sudo update-alternatives --config clangd
+</code></pre>
+<h2 id="clang-format">Clang-format</h2>
+<pre><code class="language-bash">sudo apt update
+sudo apt install clang-format
+</code></pre>
+<h2 id="ceres">Ceres</h2>
+<ul>
+<li>卸载Ceres
+Ceres只有一个库文件在"/usr/local/lib/“中，并且所有的头文件都在”/usr/local/include/ceres/"中，卸载就是很简单的两步</li>
+</ul>
+<pre><code class="language-bash">sudo rm -r /usr/local/lib/cmake/Ceres
+sudo rm -rf /usr/local/include/ceres /usr/local/lib/libceres.a
+</code></pre>
+<ul>
+<li>安装Ceres</li>
+</ul>
+<pre><code class="language-bash"># ①下载最新版Ceres
+# ②放到合适的位置，安装
+
+mkdir build &amp;&amp; cd build
+cmake ..
+make
+sudo make install
+</code></pre>
+<h2 id="ros">ROS</h2>
+<p><a href="https://zhuanlan.zhihu.com/p/515361781%29">https://zhuanlan.zhihu.com/p/515361781)</a></p>
+<p>安装ROS Noetic ubuntu20</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install -y curl gnupg2 lsb-release software-properties-common
+sudo add-apt-repository universe
+
+sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+
+echo "deb [signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/ros1.list &gt; /dev/null
+
+sudo apt update
+
+sudo apt install -y ros-noetic-desktop-full
+sudo apt install -y python3-rosdep
+sudo rosdep init
+rosdep update
+
+echo "source /opt/ros/noetic/setup.bash" &gt;&gt; ~/.bashrc
+source ~/.bashrc
+</code></pre>
+<p>安装ROS Humble ubuntu22</p>
+<pre><code class="language-bash">sudo apt install -y software-properties-common
+sudo add-apt-repository universe
+
+sudo apt update &amp;&amp; sudo apt install -y curl
+
+ROS_APT_SOURCE_VERSION=$(curl -s https://api.github.com/repos/ros-infrastructure/ros-apt-source/releases/latest | grep -F '"tag_name":' | awk -F'"' '{print $4}')
+
+curl -L -o /tmp/ros2-apt-source.deb "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-apt-source_${ROS_APT_SOURCE_VERSION}.$(. /etc/os-release &amp;&amp; echo ${UBUNTU_CODENAME})_all.deb"
+
+sudo dpkg -i /tmp/ros2-apt-source.deb
+
+sudo apt update
+
+sudo apt install -y ros-humble-desktop
+echo "source /opt/ros/humble/setup.bash" &gt;&gt; ~/.bashrc
+source ~/.bashrc
+sudo apt install -y python3-colcon-common-extensions python3-rosdep python3-vcstool
+
+sudo rosdep init
+rosdep update
+</code></pre>
+<p>catkin_make生成compile_commands.json</p>
+<pre><code class="language-bash">catkin_make -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+</code></pre>
+<p>安装plotjuggler</p>
+<pre><code class="language-bash">sudo apt install ros-noetic-plotjuggler-ros
+# 启动：
+rosrun plotjuggler plotjuggler
+</code></pre>
+<p>录制rosbag</p>
+<pre><code class="language-bash">rosbag record -O turtle_data.bag /turtle1/cmd_vel /turtle1/pose
+rosbag record -O turtle_data.bag -a
+</code></pre>
+<blockquote>
+<p>[!note]- ros多机</p>
+<p>主机192.168.31.123</p>
+<pre><code class="language-plain">export ROS_MASTER_URI=http://192.168.31.97:11311
+export ROS_IP=192.168.31.123
+unset ROS_HOSTNAME
+</code></pre>
+<p>orin 192.168.31.97</p>
+<pre><code class="language-plain">export ROS_MASTER_URI=http://192.168.31.97:11311
+export ROS_IP=192.168.31.97
+unset ROS_HOSTNAME
+</code></pre>
+</blockquote>
+<h2 id="git">Git</h2>
+<p>重新链接远程仓库</p>
+<pre><code class="language-bash"># 查看远程地址详细信息
+git remote -vv 
+
+# 重新设置新的地址
+git remote set-url origin https://github.com/HIT-zhangrun/my_note.git 重新设置新的地址
+</code></pre>
+<ul>
+<li>git设置为http代理后需要使用个人令牌作为密码
+<a href="https://github.com/settings/personal-access-tokens">https://github.com/settings/personal-access-tokens</a></li>
+</ul>
+<p>分支</p>
+<pre><code class="language-bash"># git查看远程所有分支
+git branch -a
+
+# git切换到远程分支
+git checkout -b 本地分支名 origin/远程分支名
+
+# git把所有的提交合并
+git rebase -i --root
+
+# git删除本地分支
+git branch -D xxx
+</code></pre>
+<p>git清除缓存（重写gitignore）</p>
+<pre><code class="language-bash">git rm -r --cached . 
+git add . 
+git commit -m 
+git push origin master 
+</code></pre>
+<p>配置git代理</p>
+<pre><code class="language-bash">git config --global http.proxy 127.0.0.1:7897
+git config --global https.proxy 127.0.0.1:7897
+git config --global --unset http.proxy
+git config --global --unset https.proxy
+</code></pre>
+<p>配置ssh代理</p>
+<pre><code class="language-bash"> # 创建~/.ssh/config文件
+ # 写入
+ # &gt;&gt;&gt; configure_proxy github ssh &gt;&gt;&gt;
+Host github.com
+    HostName ssh.github.com
+    User git
+    Port 443
+    ProxyCommand nc -X connect -x 127.0.0.1:7897 %h %p
+# &lt;&lt;&lt; configure_proxy github ssh &lt;&lt;&lt;
+
+</code></pre>
+<p>配置global</p>
+<pre><code class="language-bash">git config --global user.name "zhangrun"
+git config --global user.email "1139135655@qq.com"
+git config --global core.editor vim
+</code></pre>
+<p>生成ssh密钥</p>
+<pre><code class="language-bash">ssh-keygen -t ed25519
+cat ~/.ssh/id_ed25519.pub
+
+# 复制.pub公钥内的内容到github上
+# 测试连接  
+ssh -T git@github.com
+</code></pre>
+<p>设置远端分支</p>
+<pre><code class="language-bash">git branch --set-upstream-to=&lt;远程仓库名&gt;/&lt;远程分支名&gt; &lt;本地分支名&gt;
+</code></pre>
+<p>git打patch</p>
+<pre><code class="language-bash"># 生成当前 HEAD 指向的 commit 的 patch（-1 表示仅最近1个 commit）
+git format-patch -1 HEAD
+
+# 应用 patch（保留提交历史，推荐使用 git am）
+git am 0001-commit-message.patch
+</code></pre>
+<p>submodule</p>
+<pre><code class="language-bash">git clone --recurse-submodules &lt;仓库地址&gt;
+</code></pre>
+<h2 id="docker">docker</h2>
+<p>安装</p>
+<pre><code class="language-bash">sudo apt-get update
+sudo apt-get install -y apt-transport-https ca-certificates curl gnupg lsb-release
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] \
+  https://mirrors.tuna.tsinghua.edu.cn/docker-ce/linux/ubuntu \
+  $(lsb_release -cs) \
+  stable" | sudo tee /etc/apt/sources.list.d/docker.list &gt; /dev/null
+
+
+sudo apt-get update
+sudo apt-get install -y docker-ce docker-ce-cli containerd.io
+
+sudo groupadd docker     #添加docker用户组
+sudo gpasswd -a $USER docker     #将登陆用户加入到docker用户组中
+newgrp docker     #更新用户组
+docker ps    #测试docker命令是否可以使用sudo正常使用
+</code></pre>
+<p>安装 nvidia-container-toolkit</p>
+<pre><code class="language-bash">sudo apt-get update &amp;&amp; sudo apt-get install -y --no-install-recommends \
+  ca-certificates curl gnupg2
+
+curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey | \
+  sudo gpg --dearmor -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg &amp;&amp; \
+curl -s -L https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list | \
+  sed 's#deb https://#deb [signed-by=/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg] https://#g' | \
+  sudo tee /etc/apt/sources.list.d/nvidia-container-toolkit.list
+
+sudo apt-get update
+
+sudo apt-get install -y nvidia-container-toolkit
+
+sudo nvidia-ctk runtime configure --runtime=docker
+sudo systemctl restart docker
+</code></pre>
+<p>添加镜像源</p>
+<pre><code class="language-bash">sudo mkdir -p /etc/docker
+
+sudo tee /etc/docker/daemon.json &lt;&lt;-'EOF'
+{
+    "registry-mirrors": [
+        "https://docker.m.daocloud.io",
+        "https://dockerproxy.com",
+        "https://docker.nju.edu.cn",
+        "https://docker.mirrors.ustc.edu.cn"
+    ]
+}
+EOF
+
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+</code></pre>
+<p>docker配置代理</p>
+<pre><code class="language-plain">sudo mkdir -p /etc/systemd/system/docker.service.d
+sudo nano /etc/systemd/system/docker.service.d/http-proxy.conf
+
+#写入以下
+[Service]
+# 替换为你的本地代理端口（常见 7890/8888/10809）
+Environment="HTTP_PROXY=http://127.0.0.1:7890"
+Environment="HTTPS_PROXY=http://127.0.0.1:7890"
+Environment="NO_PROXY=localhost,127.0.0.1,.docker.internal"
+
+# 重启
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+</code></pre>
+<p>镜像</p>
+<pre><code class="language-bash"># 拉取镜像（默认 latest）
+docker pull &lt;镜像名&gt;[:tag]
+
+# 列出本地镜像
+docker images
+
+# 删除镜像
+docker rmi &lt;镜像ID/镜像名&gt;
+
+# 在当前目录根据 Dockerfile 构建镜像
+docker build -t &lt;镜像名&gt;:&lt;tag&gt; .
+
+# 导出镜像到文件
+docker save -o &lt;文件.tar&gt; &lt;镜像名&gt;
+
+# 从文件导入镜像
+docker load -i &lt;文件.tar&gt;
+
+# 导出容器为镜像
+docker commit 容器ID或名字 新镜像名字:版本号
+</code></pre>
+<p>容器</p>
+<pre><code class="language-bash"># 查看正在运行的容器
+docker ps
+
+# 查看所有容器（包括已退出的）
+docker ps -a
+
+# 新建并进入容器（交互模式）
+docker run -it --name &lt;容器名&gt; &lt;镜像名&gt;
+
+# 后台运行容器
+docker run -d --name &lt;容器名&gt; &lt;镜像名&gt;
+
+# 进入已运行的容器
+docker exec -it &lt;容器名/ID&gt; bash
+
+# 启动已停止的容器
+docker start &lt;容器名/ID&gt;
+
+# 停止容器
+docker stop &lt;容器名/ID&gt;
+
+# 重启容器
+docker restart &lt;容器名/ID&gt;
+
+# 删除容器
+docker rm &lt;容器名/ID&gt;
+
+# 实时查看容器日志
+docker logs -f &lt;容器名&gt;
+
+# 查看容器内运行的进程
+docker top &lt;容器名&gt;
+
+# 导出容器为镜像
+docker commit 容器ID或名字 新镜像名字:版本号
+</code></pre>
+<p>数据卷</p>
+<pre><code class="language-bash"># 列出所有数据卷
+docker volume ls
+
+# 创建数据卷
+docker volume create &lt;卷名&gt;
+
+# 查看卷的详细信息
+docker volume inspect &lt;卷名&gt;
+
+# 删除数据卷
+docker volume rm &lt;卷名&gt;
+
+# 挂载数据卷到容器
+docker run -v &lt;卷名&gt;:&lt;容器内路径&gt; &lt;镜像名&gt;
+</code></pre>
+<p>网络</p>
+<pre><code class="language-bash"># 查看所有网络
+docker network ls
+
+# 创建网络
+docker network create &lt;网络名&gt;
+
+# 查看网络详情
+docker network inspect &lt;网络名&gt;
+
+# 将容器连接到网络
+docker network connect &lt;网络名&gt; &lt;容器名&gt;
+
+# 将容器移出网络
+docker network disconnect &lt;网络名&gt; &lt;容器名&gt;
+</code></pre>
+<p>系统清理</p>
+<pre><code class="language-bash"># 查看 Docker 占用空间
+docker system df
+
+# 清理无用的容器、网络、镜像
+docker system prune -f
+
+# 删除无用镜像
+docker image prune -a -f
+
+# 删除已停止的容器
+docker container prune -f
+
+# 删除无用数据卷
+docker volume prune -f
+</code></pre>
+<p>启动容器（GPU）</p>
+<pre><code class="language-bash">docker run --entrypoint bash -it \
+	--user root \
+  --runtime=nvidia --gpus all \
+  --shm-size=16g \
+  -e "ACCEPT_EULA=Y" --privileged \
+  --network=host \
+  --ipc host \
+  --name ${CTN_NAME} \
+  -e "PRIVACY_CONSENT=Y" \
+  -e DISPLAY=$DISPLAY \
+	-e NVIDIA_VISIBLE_DEVICES=all \
+  -e NVIDIA_DRIVER_CAPABILITIES=compute,utility,graphics,display \
+  -e QT_X11_NO_MITSHM=1 \
+  -v /tmp/.X11-unix:/tmp/.X11-unix:rw \
+	-v /home/${USER}:/root/host_home \
+  -v /home/${USER}/code:/root/code \
+	-v /mnt/k1928data01:/mnt/k1928data01 \
+	-v /mnt/k1928data02:/mnt/k1928data02 \
+  -v ${HOME}/.ssh/ctn-ssh:/root/.ssh \
+  -v "$HOME/.codex:/host-codex" \
+	${IMAGE_NAME}
+
+# WSL
+docker run --entrypoint bash -it \
+  --gpus all \
+  --shm-size=16g \
+  -e "ACCEPT_EULA=Y" --privileged \
+  --network=host \
+  --device=/dev/dxg \
+  --name yopo \
+  -e "PRIVACY_CONSENT=Y" \
+  -e DISPLAY=$DISPLAY \
+  -e QT_X11_NO_MITSHM=1 \
+  -v /tmp/.X11-unix:/tmp/.X11-unix \
+  -e WAYLAND_DISPLAY=$WAYLAND_DISPLAY \
+  -e XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR \
+  -e PULSE_SERVER=$PULSE_SERVER \
+  -e LD_LIBRARY_PATH=/usr/lib/wsl/lib:/opt/ros/noetic/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 \
+  -v /tmp/.X11-unix:/tmp/.X11-unix \
+  -v /mnt/wslg:/mnt/wslg \
+  -v /usr/lib/wsl:/usr/lib/wsl \
+  -v /home/zhangrun/code:/root/code \
+  yopo:latest
+</code></pre>
+<blockquote>
+<p>[!note]- docker跨平台构建镜像</p>
+<p>前置需要安装：</p>
+<ul>
+<li>Docker Engine</li>
+<li>Docker Buildx 插件</li>
+<li><code>make</code>、<code>git</code></li>
+<li>ARM64 binfmt/QEMU：由 <code>tonistiigi/binfmt</code> 命令注册，无需提前装 CUDA/JetPack</li>
+</ul>
+<p>前置环境安装</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install -y \
+  ca-certificates \
+  curl \
+  git \
+  make
+
+# buildx
+docker version
+docker buildx version
+sudo apt install -y docker-buildx-plugin
+
+# 注册 QEMU ARM64，验证最后的输出为aarch64
+sudo docker run --privileged --rm \
+  tonistiigi/binfmt --install arm64
+
+sudo docker run --rm --platform linux/arm64 \
+  alpine:3.20 uname -m
+</code></pre>
+<p>有的项目的makefile文件中配置了平台</p>
+<pre><code class="language-plain">JETSON_PLATFORM ?= linux/arm64
+</code></pre>
+<p>所以执行：</p>
+<pre><code class="language-plain">make jetson
+</code></pre>
+</blockquote>
+<blockquote>
+<p>[!note]- 从别的设备转移镜像</p>
+<ol>
+<li>别的机型的image list</li>
+</ol>
+<pre><code class="language-bash">REPOSITORY            TAG                IMAGE ID       CREATED        SIZE
+fastdronexi35         orin               a9e7d1623021   2 months ago   18.2GB
+local/fastdronexi35   orin_base_35.3.1   17459a82b3fa   2 months ago   16.9GB
+fastdronexi35         orin_base_35.3.1   17459a82b3fa   2 months ago   16.9GB
+</code></pre>
+<ol>
+<li>将他们打包成tar文件</li>
+</ol>
+<pre><code class="language-bash">sudo docker save -o ./fastdronexi35_orin.tar fastdronexi35:orin
+sudo docker save -o ./fastdronexi35_orin_base.tar fastdronexi35:orin_base_35.3.1
+</code></pre>
+<ol>
+<li>SCP发送到目标机器</li>
+</ol>
+<pre><code class="language-bash">scp fastdronexi35_orin.tar user@192.168.xxx.xxx:/home/user/
+</code></pre>
+<ol>
+<li>在目标机器加载镜像</li>
+</ol>
+<pre><code class="language-bash">docker load -i fastdronexi35_orin_base.tar
+docker load -i fastdronexi35_orin.tar
+</code></pre>
+</blockquote>
+<p>拉取ubuntu18+ros melodic开发</p>
+<pre><code class="language-bash">docker pull osrf/ros:melodic-desktop-full-bionic
+
+在宿主机上运行此命令，可以使docker中的窗口可视化
+xhost +local:docker
+docker启动时加入参数 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix
+
+启动容器
+docker run -it --name ros-melodic-dev  --privileged=true --net=host  -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v /home/zhangrun/code:/root/code  osrf/ros:melodic-desktop-full-bionic  /bin/bash -c "source /opt/ros/melodic/setup.bash &amp;&amp; bash" 
+</code></pre>
+<p>容器中修改ssh端口</p>
+<pre><code class="language-bash">apt-get install -y openssh-server xauth
+cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak
+sed -i 's/^#\?Port .*/Port 2222/' /etc/ssh/sshd_config
+grep -q '^Port ' /etc/ssh/sshd_config || echo 'Port 2222' &gt;&gt; /etc/ssh/sshd_config
+mkdir -p /run/sshd
+chmod 0755 /run/sshd
+sshd -t
+/usr/sbin/sshd
+</code></pre>
+<p>docker里面终端显示中文为乱码</p>
+<p>在~/.bashrc中添加</p>
+<pre><code class="language-bash">export LANG=C.UTF-8
+export LC_ALL=C.UTF-8
+export LESSCHARSET=utf-8
+</code></pre>
+<h2 id="cpolar内网穿透">Cpolar内网穿透</h2>
+<pre><code class="language-bash">curl -L https://www.cpolar.com/static/downloads/install-release-cpolar.sh | sudo bash
+
+cpolar version
+
+# 在网页后台找到token输入到命令行
+cpolar authtoken xxxxxxx
+
+sudo systemctl enable cpolar
+sudo systemctl start cpolar
+
+# 访问127.0.0.1:9200进行配置
+</code></pre>
+<h2 id="screen">screen</h2>
+<pre><code class="language-bash"># 启动一个新的终端
+screen -S xxx
+
+# 在内部双开一个窗口
+ctrl+a, c
+
+# detach
+ctrl+a, d
+
+# 重新连接
+screen -r xxx
+</code></pre>
+<h2 id="terminator">Terminator</h2>
+<p>安装</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install terminator
+</code></pre>
+<h2 id="codex-ubuntu-cli">codex ubuntu CLI</h2>
+<pre><code class="language-bash"># 添加 NodeSource 仓库
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+# 安装 Node.js
+sudo apt-get install -y nodejs
+
+# Ubuntu/Debian
+sudo apt update &amp;&amp; sudo apt install nodejs npm
+
+# CentOS/RHEL/Fedora
+sudo dnf install nodejs npm
+
+node --version
+npm --version
+
+npm i -g @openai/codex --registry=https://registry.npmmirror.com
+
+codex --version
+</code></pre>
+<h3 id="使用中转api">使用中转api</h3>
+<p>~/.codex/config.toml</p>
+<pre><code class="language-bash">model_provider = "codexcn"
+model = "gpt-5.5"
+model_reasoning_effort = "high"
+network_access = "enabled"
+disable_response_storage = true
+windows_wsl_setup_acknowledged = true
+model_verbosity = "high"
+
+[model_providers.codexcn]
+name = "codexcn"
+base_url = "https://api2.codexcn.com/v1"
+wire_api = "responses"
+requires_openai_auth = true
+
+[windows]
+sandbox = "elevated"
+
+</code></pre>
+<p>~/.codex/auth.json</p>
+<pre><code class="language-bash">{
+  "OPENAI_API_KEY": "your-api-key-here"
+}
+</code></pre>
+<h3 id="恢复对话">恢复对话</h3>
+<pre><code class="language-bash">请帮我恢复 Codex 切换 provider 后不可见的历史会话。
+
+目标 provider 是 codexcn。
+
+请先检查我的 ~/.codex/config.toml、~/.codex/sessions 和 ~/.codex/state_5.sqlite。
+
+执行前请提醒我关闭 Codex Desktop、Codex CLI 或其他正在使用 ~/.codex 的进程。
+
+执行后请告诉我备份目录、恢复命令，以及如何确认历史会话已经重新可见。
+</code></pre>
+<hr>
+<h1 id="windows">Windows</h1>
+<h2 id="windows设备间文件共享">Windows设备间文件共享</h2>
+<blockquote>
+<p>[!note]- Windows设备间文件共享</p>
+<p><a href="https://blog.csdn.net/talent_youchen/article/details/137042819">https://blog.csdn.net/talent_youchen/article/details/137042819</a></p>
+<ol>
+<li>网络设置，更改高级<a href="https://so.csdn.net/so/search?q=%E5%85%B1%E4%BA%AB%E8%AE%BE%E7%BD%AE&amp;spm=1001.2101.3001.7020">共享设置</a>，将专用、来宾或公用、所有网络的网络发现和文件和打印机共享打开并保存更改。
+在所有网络这设置无<a href="https://so.csdn.net/so/search?q=%E5%AF%86%E7%A0%81%E4%BF%9D%E6%8A%A4&amp;spm=1001.2101.3001.7020">密码保护</a>并保存</li>
+</ol>
+<p>最后关闭防火墙</p>
+<ol>
+<li>共享我们的文件夹
+点击下拉，添加everyone这个用户</li>
+</ol>
+<p>添加之后赋予用户读写取权限，然后点击共享，这个时候你的文件就共享成功</p>
+<ol>
+<li>设置共享文件的相关服务
+用win+R，然后输入services.msc打开服务配置界面</li>
+</ol>
+<p>然后在此处下图两服务（Function Discovery Provider Host、Function Discovery Resource Publication、UPnP Device Host、SSDP Discovery）运行，并设置自动启动，选中服务，右键属性，进去设置自动，并启动</p>
+<ol>
+<li>按住win键，并输入"功能"搜索，然后点击启动或管理Windows功能
+将下列几个服务打开，然后确定完后，重启计算机</li>
+</ol>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/6d/6dec38f9027594f6259fc7436fc5c168e93c2792a88024c479eef6e64aedea48.png" alt="1761538836372-22a214ce-7039-45ec-8f47-32-79115af24e1b.png" loading="lazy" decoding="async"></p>
+<ol>
+<li>使用另一台计算机访问</li>
+</ol>
+</blockquote>
+<h2 id="wsl安装ubuntu22">WSL安装ubuntu22</h2>
+<pre><code class="language-bash"># 管理员终端
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+bcdedit /set hypervisorlaunchtype auto
+
+# 在 BIOS 中启用虚拟化
+
+# 安装wsl
+wsl --install --no-distribution
+wsl --update
+wsl --set-default-version 2
+wsl --install -d Ubuntu-22.04
+
+# 换源
+sudo cp /etc/apt/sources.list /etc/apt/sources.list.bak
+sudo tee /etc/apt/sources.list &lt;&lt;-'EOF'
+# 默认注释了源码镜像以提高 apt update 速度，如有需要可自行取消注释
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy-updates main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy-updates main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy-backports main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy-backports main restricted universe multiverse
+deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy-security main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy-security main restricted universe multiverse
+
+# 预发布软件源，不建议启用
+# deb https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy-proposed main restricted universe multiverse
+# deb-src https://mirrors.tuna.tsinghua.edu.cn/ubuntu/ jammy-proposed main restricted universe multiverse
+EOF
+
+# 安装常用软件
+sudo apt update
+sudo apt upgrade -y
+sudo apt install -y \
+  ca-certificates \
+  curl \
+  gnupg \
+  lsb-release \
+  x11-apps \
+  mesa-utils \
+  dbus-x11 \
+  git
+
+# 安装docker desktop 不需要安装nvidia-container-toolkit
+# Settings &gt; General，勾选 Use WSL 2 based engine
+# Settings &gt; Resources &gt; WSL Integration，打开 Ubuntu-22.04
+
+</code></pre>
+<p>wsl迁移</p>
+<pre><code class="language-bash"># 列出所有wsl
+wsl -l -v
+
+# 关闭wsl
+wsl --shutdown
+
+# 创建导出目录并导出
+mkdir D:\WSL\Ubuntu-22.04
+wsl --export Ubuntu-22.04 D:\WSL\Ubuntu-22.04\ext4.vhdx --vhd
+
+# 注销删除旧的占用
+wsl --unregister Ubuntu-22.04
+
+# 导入
+wsl --import-in-place Ubuntu-22.04 D:\WSL\Ubuntu-22.04\ext4.vhdx
+
+
+</code></pre>
+<h3 id="wsl长时间开启图形化窗口转发不出来">wsl长时间开启图形化窗口转发不出来</h3>
+<p>在 <strong>Windows PowerShell</strong> 里进入 WSL system distro：</p>
+<pre><code class="language-bash">wsl --system
+ps aux | grep -E "weston|Xwayland" | grep -v grep
+pkill -9 weston
+</code></pre>
+<h3 id="wsl中的容器和外部设备进行网络互联ros多机">wsl中的容器和外部设备进行网络互联（ROS多机）</h3>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/e9/e9f0490b069df99cb451ef2fd6aaae0e256a3869535825acca6ad527039529ea.png" alt="1780813412780-80782a8e-09c8-4a02-a762-33-b65a5cd9435c.png" loading="lazy" decoding="async"></p>
+<pre><code class="language-bash"># wsl中容器配置
+export ROS_MASTER_URI=http://ORIN_IP:11311
+export ROS_IP=windows_ip
+
+# orin（外部设备）
+export ROS_MASTER_URI=http://ORIN_IP:11311
+export ROS_IP=ORIN_IP
+</code></pre>
+<h3 id="wsl中的容器roscore卡住">wsl中的容器roscore卡住</h3>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/71/71219481efbd28e80cbacdcee1712e1e1a3330118229c9b92cfffb9ab9de17b5.jpeg" alt="1782277797053-63cec49f-715f-47dd-8839-3f-5add5b14e692.jpeg" loading="lazy" decoding="async"></p>
+<h1 id="工具类软件">工具类软件</h1>
+<h2 id="zotero">Zotero</h2>
+<blockquote>
+<p>[!note]- Zotero</p>
+<h1 id="插件安装方式">插件安装方式</h1>
+<ol>
+<li>
+<p>从<a href="https://zotero-chinese.com/plugins/">https://zotero-chinese.com/plugins/</a>官方插件商店下载.xpi格式文件</p>
+</li>
+<li>
+<p>打开Zotero，工具-&gt;插件
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/ca/caa544b5b27e00cace2088e472e8bd8c4ba00304ecb8ddee5df5e88a2098c65b.png" alt="1760149912538-979877aa-0e86-4ac6-867c-35-e721d623154e.png" loading="lazy" decoding="async"></p>
+</li>
+<li>
+<p>点设置-&gt;Install Plugin From File
+导入下载好的.xpi文件</p>
+</li>
+</ol>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/48/4824751734c0664d4b3e9bde04cf7278476c24828ebac89efe2d1f35093521fd.png" alt="1760150016910-776d0117-36f7-450a-894b-c0-a3cdc0381296.png" loading="lazy" decoding="async"></p>
+<h1 id="常见的插件用法">常见的插件用法</h1>
+<h2 id="zotero-connector">Zotero connector</h2>
+<p>在浏览器chrom或者edge上安装此插件到浏览器上，主要作用是通过这个插件快速从论文页面下载PDF的论文到zotero上（需要有论文访问权限）</p>
+<h2 id="jasminum茉莉花">jasminum茉莉花</h2>
+<p>“茉莉花” 插件（Jasminum）是 Zotero 针对中文文献管理做的一个扩展插件，目的是增强 Zotero 在中文环境下处理 PDF/CAJ 等文件、抓取中文文献元数据、优化作者姓名处理、添加书签、更新引用次数等功能。</p>
+<p>功能</p>
+<p>说明</p>
+<p>抓取中文文献元数据</p>
+<p>针对中文数据库（如知网 CNKI）上的文献 PDF/CAJ，插件可以通过识别文件名或通过知网 API/网页获取对应的元数据（标题、作者、期刊、年份等）并填入 Zotero 条目中。(<a href="https://zotero-chinese.com/user-guide/plugins/jasminum?utm_source=chatgpt.com">Zotero 中文社区</a>)</p>
+<p>合并 / 拆分作者姓名</p>
+<p>有时候中文作者名在导入时被拆分或格式不对，茉莉花插件可以提供将姓与名合并，或拆分姓名的功能，以改善作者字段的正确性。(<a href="https://github.com/l0o0/jasminum/releases?utm_source=chatgpt.com">GitHub</a>)</p>
+<p>为知网学位论文 PDF 添加书签</p>
+<p>对于知网下载的学位论文 PDF，利用外部工具（如 PDFtk）给 PDF 添加章节书签，增强文档可读性。(<a href="https://pkmer.cn/Pkmer-Docs/11-zotero/zotero%E6%8F%92%E4%BB%B6/zotero6jasminum/?utm_source=chatgpt.com">Pkmer-一个分享知识的开源社区</a>)</p>
+<p>更新引用次数 / 期刊属性</p>
+<p>插件可以尝试从知网或其他中文资源获取文献引用次数、是否核心期刊等属性，填充到 Zotero 条目的“额外信息”或特定字段中。(<a href="https://blog.csdn.net/W_chuanqi/article/details/144373921?utm_source=chatgpt.com">CSDN博客</a>)</p>
+<p>支持中文 PDF / CAJ 自动识别</p>
+<p>在你将中文 PDF 或 CAJ 文献拖入 Zotero 时，插件可自动尝试触发抓取元数据的操作，从而避免手动输入。(<a href="https://zotero-chinese.com/user-guide/plugins/jasminum?utm_source=chatgpt.com">Zotero 中文社区</a>)</p>
+<p>管理中文转换器 / 更新 translator</p>
+<p>插件还集成了对 “中文转换器” 的下载、更新功能，以便更好地识别中文网页 / 文献。(<a href="https://pkmer.cn/Pkmer-Docs/11-zotero/zotero%E6%8F%92%E4%BB%B6/zotero6jasminum/?utm_source=chatgpt.com">Pkmer-一个分享知识的开源社区</a>)</p>
+<h1 id="蒲公英">蒲公英</h1>
+<h2 id="better-notes-for-zotero">Better Notes for Zotero</h2>
+<p>提供知识管理、笔记模版、笔记链接、Markdown 同步等功能。支持在 Zotero 笔记与外部 Markdown（如 Obsidian）之间双向同步。</p>
+<h2 id="doi-manager">DOI Manager</h2>
+<p>用于获取、维护引用条目的 DOI 信息（例如为条目补 DOI，或校正 DOI）</p>
+<h2 id="ethereal-style">Ethereal Style</h2>
+<p>修改 Zotero 的列（column）显示方式，添加新的列（如阅读进度、标签可视化、已读/未读标记等）</p>
+<h2 id="open-pdf-for-zotero">Open PDF for Zotero</h2>
+<p>允许你从 Zotero 直接在外部 PDF 阅读器中打开附件，而不是只在内部预览器中查看。</p>
+<h2 id="pdf-figure">PDF Figure</h2>
+<h2 id="translate-for-zotero">Translate for Zotero</h2>
+<p>在 Zotero 内部对 PDF、注释、笔记、条目标题等内容进行翻译。</p>
+<h2 id="zotcard">Zotcard</h2>
+<h2 id="add-on-market-for-zotero">Add-on Market for Zotero</h2>
+<p>插件市场</p>
+</blockquote>
+<h1 id="内网穿透ssh远程桌面">内网穿透（SSH/远程桌面）</h1>
+<ul>
+<li>
+<p>使用cpolar进行公网ip穿透
+<a href="https://dashboard.cpolar.com/status">https://dashboard.cpolar.com/status</a></p>
+</li>
+<li>
+<p>将本机的3389端口映射到公网
+<a href="http://127.0.0.1:9200/#/status/online">http://127.0.0.1:9200/#/status/online</a></p>
+</li>
+<li>
+<p>远程桌面连接服务器
+服务器安装xrdp</p>
+</li>
+</ul>
+<pre><code class="language-bash">sudo apt update
+sudo apt install -y xrdp
+sudo systemctl enable --now xrdp
+sudo adduser xrdp ssl-cert
+sudo systemctl restart xrdp
+sudo ufw allow 3389/tcp
+
+# 如果远程连接后黑屏
+sudo vim /etc/xrdp/startwm.sh
+# 加入
+unset DBUS_SESSION_BUS_ADDRESS
+unset XDG_RUNTIME_DIR
+.$ HOME/.profile
+</code></pre>
+<p>ubuntu安装remmina进行桌面连接</p>
+<pre><code class="language-plain">sudo apt install -y remmina
+</code></pre>
+<blockquote>
+<p>[!note]- 问题</p>
+<h3 id="服务器的3389不通">服务器的3389不通</h3>
+<pre><code class="language-bash">nc -vz 192.168.31.218 3389
+nc: connect to 192.168.31.218 port 3389 (tcp) failed: No route to host
+</code></pre>
+<p>原因：服务器的iptables/firewalld 规则在拦 3389</p>
+<p>原因</p>
+<p>bash</p>
+<pre><code class="language-plain">(base) zhangrun@k1928c-System-Product-Name:~/code$ sudo ufw status numbered verbose
+状态：不活动
+(base) zhangrun@k1928c-System-Product-Name:~/code$ sudo iptables -L INPUT -n -v --line-numbers
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1    7090K 6118M ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED,DNAT
+2     280K   26M ACCEPT     all  --  lo     *       0.0.0.0/0            0.0.0.0/0           
+3     211K   58M INPUT_direct  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+4     211K   58M INPUT_ZONES  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+5        1    52 DROP       all  --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate INVALID
+6     211K   58M REJECT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            reject-with icmp-host-prohibited
+(base) zhangrun@k1928c-System-Product-Name:~/code$ sudo iptables -S
+-P INPUT ACCEPT
+-P FORWARD ACCEPT
+-P OUTPUT ACCEPT
+-N DOCKER
+-N DOCKER-BRIDGE
+-N DOCKER-CT
+-N DOCKER-FORWARD
+-N DOCKER-ISOLATION-STAGE-1
+-N DOCKER-ISOLATION-STAGE-2
+-N DOCKER-USER
+-N FORWARD_IN_ZONES
+-N FORWARD_OUT_ZONES
+-N FORWARD_direct
+-N FWDI_docker
+-N FWDI_docker_allow
+-N FWDI_docker_deny
+-N FWDI_docker_log
+-N FWDI_docker_post
+-N FWDI_docker_pre
+-N FWDI_public
+-N FWDI_public_allow
+-N FWDI_public_deny
+-N FWDI_public_log
+-N FWDI_public_post
+-N FWDI_public_pre
+-N FWDO_docker
+-N FWDO_docker_allow
+-N FWDO_docker_deny
+-N FWDO_docker_log
+-N FWDO_docker_post
+-N FWDO_docker_pre
+-N FWDO_public
+-N FWDO_public_allow
+-N FWDO_public_deny
+-N FWDO_public_log
+-N FWDO_public_post
+-N FWDO_public_pre
+-N INPUT_ZONES
+-N INPUT_direct
+-N IN_docker
+-N IN_docker_allow
+-N IN_docker_deny
+-N IN_docker_log
+-N IN_docker_post
+-N IN_docker_pre
+-N IN_public
+-N IN_public_allow
+-N IN_public_deny
+-N IN_public_log
+-N IN_public_post
+-N IN_public_pre
+-N OUTPUT_direct
+-A INPUT -m conntrack --ctstate RELATED,ESTABLISHED,DNAT -j ACCEPT
+-A INPUT -i lo -j ACCEPT
+-A INPUT -j INPUT_direct
+-A INPUT -j INPUT_ZONES
+-A INPUT -m conntrack --ctstate INVALID -j DROP
+-A INPUT -j REJECT --reject-with icmp-host-prohibited
+-A FORWARD -j DOCKER-USER
+-A FORWARD -j DOCKER-FORWARD
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED,DNAT -j ACCEPT
+-A FORWARD -i lo -j ACCEPT
+-A FORWARD -j FORWARD_direct
+-A FORWARD -j FORWARD_IN_ZONES
+-A FORWARD -j FORWARD_OUT_ZONES
+-A FORWARD -m conntrack --ctstate INVALID -j DROP
+-A FORWARD -j REJECT --reject-with icmp-host-prohibited
+-A OUTPUT -o lo -j ACCEPT
+-A OUTPUT -j OUTPUT_direct
+-A DOCKER ! -i docker0 -o docker0 -j DROP
+-A DOCKER-BRIDGE -o docker0 -j DOCKER
+-A DOCKER-CT -o docker0 -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A DOCKER-FORWARD -j DOCKER-CT
+-A DOCKER-FORWARD -j DOCKER-ISOLATION-STAGE-1
+-A DOCKER-FORWARD -j DOCKER-BRIDGE
+-A DOCKER-FORWARD -i docker0 -j ACCEPT
+-A DOCKER-ISOLATION-STAGE-1 -i docker0 ! -o docker0 -j DOCKER-ISOLATION-STAGE-2
+-A DOCKER-ISOLATION-STAGE-2 -o docker0 -j DROP
+-A DOCKER-USER -j RETURN
+-A FORWARD_IN_ZONES -i docker0 -g FWDI_docker
+-A FORWARD_IN_ZONES -i wlp0s20f3 -g FWDI_public
+-A FORWARD_IN_ZONES -i eno1 -g FWDI_public
+-A FORWARD_IN_ZONES -g FWDI_public
+-A FORWARD_OUT_ZONES -o docker0 -g FWDO_docker
+-A FORWARD_OUT_ZONES -o wlp0s20f3 -g FWDO_public
+-A FORWARD_OUT_ZONES -o eno1 -g FWDO_public
+-A FORWARD_OUT_ZONES -g FWDO_public
+-A FWDI_docker -j FWDI_docker_pre
+-A FWDI_docker -j FWDI_docker_log
+-A FWDI_docker -j FWDI_docker_deny
+-A FWDI_docker -j FWDI_docker_allow
+-A FWDI_docker -j FWDI_docker_post
+-A FWDI_docker -j ACCEPT
+-A FWDI_public -j FWDI_public_pre
+-A FWDI_public -j FWDI_public_log
+-A FWDI_public -j FWDI_public_deny
+-A FWDI_public -j FWDI_public_allow
+-A FWDI_public -j FWDI_public_post
+-A FWDI_public -p icmp -j ACCEPT
+-A FWDO_docker -j FWDO_docker_pre
+-A FWDO_docker -j FWDO_docker_log
+-A FWDO_docker -j FWDO_docker_deny
+-A FWDO_docker -j FWDO_docker_allow
+-A FWDO_docker -j FWDO_docker_post
+-A FWDO_docker -j ACCEPT
+-A FWDO_public -j FWDO_public_pre
+-A FWDO_public -j FWDO_public_log
+-A FWDO_public -j FWDO_public_deny
+-A FWDO_public -j FWDO_public_allow
+-A FWDO_public -j FWDO_public_post
+-A INPUT_ZONES -i docker0 -g IN_docker
+-A INPUT_ZONES -i wlp0s20f3 -g IN_public
+-A INPUT_ZONES -i eno1 -g IN_public
+-A INPUT_ZONES -g IN_public
+-A IN_docker -j IN_docker_pre
+-A IN_docker -j IN_docker_log
+-A IN_docker -j IN_docker_deny
+-A IN_docker -j IN_docker_allow
+-A IN_docker -j IN_docker_post
+-A IN_docker -j ACCEPT
+-A IN_public -j IN_public_pre
+-A IN_public -j IN_public_log
+-A IN_public -j IN_public_deny
+-A IN_public -j IN_public_allow
+-A IN_public -j IN_public_post
+-A IN_public -p icmp -j ACCEPT
+-A IN_public_allow -p tcp -m tcp --dport 22 -m conntrack --ctstate NEW,UNTRACKED -j ACCEPT
+(base) zhangrun@k1928c-System-Product-Name:~/code$ sudo nft list ruleset
+sudo: nft：找不到命令
+</code></pre>
+<p>解决：</p>
+<p>放行3389端口</p>
+<pre><code class="language-bash">sudo firewall-cmd --zone=public --add-port=3389/tcp --permanent
+sudo firewall-cmd --reload
+sudo firewall-cmd --zone=public --list-ports
+</code></pre>
+<p>保存当前规则</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install -y iptables-persistent
+sudo netfilter-persistent save
+</code></pre>
+<h3 id="连接后分辨率小">连接后分辨率小</h3>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/b0/b0292148cf698e19cad690a51e5b884f5f1f417893818ded057eed323a091056.png" alt="1774233115376-123dc668-a96c-4e38-9ce3-95-29d8d35a6e8e.png" loading="lazy" decoding="async"></p>
+<p>选择use client resolution</p>
+<h2 id="连接后打不开终端">连接后打不开终端</h2>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/ce/ce1bf851295690f855f66071c5c498beb91fa6c3e7188c0df3c82cd4a3c0986e.png" alt="1774342508708-e8b5ade8-2d16-4687-a624-f3-bc4f64be1cae.png" loading="lazy" decoding="async"></p>
+<p>解决：</p>
+<pre><code class="language-plain">sudo nano /etc/xrdp/startwm.sh
+
+# 在前面加上
+if [ -r /etc/default/locale ]; then
+    . /etc/default/locale
+    export LANG LANGUAGE
+fi
+
+unset LC_ALL
+export LANG=${LANG:-zh_CN.UTF-8}
+export LANGUAGE=${LANGUAGE:-zh_CN:zh}
+
+# 另外
+sudo mkdir -p /etc/environment.d
+sudo tee /etc/environment.d/90-locale.conf &gt;/dev/null &lt;&lt;'EOF'
+LANG=zh_CN.UTF-8
+LANGUAGE=zh_CN:zh
+EOF
+
+# 重新登陆
+sudo systemctl restart xrdp
+sudo systemctl restart xrdp-sesman
+</code></pre>
+<h3 id="虚拟画面-display-值-一直会变影响容器的转发">虚拟画面 DISPLAY 值 一直会变，影响容器的转发</h3>
+<p>进入服务器后，在宿主机运行</p>
+<pre><code class="language-plain">echo $DISPLAY
+</code></pre>
+<p>把这个号码放入环境变量</p>
+<pre><code class="language-plain">export DISPLAY=:10.0
+</code></pre>
+</blockquote>
+<h1 id="实验室设备操作">实验室设备操作</h1>
+<h2 id="动作捕捉系统">动作捕捉系统</h2>
+<p><a href="https://robot-comm-cn-docs.nokov.com/robot-comm/robot-comm-cn-docs/">https://robot-comm-cn-docs.nokov.com/robot-comm/robot-comm-cn-docs/</a></p>
+<h2 id="heading"></h2>
+<h2 id="工程手册导航">工程手册导航</h2>
+<ul>
+<li><a href="../9c6181a0467b685049fa/">电脑与开发环境</a></li>
+<li><span class="unavailable">设备与飞控</span></li>
+<li><a href="../447a7163c16f0e74bf74/">仿真器</a></li>
+<li><span class="unavailable">实验室设备</span></li>
+</ul>
+</article><section class="related"><h2>引用本文</h2><ul><li><a href="../4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li><a href="../253d9f42f082539732ee/">Homepage</a></li></ul></section><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-88e2632de7aabeeeb3be"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-2" href="#%E5%88%B7%E6%9C%BA">刷机</a><a class="depth-3" href="#%E5%9C%A8ubuntu%E7%B3%BB%E7%BB%9F%E4%B8%8A%E4%B8%8B%E8%BD%BD%E5%B9%B6%E5%AE%89%E8%A3%85%E5%AE%98%E6%96%B9-sdk-manager">在ubuntu系统上下载并安装官方 SDK Manager</a><a class="depth-3" href="#%E9%85%8D%E7%BD%AEorin-nx%E5%88%B0%E5%88%B7%E6%9C%BA%E6%A8%A1%E5%BC%8F">配置orin NX到刷机模式</a><a class="depth-3" href="#%E6%89%93%E5%BC%80%E4%B9%8B%E5%89%8D%E5%AE%89%E8%A3%85%E7%9A%84-sdk-manager-%E5%BC%80%E5%A7%8B%E9%87%8D%E8%A3%85%E7%B3%BB%E7%BB%9F">打开之前安装的 SDK Manager 开始重装系统</a><a class="depth-2" href="#%E9%85%8D%E7%BD%AE-2">配置</a><a class="depth-3" href="#%E8%BF%9C%E7%A8%8Bssh%E8%BF%9E%E6%8E%A5%E9%85%8D%E7%BD%AE">远程ssh连接配置</a><a class="depth-3" href="#%E8%BD%AF%E4%BB%B6%E6%BA%90%E6%9B%B4%E6%8D%A2">软件源更换</a><a class="depth-3" href="#%E5%AE%89%E8%A3%85jtop%E5%8F%AF%E9%80%89">安装jtop（可选）</a><a class="depth-3" href="#%E5%AE%89%E8%A3%85docker">安装docker</a><a class="depth-3" href="#%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AEgit">安装&amp;配置git</a><a class="depth-2" href="#%E6%8B%89%E5%8F%96%E4%BB%A3%E7%A0%81">拉取代码</a><a class="depth-2" href="#%E6%9E%84%E5%BB%BA%E5%9F%BA%E7%A1%80%E9%95%9C%E5%83%8F">构建基础镜像</a><a class="depth-2" href="#%E6%9E%84%E5%BB%BA%E5%B7%A5%E7%A8%8B%E9%95%9C%E5%83%8F">构建工程镜像</a><a class="depth-2" href="#%E6%9E%84%E5%BB%BA%E5%AE%B9%E5%99%A8">构建容器</a><a class="depth-2" href="#%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4">常用命令</a><a class="depth-3" href="#%E5%BF%85%E8%A3%85">必装</a><a class="depth-3" href="#%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%B3%95">环境变量设置方法</a><a class="depth-3" href="#%E8%A7%A3%E5%8E%8B">解压</a><a class="depth-3" href="#%E6%9F%A5%E7%9C%8B%E7%94%A8%E6%88%B7%E7%9B%AE%E5%BD%95%E5%89%A9%E4%BD%99%E7%A9%BA%E9%97%B4">查看用户目录剩余空间</a><a class="depth-3" href="#%E6%9F%A5%E7%9C%8B%E6%8C%87%E5%AE%9A%E4%BD%8D%E7%BD%AE%E7%9A%84%E5%8D%A0%E7%94%A8%E6%83%85%E5%86%B5">查看指定位置的占用情况</a><a class="depth-3" href="#ubuntu%E8%BF%9E%E6%8E%A5%E7%A1%AC%E7%9B%98%E6%8C%82%E8%BD%BD">ubuntu连接硬盘挂载</a><a class="depth-3" href="#%E5%B8%A6%E8%BF%9B%E5%BA%A6%E6%9D%A1%E7%9A%84copy%E5%91%BD%E4%BB%A4">带进度条的copy命令</a><a class="depth-3" href="#%E6%9F%A5%E7%9C%8B%E6%96%87%E4%BB%B6%E5%A4%A7%E5%B0%8F">查看文件大小</a><a class="depth-3" href="#%E5%B1%80%E5%9F%9F%E7%BD%91%E5%86%85%E4%BC%A0%E8%BE%93%E6%96%87%E4%BB%B6">局域网内传输文件</a><a class="depth-3" href="#%E4%BB%A3%E7%90%86">代理</a><a class="depth-3" href="#%E7%BB%88%E7%AB%AF%E6%B5%8B%E8%AF%95%E6%9C%AC%E5%9C%B0%E4%BB%A3%E7%90%86%E8%BF%9E%E6%8E%A5">终端测试本地代理连接</a><a class="depth-3" href="#%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%B7%BB%E5%8A%A0%E7%94%A8%E6%88%B7%E5%8F%8A%E6%9D%83%E9%99%90">服务器添加用户及权限</a><a class="depth-3" href="#ubuntu%E7%AB%8B%E5%88%BB%E5%85%B3%E6%9C%BA">ubuntu立刻关机</a><a class="depth-2" href="#miniconda">Miniconda</a><a class="depth-2" href="#cuda%E5%92%8Ccudnn">CUDA和cuDNN</a><a class="depth-2" href="#tensorrt">tensorRT</a><a class="depth-2" href="#torch2trt">torch2trt</a><a class="depth-2" href="#clangd">Clangd</a><a class="depth-2" href="#clang-format">Clang-format</a><a class="depth-2" href="#ceres">Ceres</a><a class="depth-2" href="#ros">ROS</a><a class="depth-2" href="#git">Git</a><a class="depth-2" href="#docker">docker</a><a class="depth-2" href="#cpolar%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F">Cpolar内网穿透</a><a class="depth-2" href="#screen">screen</a><a class="depth-2" href="#terminator">Terminator</a><a class="depth-2" href="#codex-ubuntu-cli">codex ubuntu CLI</a><a class="depth-3" href="#%E4%BD%BF%E7%94%A8%E4%B8%AD%E8%BD%ACapi">使用中转api</a><a class="depth-3" href="#%E6%81%A2%E5%A4%8D%E5%AF%B9%E8%AF%9D">恢复对话</a><a class="depth-2" href="#windows%E8%AE%BE%E5%A4%87%E9%97%B4%E6%96%87%E4%BB%B6%E5%85%B1%E4%BA%AB">Windows设备间文件共享</a><a class="depth-2" href="#wsl%E5%AE%89%E8%A3%85ubuntu22">WSL安装ubuntu22</a><a class="depth-3" href="#wsl%E9%95%BF%E6%97%B6%E9%97%B4%E5%BC%80%E5%90%AF%E5%9B%BE%E5%BD%A2%E5%8C%96%E7%AA%97%E5%8F%A3%E8%BD%AC%E5%8F%91%E4%B8%8D%E5%87%BA%E6%9D%A5">wsl长时间开启图形化窗口转发不出来</a><a class="depth-3" href="#wsl%E4%B8%AD%E7%9A%84%E5%AE%B9%E5%99%A8%E5%92%8C%E5%A4%96%E9%83%A8%E8%AE%BE%E5%A4%87%E8%BF%9B%E8%A1%8C%E7%BD%91%E7%BB%9C%E4%BA%92%E8%81%94ros%E5%A4%9A%E6%9C%BA">wsl中的容器和外部设备进行网络互联（ROS多机）</a><a class="depth-3" href="#wsl%E4%B8%AD%E7%9A%84%E5%AE%B9%E5%99%A8roscore%E5%8D%A1%E4%BD%8F">wsl中的容器roscore卡住</a><a class="depth-2" href="#zotero">Zotero</a><a class="depth-2" href="#zotero-connector">Zotero connector</a><a class="depth-2" href="#jasminum%E8%8C%89%E8%8E%89%E8%8A%B1">jasminum茉莉花</a><a class="depth-2" href="#better-notes-for-zotero">Better Notes for Zotero</a><a class="depth-2" href="#doi-manager">DOI Manager</a><a class="depth-2" href="#ethereal-style">Ethereal Style</a><a class="depth-2" href="#open-pdf-for-zotero">Open PDF for Zotero</a><a class="depth-2" href="#pdf-figure">PDF Figure</a><a class="depth-2" href="#translate-for-zotero">Translate for Zotero</a><a class="depth-2" href="#zotcard">Zotcard</a><a class="depth-2" href="#add-on-market-for-zotero">Add-on Market for Zotero</a><a class="depth-3" href="#%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%843389%E4%B8%8D%E9%80%9A">服务器的3389不通</a><a class="depth-3" href="#%E8%BF%9E%E6%8E%A5%E5%90%8E%E5%88%86%E8%BE%A8%E7%8E%87%E5%B0%8F">连接后分辨率小</a><a class="depth-2" href="#%E8%BF%9E%E6%8E%A5%E5%90%8E%E6%89%93%E4%B8%8D%E5%BC%80%E7%BB%88%E7%AB%AF">连接后打不开终端</a><a class="depth-3" href="#%E8%99%9A%E6%8B%9F%E7%94%BB%E9%9D%A2-display-%E5%80%BC-%E4%B8%80%E7%9B%B4%E4%BC%9A%E5%8F%98%E5%BD%B1%E5%93%8D%E5%AE%B9%E5%99%A8%E7%9A%84%E8%BD%AC%E5%8F%91">虚拟画面 DISPLAY 值 一直会变，影响容器的转发</a><a class="depth-2" href="#%E5%8A%A8%E4%BD%9C%E6%8D%95%E6%8D%89%E7%B3%BB%E7%BB%9F">动作捕捉系统</a><a class="depth-2" href="#heading"></a><a class="depth-2" href="#%E5%B7%A5%E7%A8%8B%E6%89%8B%E5%86%8C%E5%AF%BC%E8%88%AA">工程手册导航</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>

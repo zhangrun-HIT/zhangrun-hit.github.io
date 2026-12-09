@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rk3588-openeuler适配fastlivo2 · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="8340e034f158de58252b" data-note-title="rk3588-openeuler适配fastlivo2"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details open><summary>工程手册</summary><ul><li><details open><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a aria-current="page" href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details ><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details ><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details ><summary>松延动力</summary><ul><li><details ><summary>张润</summary><ul><li><details ><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details ><summary><a href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details ><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details ><summary>项目</summary><ul><li><details ><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details ><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details ><summary>VLN视觉语言导航</summary><ul><li><details ><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details ><summary>资料</summary><ul><li><details ><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details ><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>工程手册</span><span>设备与飞控</span></nav>
+<div class="article-title"><h1>rk3588-openeuler适配fastlivo2</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><p>rk3588和飞控通信的端口在/dev/ttyS7</p>
+<p>需要修改/opt/ros/noetic/share/mavros/launch/px4.launch</p>
+<p><code>&lt;arg name="fcu_url" default="/dev/ttyS7:921600" /&gt;</code></p>
+<p>相机：<code>MV-CS020-10UC</code></p>
+<p>roslaunch fast_livo hikrobot_cs020_rk3588.launch</p>
+<p>雷达：Livox Mid-360</p>
+<p>快速测试mid360点云</p>
+<pre><code class="language-plain">source /opt/ros/noetic/setup.bash
+cd /root/Fast-Drone-XI35
+source devel/setup.bash
+
+rosparam set /xfer_format 0
+rosparam set /multi_topic 0
+rosparam set /data_src 0
+rosparam set /publish_freq 10.0
+rosparam set /output_data_type 0
+rosparam set /user_config_path /root/Fast-Drone-XI35/src/localization/FAST-LIVO2/config/mid360_rk3588.json
+rosparam set /frame_id livox_frame
+rosparam set /enable_lidar_bag true
+rosparam set /enable_imu_bag true
+
+rosrun livox_ros_driver2 livox_ros_driver2_node 100000000000000
+
+另一台配置好ros多机的主机
+rviz
+Fixed Frame 设为 livox_frame；
+Add → By topic → /livox/lidar → PointCloud2；
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/37/3741b365936db263197d4e804cd1f478da6ec27bd64cba233c4f7ace06473ed3.png" alt="1786279308363-3cc8c8a9-54e3-4864-9632-5c-4516312eb083.png" loading="lazy" decoding="async"></p>
+<p>roslaunch fast_livo mid360_rk3588.launch</p>
+<p>foxglove使用docker</p>
+<p>docker run --rm \ --network host \ -eROS_MASTER_URI=http://192.168.31.41:11311 \ -eROS_IP=192.168.31.41 \ foxglove_bridge:ros1-noetic-arm64</p>
+<pre><code class="language-plain">开启自动曝光
+roslaunch fast_livo hikrobot_cs020_rk3588.launch \
+  exposure_auto:=Software
+
+查看实时值
+rostopic echo /hikrobot_camera/exposure_time_us
+rostopic echo /hikrobot_camera/gain_db
+调整曝光：
+vim src/localization/FAST-LIVO2/launch/hikrobot_cs020_rk3588.launch
+
+29532工位
+90000调试室
+</code></pre>
+<p>单目内参标定：</p>
+<pre><code class="language-plain">降频
+rosrun topic_tools throttle messages /hikrobot_camera/image_raw  4.0 /hikrobot_camera/image_raw_downsample
+
+录制
+rosbag record /hikrobot_camera/image_raw_downsample -O hik_camera_calib.bag
+
+在标定容器中新建一个项目文件夹root@k1928-c:/calibration_ws/src/calibration/kalibr/hik_camera_calib
+放入april_6x6.yaml  hik_camera_calib.bag
+
+Kalibr 官方 Issue #364：单相机执行 kalibr_calibrate_cameras 时错误地判断“Cameras are not connected through mutual observations”，随后 plotGraph() 又因为单相机根本没有相机间的 edge，触发 KeyError: 'Attribute does not exist'。
+
+vim  /calibration_ws/src/calibration/kalibr/aslam_offline_calibration/kalibr/python/kalibr_camera_calibration/MulticamGraph.py
+把下面
+def isGraphConnected(self):
+    return self.G.adhesion()
+改成
+def isGraphConnected(self):
+    if self.numCams == 1:
+        return True
+    else:
+        return self.G.adhesion()
+
+标定
+rosrun kalibr kalibr_calibrate_cameras \
+--bag hik_camera_calib.bag   \
+--topics /hikrobot_camera/image_raw_downsample  \
+--models pinhole-radtan   \
+--target april_6x6.yaml
+
+</code></pre>
+<p>相机雷达外参标定</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/53/5394d6ad8b0ee51c32cb395ef23232212cfc3db237f758eda5e441d46bae7372.png" alt="1786345078908-ca35a2e8-970d-4e49-98f0-b3-7ee216c17851.png" loading="lazy" decoding="async"></p>
+<pre><code class="language-bash">roslaunch fast_livo mid360_rk3588.launch
+
+
+rosbag record -O hik_mid360_calib_center.bag \
+  /livox/lidar \
+  /livox/imu \
+  /hikrobot_camera/image_raw
+录制3组
+然后把每组的image导出为一张图片
+
+在标定容器中安装fast calib
+cd /calibration_ws/src/calibration
+git clone https://github.com/hku-mars/FAST-Calib.git
+
+cd /calibration_ws
+catkin build fast_calib
+source devel/setup.bash
+
+root@k1928-c:/calibration_ws/src/calibration/kalibr/hik_camera_mid_360_calib# ls
+__pycache__                      hik_mid360_calib_center.bag  output
+center.jpg                       hik_mid360_calib_left.bag    right.jpg
+distance_filter_tool_driver2.py  hik_mid360_calib_right.bag   roi_left
+fast_calib_params.yaml           left.jpg
+需要3个bag和3个对应jpg，标定版配置文件fast_calib_params.yaml（官方默认的）
+
+# 1
+# 标定中心场景
+source /opt/ros/noetic/setup.bash
+source /calibration_ws/devel/setup.bash
+
+PROJECT=/calibration_ws/src/calibration/kalibr/hik_camera_mid_360_calib
+
+mkdir -p "$PROJECT/roi_center"
+
+# 框选标定版的四个角点，shift+左键选择点，q退出
+python3 "$PROJECT/distance_filter_tool_driver2.py" \
+  "$PROJECT/hik_mid360_calib_center.bag" \
+  "$PROJECT/roi_center"
+
+# 框选完成后查看
+cat "$PROJECT/roi_center/livox_CustomMsg_inten_ascii.txt"
+
+rosparam load "$PROJECT/fast_calib_params.yaml"
+
+rosparam set /bag_path "$PROJECT/hik_mid360_calib_center.bag"
+rosparam set /image_path "$PROJECT/center.jpg"
+rosparam set /output_path "$PROJECT/output"
+rosparam set /lidar_topic /livox/lidar
+
+while read -r key value; do
+    rosparam set "/${key%:}" "$value"
+done &lt; &lt;(grep -E '^[xyz]_(min|max):' \
+  "$PROJECT/roi_center/livox_CustomMsg_inten_ascii.txt")
+
+rosrun fast_calib fast_calib
+
+# 2
+# 标定左侧场景
+
+# 3
+# 标定右侧场景
+mkdir -p "$PROJECT/roi_right"
+
+python3 "$PROJECT/distance_filter_tool_driver2.py" \
+  "$PROJECT/hik_mid360_calib_right.bag" \
+  "$PROJECT/roi_right"
+cat "$PROJECT/roi_right/livox_CustomMsg_inten_ascii.txt"
+rosparam load "$PROJECT/fast_calib_params.yaml"
+
+rosparam set /bag_path "$PROJECT/hik_mid360_calib_right.bag"
+rosparam set /image_path "$PROJECT/right.jpg"
+rosparam set /output_path "$PROJECT/output"
+rosparam set /lidar_topic /livox/lidar
+
+while read -r key value; do
+    rosparam set "/${key%:}" "$value"
+done &lt; &lt;(grep -E '^[xyz]_(min|max):' \
+  "$PROJECT/roi_right/livox_CustomMsg_inten_ascii.txt")
+
+rosrun fast_calib fast_calib
+
+
+# 确定总记录数为3
+grep -c '^time:' "$PROJECT/output/circle_center_record.txt"
+
+# 执行三场景联合标定
+rosparam set /output_path "$PROJECT/output"
+rosrun fast_calib multi_fast_calib
+
+# 查看最终结果：
+cat "$PROJECT/output/multi_calib_result.txt"
+
+</code></pre>
+<pre><code class="language-bash">root@k1928-c:/calibration_ws/src/calibration/kalibr/hik_camera_mid_360_calib# rosrun fast_calib multi_fast_calib
+LiDAR centers:
+L[0]: (1.91477, 0.172111, 1.15596)
+L[1]: (2.02138, 0.17013, 0.769352)
+L[2]: (2.19343, -0.300744, 0.825092)
+L[3]: (2.08689, -0.298048, 1.21041)
+L[4]: (1.83805, 0.254629, 1.11464)
+L[5]: (1.94502, 0.243271, 0.72456)
+L[6]: (1.93076, -0.258404, 0.737215)
+L[7]: (1.82409, -0.248177, 1.12611)
+L[8]: (1.85205, 0.440526, 1.13631)
+L[9]: (1.95627, 0.451982, 0.74762)
+L[10]: (1.76242, -0.000875585, 0.679841)
+L[11]: (1.65772, -0.0135968, 1.06808)
+QR centers:
+C[0]: (-0.163859, -0.478292, 2.15995)
+C[1]: (-0.160806, -0.0801882, 2.12118)
+C[2]: (0.306857, -0.066595, 2.29755)
+C[3]: (0.303804, -0.464699, 2.33632)
+C[4]: (-0.241564, -0.464489, 2.07885)
+C[5]: (-0.232099, -0.0668519, 2.03648)
+C[6]: (0.267593, -0.0799864, 2.02484)
+C[7]: (0.258128, -0.477623, 2.06721)
+C[8]: (-0.424076, -0.482205, 2.09519)
+C[9]: (-0.43919, -0.0845766, 2.0544)
+C[10]: (0.015558, -0.0886082, 1.84658)
+C[11]: (0.0306715, -0.486236, 1.88737)
+[Result] RMSE: 0.0046 m
+[Result] Multi-scene calibration: extrinsic parameters T_cam_lidar = 
+-0.001750 -0.999988  0.004606  0.010167
+ 0.359606 -0.004927 -0.933091 -0.086887
+ 0.933103  0.000023  0.359610 -0.041776
+ 0.000000  0.000000  0.000000  1.000000
+[Result] Multi-scene calibration results saved to /calibration_ws/src/calibration/kalibr/hik_camera_mid_360_calib/output/multi_calib_result.txt
+root@k1928-c:/calibration_ws/src/calibration/kalibr/hik_camera_mid_360_calib# cat "$PROJECT/output/multi_calib_result.txt"
+# FAST-LIVO2 calibration format
+Rcl: [ -0.001750, -0.999988,  0.004606,
+       0.359606, -0.004927, -0.933091,
+       0.933103,  0.000023,  0.359610]
+Pcl: [  0.010167, -0.086887, -0.041776]
+
+</code></pre>
+<p>启动</p>
+<pre><code class="language-plain">1
+source /opt/ros/noetic/setup.bash
+cd /root/Fast-Drone-XI35
+source devel/setup.bash
+
+export ROS_MASTER_URI=http://192.168.31.41:11311
+export ROS_IP=192.168.31.41
+unset ROS_HOSTNAME
+
+roscore
+
+2
+source /opt/ros/noetic/setup.bash
+cd /root/Fast-Drone-XI35
+source devel/setup.bash
+
+export ROS_MASTER_URI=http://192.168.31.41:11311
+export ROS_IP=192.168.31.41
+unset ROS_HOSTNAME
+
+roslaunch fast_livo hikrobot_cs020_rk3588.launch frame_rate_hz:=10.0 \
+  exposure_auto:=Off \
+  exposure_time_us:=20000
+
+3
+source /opt/ros/noetic/setup.bash
+cd /root/Fast-Drone-XI35
+source devel/setup.bash
+
+export ROS_MASTER_URI=http://192.168.31.41:11311
+export ROS_IP=192.168.31.41
+unset ROS_HOSTNAME
+
+roslaunch fast_livo mid360_rk3588.launch
+
+4
+source /opt/ros/noetic/setup.bash
+cd /root/Fast-Drone-XI35
+source devel/setup.bash
+
+export ROS_MASTER_URI=http://192.168.31.41:11311
+export ROS_IP=192.168.31.41
+unset ROS_HOSTNAME
+
+roslaunch fast_livo mapping_mid360_hikrobot_rk3588.launch rviz:=false
+
+录制rosbag
+rosbag record --lz4 --split --size=4096 -O fastlivo2_$(date +%Y%m%d_%H%M%S) /livox/lidar /livox/imu /hikrobot_camera/image_raw
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/b0/b0d0e7df8157cb29ec5dc7cdb2beb3ae4e272b0ec59d45ea8d97c32f0e68a08c.png" alt="1786347850769-7595f751-7ac5-4d13-a457-d8-1af36cafee97.png" loading="lazy" decoding="async"></p>
+<p>建图占用内存过高，导致ssh断连</p>
+<pre><code class="language-plain">rk3588监控宿主机
+watch -n 1 'docker stats --no-stream fd_runtime_rk3588'
+</code></pre>
+<h1 id="问题">问题</h1>
+<ol>
+<li>相机节点运行时间长，会将频率调至20Hz以上，导致爆内存
+根因已经定位：<strong>海康 MVS 的 USB3 数据流在 RK3588 上反复发生 Transfer Stall，SDK 自动恢复取流后，10 Hz 限制失效并回退到约 29 Hz。</strong> 不是 <code>rostopic hz</code> 假象，也不是 ROS 重复发布。</li>
+</ol>
+<p>证据链：</p>
+<ul>
+<li>相机启动于 19:07:35。</li>
+<li>19:08:27 第一次出现：</li>
+</ul>
+<pre><code class="language-plain">Transfer Stall, Recovery Stream Once
+PreFrameNum[518], CurFrameNum[0]
+</code></pre>
+<ul>
+<li>恢复前约 52.5 秒产生 518 帧，即 9.87 Hz，说明最初 10 Hz 确实生效。</li>
+<li>恢复后 3.138 秒产生 91 帧，即约 29 Hz。</li>
+<li>当前进程已出现 64 次 Transfer Stall、64 次帧号重置以及多次：</li>
+</ul>
+<pre><code class="language-plain">LIBUSB_ERROR_TIMEOUT
+Read/Write Sync Data failed
+Frame number is not continuous
+</code></pre>
+<ul>
+<li>
+<p>高频阶段连续采集的图像 CRC 全部不同，排除了重复发布或旧帧。</p>
+</li>
+<li>
+<p>第一次 stall 发生时没有任何 ROS 图像订阅者，因此不是 <code>rostopic</code>、FAST-LIVO 或网络订阅负载导致。
+驱动的缺陷在 hikrobot_mvs_node.py (line 140)（<code>/home/zhangrun/code/Fast-Drone-XI35/src/localization/FAST-LIVO2/scripts/hikrobot_mvs_node.py:140</code>）：</p>
+</li>
+<li>
+<p>只在启动时设置一次 <code>AcquisitionFrameRate=10</code>。</p>
+</li>
+<li>
+<p>打印的是请求值，没有读取 <code>ResultingFrameRate</code>。</p>
+</li>
+<li>
+<p>USB stream recovery 后没有重新检查、重新设置帧率。</p>
+</li>
+<li>
+<p>没有软件 10 Hz 限流，所以恢复后的约 29 Hz 被全部发布。
+USB stall 的首要系统诱因也找到了：</p>
+</li>
+</ul>
+<pre><code class="language-plain">当前 usbfs_memory_mb = 16
+海康官方脚本要求设置为 2000
+</code></pre>
+<p>海康安装包自带：</p>
+<pre><code class="language-plain">/opt/MVS/bin/set_usbfs_memory_size.sh
+</code></pre>
+<p>但 openEuler 上没有对应的开机服务，RK 重启后恢复成默认 16。另外 SDK 当前 <code>ImageNodeNum=1</code>，官方示例通常设为 5，也会放大缓存不足和丢帧问题。</p>
+<p>这也解释了内存暴涨：</p>
+<pre><code class="language-plain">相机恢复后约 29 Hz
+FAST-LIVO 消费约 13.8 Hz
+未限制的 img_buffer 持续积压
+</code></pre>
+<p>之前增加的视觉地图滑窗仍然有效，但它不管理这个相机输入队列。</p>
+<p>下一步应先做一次严格 A/B：</p>
+<ol>
+<li>宿主机将 <code>usbfs_memory_mb</code> 持久设置为 2000。</li>
+<li>重启相机节点，连续测试 10–15 分钟。</li>
+<li>同时检查 Transfer Stall 数量是否保持为 0。</li>
+<li>再将 SDK 图像缓存节点设为 5，并给驱动增加帧率回读、恢复后重新配置和软件 10 Hz 保护。</li>
+<li>若仍有 stall，再排查 USB3 线材、独立供电 Hub、800 mA 供电和 RK3588 xHCI 兼容性。
+本轮只完成了诊断，没有修改代码或系统配置。</li>
+</ol>
+<h1 id="rk3588-海康-usb3-相机掉流-bug-总结">RK3588 海康 USB3 相机掉流 Bug 总结</h1>
+<h2 id="1-问题现象">1. 问题现象</h2>
+<p>运行环境：</p>
+<ul>
+<li>Firefly RK3588S</li>
+<li>海康 MV-CS020-10UC，1624×1240，10 Hz</li>
+<li>MID360 + FAST-LIVO2</li>
+<li>Ubuntu 22.04 宿主机 + Ubuntu 20.04 ROS Noetic Docker
+运行 FAST-LIVO2 一段时间后，相机偶发 USB 取流中断，MVS 日志出现：</li>
+</ul>
+<pre><code class="language-plain">Transfer Stall, Recovery Stream Once
+Frame number is not continuous
+PreFrameNum[...] CurFrameNum[0]
+MVS get image buffer failed: 0x80000007
+</code></pre>
+<p>旧版恢复逻辑在 60 秒内恢复次数过多时会主动退出：</p>
+<pre><code class="language-plain">MVS recovery limit exceeded: 10 attempts in 60.0 seconds
+</code></pre>
+<p>最终导致海康节点死亡，并触发 roslaunch 关闭。</p>
+<p>早期版本还存在恢复后相机由 10 Hz 回退至约 29 Hz 的现象。<code>rostopic hz</code> 默认显示累计平均，因此表现为频率逐渐上升。</p>
+<h2 id="2-根因判断">2. 根因判断</h2>
+<p>这不是单纯的 ROS、FAST-LIVO2 或 Docker 代码问题。</p>
+<p>海康官方最小 <code>GrabImage</code> 示例在 RK3588 上同样出现了 <code>Transfer Stall</code> 和硬件帧号回零，因此可以排除：</p>
+<ul>
+<li>FAST-LIVO2 算法本身</li>
+<li>ROS 图像消息重复</li>
+<li>自定义相机节点的发布逻辑</li>
+<li>RViz</li>
+<li>单纯的 Docker 容器问题
+Ubuntu 22.04 上更换不同内核后，结果如下：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>宿主机内核</th>
+<th>测试时间</th>
+<th>MVS Stall</th>
+<th>驱动恢复</th>
+<th>最大图像间隔</th>
+<th>节点退出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rockchip 6.1.118</td>
+<td>约11分钟</td>
+<td>46次</td>
+<td>41次</td>
+<td>0.862秒</td>
+<td>否</td>
+</tr>
+<tr>
+<td>Rockchip 5.10.198</td>
+<td>15分钟</td>
+<td>1次</td>
+<td>1次</td>
+<td>0.776秒</td>
+<td>否</td>
+</tr>
+</tbody>
+</table>
+<p>5.10 内核将异常频率降低了约 98%，说明主要问题与 RK3588 的 USB3 xHCI/DWC3/PHY 驱动或 BSP 兼容性高度相关。</p>
+<p>但是 5.10 下仍发生过一次异常，所以还不能认为完全根治。剩余可能因素包括：</p>
+<ul>
+<li>RK3588 USB3 信号完整性或 PHY 稳定性</li>
+<li>板端 USB VBUS 瞬态压降或电源噪声</li>
+<li>海康 MVS SDK/libusb 与 RK 平台的兼容性</li>
+<li>高系统负载对 USB 数据链路稳定性的放大作用</li>
+</ul>
+<h2 id="3-已实施的缓解措施">3. 已实施的缓解措施</h2>
+<ul>
+<li>宿主机持久设置：</li>
+</ul>
+<pre><code class="language-plain">usbfs_memory_mb=2000
+</code></pre>
+<ul>
+<li>
+<p>使用海康 MVS 自带的 ARM64 <code>libusb</code></p>
+</li>
+<li>
+<p>SDK 图像缓存节点设为 5</p>
+</li>
+<li>
+<p>启动及恢复后重新配置：</p>
+</li>
+<li>
+<p>ROI</p>
+</li>
+<li>
+<p>曝光和增益</p>
+</li>
+<li>
+<p>10 Hz 帧率</p>
+</li>
+<li>
+<p>帧率寄存器回读验证</p>
+</li>
+<li>
+<p>检测设备帧号、时间戳回退</p>
+</li>
+<li>
+<p>异常时执行：</p>
+</li>
+</ul>
+<pre><code class="language-plain">Free buffer
+→ StopGrabbing
+→ 重新配置
+→ StartGrabbing
+</code></pre>
+<ul>
+<li>
+<p>恢复过于频繁时记录错误并继续运行，不再直接退出相机节点</p>
+</li>
+<li>
+<p>FAST-LIVO2 接收端增加：</p>
+</li>
+<li>
+<p>可配置的10 Hz软件限频</p>
+</li>
+<li>
+<p>ROS订阅队列限制</p>
+</li>
+<li>
+<p>内部图像缓存限制
+这些措施能够防止节点退出、29 Hz异常输入及图像积压，但不能消除底层 USB Stall。</p>
+</li>
+</ul>
+<h2 id="4-对-fast-livo2-的影响">4. 对 FAST-LIVO2 的影响</h2>
+<p>单次恢复通常产生约 <code>0.7～1秒</code> 的图像空窗：</p>
+<ul>
+<li>LiDAR和IMU定位仍会继续</li>
+<li>视觉更新会暂时中断</li>
+<li>静止或低速运动影响通常有限</li>
+<li>快速运动、弱几何环境或长时间连续掉帧时，定位精度和鲁棒性会下降
+当前 5.10 内核15分钟仅恢复一次，实际可用性明显优于6.1内核。</li>
+</ul>
+<h2 id="5-当前结论">5. 当前结论</h2>
+<p>Bug 当前状态是：<strong>显著缓解，但没有完全根治。</strong></p>
+<p>建议生产环境优先使用：</p>
+<pre><code class="language-plain">Firefly Ubuntu 22.04 + Rockchip BSP 5.10.198
+</code></pre>
+<p>下一步建议在5.10内核下进行30～60分钟动态测试，并依次验证：</p>
+<ol>
+<li><code>usb_transfer_ways</code> 从8改成3。</li>
+<li>使用海康P7接口独立9～24V供电。</li>
+<li>或使用独立供电的USB3 Hub。</li>
+<li>若仍然出现异常，再判断为RK3588 USB PHY/BSP与海康MVS的兼容性问题。
+测试记录：</li>
+</ol>
+<ul>
+<li>6.1 内核测试包（<code>/home/zhangrun/Downloads/rk3588_ubuntu22_6.1_retest_20260822.tar.gz</code>）</li>
+<li>5.10 内核测试包（<code>/home/zhangrun/Downloads/rk3588_ubuntu22_5.10_retest_20260822.tar.gz</code>）</li>
+</ul>
+</article><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-8340e034f158de58252b"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-2" href="#1-%E9%97%AE%E9%A2%98%E7%8E%B0%E8%B1%A1">1. 问题现象</a><a class="depth-2" href="#2-%E6%A0%B9%E5%9B%A0%E5%88%A4%E6%96%AD">2. 根因判断</a><a class="depth-2" href="#3-%E5%B7%B2%E5%AE%9E%E6%96%BD%E7%9A%84%E7%BC%93%E8%A7%A3%E6%8E%AA%E6%96%BD">3. 已实施的缓解措施</a><a class="depth-2" href="#4-%E5%AF%B9-fast-livo2-%E7%9A%84%E5%BD%B1%E5%93%8D">4. 对 FAST-LIVO2 的影响</a><a class="depth-2" href="#5-%E5%BD%93%E5%89%8D%E7%BB%93%E8%AE%BA">5. 当前结论</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>

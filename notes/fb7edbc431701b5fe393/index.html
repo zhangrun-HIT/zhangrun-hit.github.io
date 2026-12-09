@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>标定 · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="fb7edbc431701b5fe393" data-note-title="标定"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details ><summary>工程手册</summary><ul><li><details ><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details ><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details ><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details ><summary>松延动力</summary><ul><li><details ><summary>张润</summary><ul><li><details ><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details ><summary><a href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details ><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details open><summary>项目</summary><ul><li><details ><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details open><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a aria-current="page" href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details ><summary>VLN视觉语言导航</summary><ul><li><details ><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details ><summary>资料</summary><ul><li><details ><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details ><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>项目</span><span>FastDrone-XI35</span></nav>
+<div class="article-title"><h1>标定</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><h1 id="原理">原理</h1>
+<p>imu与相机的联合标定旨在解算出imu与相机之间的相对位姿关系（平移和旋转）以及两者采样的时间差（下面统称为外参），是视觉惯性融合系统中的关键步骤。imu相机联合标定分为离线标定和在线标定，两者采用的计算模型基本一致，其中离线标定提前录制数据集，然后将数据输入到联合标定系统通过非线性最小二乘等优化算法迭代出标定参数，由于采用离线的方式进行而不用考虑实时性，因此可以对参数进行充分优化，标定结果的精度也较高。在线标定将外参作为待优化状态变量加入到整体的优化问题中，其好处是可以在系统运行过程中对外参进行调整，如果提供的初始外参不准确或者imu与相机的机械固连结构发生变化而引起外参改变，通过在线标定可以实时调整外参从而提高系统的精度和鲁棒性。通常的做法是用离线标定得到一个较准确的外参，然后将其作为具有在线标定功能的视觉惯性系统中外参的初始值。本文主要介绍离线标定相关工具的使用。</p>
+<p>需要明白两个传感器的数学模型：相机投影模型和imu测量模型，网上资料很多也很基础，这里不作阐述，只介绍相关工具的使用。</p>
+<h1 id="相关工具介绍">相关工具介绍</h1>
+<h2 id="kalibr">Kalibr</h2>
+<p>地址：<a href="https://github.com/ethz-asl/kalibr">https://github.com/ethz-asl/kalibr</a></p>
+<p>eth开源并维护的相机标定库，包含单目、多目标定、imu与相机联合标定等功能，是目前用得最多的imu与相机联合标定的工具。使用kalibr对imu和相机进行联合标定前，需要先标定imu的内参和相机的内外参，其中imu需要标定的内参只包含不确定性误差，不包含确定性误差，kalibr本身不具备标定imu内参的功能，需要借助其他工具标定，而相机的标定是包含在kalibr中的，可以直接使用kalibr进行相机标定，也可用ros的camera_calibration进行标定。</p>
+<h2 id="kalibr-allan">kalibr_allan</h2>
+<p>地址：<a href="https://github.com/rpng/kalibr_allan">https://github.com/rpng/kalibr_allan</a></p>
+<p>eth开源并维护的imu内参标定库，用来对imu的不确定性误差（噪声模型）进行标定，标定的参数包含陀螺仪与加速度计的高斯白噪声，及其零偏的随机游走噪声。kalibr_allan采用matlab实现标定流程，因此要使用kalibr_allan需要安装ubuntu版本的matlab。</p>
+<h2 id="imu-utils">imu_utils</h2>
+<p>地址：<a href="https://github.com/gaowenliang/imu_utils">https://github.com/gaowenliang/imu_utils</a></p>
+<p>改良版本：<a href="https://github.com/mintar/imu_utils">https://github.com/mintar/imu_utils</a></p>
+<p>与kalibr_allan一样是用于imu内参标定的工具，同样采用的allan方差法分析imu的噪声模型，好处是不需要matlab，因此用的人比较多，但是原版的imu_utils标定的结果有一定问题，详情：<a href="https://discourse.ros.org/t/open-source-allan-variance-tool-for-rosbags/23136/4">https://discourse.ros.org/t/open-source-allan-variance-tool-for-rosbags/23136/4</a>，其中最主要的一点是imu_utils标定的高斯噪声密度和随机游走噪声是已经转换到离散时间下的（严格意义上来说这里的随机游走噪声已经转换为零偏不稳定性噪声，不是真正的随机游走噪声），而kalibr需要的imu噪声系数是表征在连续时间下的，因此不能直接把imu_utils标定的结果提供给kalibr。好在有大佬对imu_utils进行了改进，将其输出改为连续时间下的，本文也主要用改良后的imu_utils作为imu内参标定的工具。</p>
+<h2 id="calibration-is-all-you-need">Calibration-is-All-You-Need</h2>
+<p>地址：<a href="https://github.com/linClubs/Calibration-Is-All-You-Need?tab=readme-ov-file">https://github.com/linClubs/Calibration-Is-All-You-Need?tab=readme-ov-file</a></p>
+<p>国内作者开源的综合标定库，包含了imu、相机、激光雷达的内外参标定以及联合标定，前面提到的kalibr和imu_utils也包含在其中，并且作者提供了能运行工程下所有标定工具的Docker，使用起来非常方便，也是本文主要采用的工具。后面介绍的操作流程都是基于这个开源库，并在Docker中实现。</p>
+<h1 id="标定工具使用流程">标定工具使用流程</h1>
+<h2 id="构建镜像并运行容器">构建镜像并运行容器</h2>
+<p>（前提宿主机（运行标定程序的电脑）已安装好Docker）</p>
+<p>1.从github上clone工程到本地（后文提及的工程均指Calibration-Is-All-You-Need的主目录）：</p>
+<pre><code class="language-bash">git clone https://github.com/linClubs/Calibration-Is-All-You-Need.git
+</code></pre>
+<p>2.找到工程主目录下的<strong>dockerfile</strong>，对其中的apt镜像源进行修改（原来的已不可用），将原来的10~13行进行替换：</p>
+<pre><code class="language-dockerfile">RUN echo "deb http://mirrors.ustc.edu.cn/ubuntu/ focal main restricted universe multiverse" &gt; /etc/apt/sources.list
+RUN echo "deb http://mirrors.ustc.edu.cn/ubuntu/ focal-updates main restricted universe multiverse" &gt;&gt; /etc/apt/sources.list
+RUN echo "deb http://mirrors.ustc.edu.cn/ubuntu/ focal-backports main restricted universe multiverse" &gt;&gt; /etc/apt/sources.list
+RUN echo "deb http://mirrors.ustc.edu.cn/ubuntu/ focal-security main restricted universe multiverse" &gt;&gt; /etc/apt/sources.list
+</code></pre>
+<pre><code class="language-dockerfile">RUN echo "deb http://mirrors.aliyun.com/ubuntu/ focal main restricted" &gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal-updates main restricted" &gt;&gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal universe" &gt;&gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal-updates universe" &gt;&gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal multiverse" &gt;&gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal-updates multiverse" &gt;&gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal-backports main restricted universe multiverse" &gt;&gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal-security main restricted" &gt;&gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal-security universe" &gt;&gt; /etc/apt/sources.list &amp;&amp; \
+    echo "deb http://mirrors.aliyun.com/ubuntu/ focal-security multiverse" &gt;&gt; /etc/apt/sources.list
+</code></pre>
+<p>3.找到工程主目录下的<strong>docker_build.sh</strong>，将11行改为：</p>
+<pre><code class="language-bash">sudo docker run -it -v /tmp/.X11-unix:/tmp/.X11-unix --env="DISPLAY=$DISPLAY" -v $(pwd):/calibration_ws/src/calibration --network host --name=calib_runtime calibrate:v1.0 /bin/bash
+</code></pre>
+<p>4.在工程主目录下，执行脚本docker_bulid.sh，开始构建镜像:</p>
+<pre><code class="language-bash">./docker_build.sh
+</code></pre>
+<p>构建过程中在拉取镜像的时候可能会报错：Error response from daemon: Get "<a href="https://registry-1.docker.io/v2/%22">https://registry-1.docker.io/v2/"</a>，参考解决方案：<a href="https://qiaoqiao.blog.csdn.net/article/details/144476399?spm=1001.2101.3001.6650.2&amp;utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EYuanLiJiHua%7EPosition-2-144476399-blog-143785794.235%5Ev43%5Econtrol&amp;depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EYuanLiJiHua%7EPosition-2-144476399-blog-143785794.235%5Ev43%5Econtrol&amp;utm_relevant_index=3">【已解决】docker: Error response from daemon: Get “https://registry-1.docker.io/v2/“: net/http: request c-CSDN博客</a>简单来说就两步：</p>
+<p>将/etc/docker/daemon.json修改为以下内容：</p>
+<pre><code class="language-bash">{
+ "registry-mirrors": ["https://docker.1ms.run", "https://docker.1panel.live/"]
+}
+
+</code></pre>
+<p>然后重启Docker服务：</p>
+<pre><code class="language-bash">sudo systemctl daemon-reload
+sudo systemctl restart docker
+</code></pre>
+<p>5.构建完成后会启动并进入容器，在容器内部默认为root用户，且位于/目录下，通过ls打印当前目录，可以发现有个calibration_ws目录，这就是标定库工程目录，它是通过docker的bind mount技术将宿主机的工程目录挂载到容器的，可以理解为容器内的工程目录与宿主机的工程目录是同一个。在容器内终端使用exit退出容器后容器会终止运行，在宿主机终端执行<strong>docker restart calib_runtime</strong>重启容器，docker ps -a打印出正在运行的容器，可以看到calib_runtime处于运行状态，使用docker stop或宿主机关机后容器被终止运行，使用docker start calib_runtime启动容器，通过docker exec指令进入容器，简单来说：</p>
+<p>打印当前正在运行的容器：</p>
+<pre><code class="language-bash">docker ps
+</code></pre>
+<p>如果没有calib_runtime，则启动：</p>
+<pre><code class="language-bash">docker start calib_runtime
+</code></pre>
+<p>进入容器：</p>
+<pre><code class="language-bash">docker exec -it calib_runtime bash
+</code></pre>
+<p>6.原工程中的imu_utils使用的是原版，由于原版的有瑕疵，咱们使用改良后的imu_utils，因此需要将改良版本添加到工程中。前面说过宿主机的工程目录与容器内的工程目录同根同源，因此本步骤中文件相关的操作在宿主机的工程目录下进行即可。</p>
+<pre><code class="language-bash">#进入imu标定工具目录
+cd imu_calibration/
+#clone 改良的imu_utils
+git clone https://github.com/mintar/imu_utils imu_utils_modified
+#修改相关文件，防止命名冲突(把imu_utils替换为imu_utils_modified)
+cd imu_utils_modified/
+find . -maxdepth 1 -type f -exec sed -i 's/imu_utils/imu_utils_modified/g' {} \;
+cd launch/
+find . -type f -name "*.launch" -exec sed -i 's/imu_utils/imu_utils_modified/g' {} \;
+</code></pre>
+<p>7.在容器中对工程进行编译（注意此步骤在容器中操作，而不是宿主机）:</p>
+<pre><code class="language-bash">#进入容器
+docker exec -it calib_runtime bash
+cd /calibration_ws/src/calibration
+#在build.sh中加入编译imu_utils_modified选项
+echo -e "\ncatkin build imu_utils_modified" &gt;&gt; build.sh
+./build.sh
+</code></pre>
+<p>编译需要花一点时间，编译完成后即可通过docker实现所有的标定流程。</p>
+<h2 id="imu内参标定">IMU内参标定</h2>
+<p>1.录制imu数据包，将无人机上电，记得接上飞控电源，接通电源2~3分钟后，将无人机放到桌面上静止，录制过程中避免碰到无人机，录制时长大概四个小时。</p>
+<pre><code class="language-bash">rosbag record /mavros/imu/data_raw -O orinx_px4_imu.bag
+</code></pre>
+<p>2.进入目录/imu_calibration/imu_utils_modified/launch/，拷贝xsens.launch并重命名为px4_imu.launch，修改内容如下：</p>
+<pre><code class="language-bash">&lt;launch&gt;
+
+    &lt;node pkg="imu_utils_modified" type="imu_an" name="imu_an" output="screen"&gt;
+        &lt;param name="imu_topic" type="string" value= "/mavros/imu/data_raw"/&gt;
+        &lt;param name="imu_name" type="string" value= "orin10"/&gt;
+        &lt;param name="data_save_path" type="string" value= "$(find imu_utils_modified)/data/"/&gt;
+        &lt;param name="max_time_min" type="int" value= "240"/&gt;
+        &lt;param name="max_cluster" type="int" value= "100"/&gt;
+    &lt;/node&gt;
+
+
+&lt;/launch&gt;
+
+</code></pre>
+<p>其中imu_name命名为无人机代号，max_time_min参数表示bag的最大时长，单位是分钟，此值需要小于bag的总时长，否则程序会一直卡住。</p>
+<p>3.启动标定程序并播放ros数据包</p>
+<pre><code class="language-bash">roslaunch imu_utils_modified px4_imu.launch
+rosbag play -r 200 orinx_px4_imu.bag
+</code></pre>
+<p>标定完后生成的标定文件在/imu_utils_modified/data/下，后面主要用到其中的orinx_imu_param.yaml文件，其中给出了计算出来的imu噪声和随机游走的系数值。</p>
+<h2 id="双目标定">双目标定</h2>
+<p>以下操作可以自行在工程中创建一个目录，在该目录下存放标定过程所需的所有文件，比如在/kalibr目录下创建一个/orinx_calib_res目录，下面的操作都在该目录下进行。</p>
+<p>1.准备标定板，采用april四月格，可以通过kalibr程序生成四月格pdf并打印出来</p>
+<pre><code class="language-bash">rosrun kalibr kalibr_create_target_pdf --type apriltag --nx 6 --ny 6 --tsize 0.038 --tspace 0.3
+</code></pre>
+<p>执行完后会在执行的目录生成target.pdf，打印出来即可使用。</p>
+<blockquote>
+<p>[!note]- 使用3D打印机打印标定板</p>
+<p>一、先把 PDF 转成 SVG</p>
+<p>推荐用 Inkscape：</p>
+<ol>
+<li>
+<p>打开 <strong>Inkscape</strong>。</p>
+</li>
+<li>
+<p>点击： 文件 → 打开</p>
+</li>
+<li>
+<p>选择你的 AprilGrid PDF。</p>
+</li>
+<li>
+<p>PDF 导入时选择第一页。</p>
+</li>
+<li>
+<p>导入后，按： Ctrl + A</p>
+</li>
+<li>
+<p>如果图形是一组对象，右键： 取消组合 / Ungroup
+可以多点几次，直到黑色 tag 能被单独选中。</p>
+</li>
+<li>
+<p>设置页面单位为 mm。</p>
+</li>
+<li>
+<p>确认整个黑色图案的有效尺寸。</p>
+</li>
+</ol>
+<ul>
+<li>按 <code>Ctrl + A</code> 选中全部。</li>
+<li>顶部工具栏找到 <code>宽</code> 和 <code>高</code>。</li>
+<li>确认单位是 <code>mm</code>。</li>
+<li>把宽高旁边的小锁图标锁上。</li>
+<li>在 <code>宽</code> 里输入：285（如果你用 6×6、38 mm 的方案，有效 AprilGrid 应为： 285 × 285 mm）</li>
+</ul>
+<ol>
+<li>页面调整到图案大小
+选中全部黑色图案：Ctrl + A</li>
+</ol>
+<p>然后打开文档属性：Shift + Ctrl + D</p>
+<p>找到按钮：调整页面到所选内容</p>
+<ol>
+<li>居中
+如果页面是 295 × 295 mm，图案是 285 × 285 mm，那么每边留 5 mm。</li>
+</ol>
+<ul>
+<li>
+<p>选中全部黑色图案： Ctrl + A</p>
+</li>
+<li>
+<p>对象 → 组合</p>
+</li>
+<li>
+<p>打开对齐面板： 对象 → 对齐和分布</p>
+</li>
+<li>
+<p>在对齐面板里找到： 相对于：</p>
+</li>
+<li>
+<p>选择：页面</p>
+</li>
+<li>
+<p>点击两个按钮：
+水平居中</p>
+</li>
+</ul>
+<p>垂直居中</p>
+<ol>
+<li>保存为： 文件 → 另存为 → Plain SVG / 普通 SVG
+文件名例如：aprilgrid_6x6_38mm.svg</li>
+</ol>
+<p>二、 在 Bambu Studio 中做白色底板</p>
+<ol>
+<li>打开 <strong>Bambu Studio</strong>。</li>
+<li>选择打印机： Bambu Lab H2D</li>
+<li>添加一个 Cube： Add Primitive → Cube</li>
+<li>设置尺寸：
+X = 295 mm</li>
+</ol>
+<p>Y = 295 mm</p>
+<p>Z = 2.0 mm</p>
+<ol>
+<li>选中底板，设置耗材颜色为： 白色 PLA</li>
+</ol>
+<p>三、 导入 AprilGrid SVG到bambu studio</p>
+<p>四、在bambu studio中添加白色基板</p>
+<p>五、切片打印</p>
+<p>测量出是：</p>
+<p>tagSize=0.034244m</p>
+<p>b=10.217mm</p>
+<p>tagSpacing=0.2983588</p>
+</blockquote>
+<p>2.创建标定板配置信息文件april_6x6.yaml，内容如下：</p>
+<pre><code class="language-bash">target_type: 'aprilgrid' # gridtype   标定板类型
+tagCols: 6               # number of apriltags  大黑快数目
+tagRows: 6               # number of apriltags
+tagSize: 0.038          # size of apriltag, edge to edge [m]  单位m
+tagSpacing: 0.3          # ratio of space between tags to tagSize
+</code></pre>
+<p>注意tagSize不是生成四月格时指定的0.088m，因为实际打印出来测量结果为0.0243m，相关参数图示说明如下：</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/75/75471fb2144d60590cdffe71be67c256da20d311996dd280ebeb59209d58021b.png" alt="1737554824895-84902e19-502c-46c4-85dc-69-71c0234427b5.png" loading="lazy" decoding="async"></p>
+<p>3.录制双目数据集，将标定板平整地贴在白色背景的地方，为了减少数据量，需要对图像数据进行降频，使用ros的throttle实现：</p>
+<pre><code class="language-bash">rosrun topic_tools throttle messages /camera/infra1/image_rect_raw 4.0 /camera/infra1/image_rect_raw_downsample
+rosrun topic_tools throttle messages /camera/infra2/image_rect_raw 4.0 /camera/infra2/image_rect_raw_downsample
+</code></pre>
+<p>此方法降频容易产生，两个降频后话题恰好错位的情况：</p>
+<pre><code class="language-bash">timestamp        cam0    cam1
+xxx              64      -
+xxx              -       44
+</code></pre>
+<p>所以可以使用代码中的脚本Fast-Drone-XI35/hardware/calibration/scripts/stereo_sync_throttle.py</p>
+<pre><code class="language-bash"># 用法
+python3 stereo_sync_throttle.py   \
+_left_in:=/camera/infra1/image_rect_raw  \
+_right_in:=/camera/infra2/image_rect_raw   \
+_left_out:=/camera/infra1/image_rect_raw_downsample   \
+_right_out:=/camera/infra2/image_rect_raw_downsample   \
+_freq:=4.0   \
+_slop:=0.02
+</code></pre>
+<p>注意降频后的图像数据话题名为：/camera/infra1/image_rect_raw_downsample和/camera/infra2/image_rect_raw_downsample。</p>
+<p>对将降频后的图像数据进行录制：</p>
+<pre><code class="language-bash">rosbag record /camera/infra1/image_rect_raw_downsample /camera/infra2/image_rect_raw_downsample -O orinx_stereo_downsample_calib.bag
+</code></pre>
+<p>录制过程中标定板不要离开相机视野范围，开始和结束要平稳进行，尽量使标定板出现在视野所有角落。可打开rqt_image_view对录制的图像进行观察。</p>
+<p>4.执行双目标定程序：</p>
+<pre><code class="language-bash">rosrun kalibr kalibr_calibrate_cameras --target april_6x6.yaml --bag orinx_stereo_downsample_calib.bag --models pinhole-radtan pinhole-radtan --topic /camera/infra1/image_rect_raw_downsample /camera/infra2/image_rect_raw_downsample --bag-from-to 7 105
+</code></pre>
+<p>注意修改--bag-from-to，表示要使用数据时间段的起始时间和结束时间，单位：秒(s)，这个参数可以剔除掉刚开始录制和结束时一些出入视野等画面。</p>
+<p>执行完后会生成三个文件：</p>
+<p>cam-report-cam.pdf 包含绘制的图片和标定的参数。</p>
+<p>cam-results-cam.txt 以文本文件储存的标定结果。</p>
+<p>cam-camchain.yaml 以YAML格式储存的标定结果。它可以直接用来作为相机-IMU校正的输入。</p>
+<h2 id="imu与相机联合标定">IMU与相机联合标定</h2>
+<p>执行目录同样在双目标定时所在的目录下。</p>
+<p>1.录制双目和imu的数据集，录制的图像数据集仍然是降频后的，录包采集数据的起始和结束阶段注意别晃动太大，如从桌子上拿起或者放下。如果有这样的动作，在标定阶段应该跳过bag数据集的首尾的数据。采集数据的时候应该给imu各个轴足够的激励，如先依次绕各个轴运动，运动完后来个在空中画8字之类的操作，当然也要注意别运动太剧烈，图像都模糊了。</p>
+<pre><code class="language-bash">rosbag record /camera/infra1/image_rect_raw_downsample /camera/infra2/image_rect_raw_downsample /mavros/imu/data_raw  -O orinx_imu_stereo_downsample_calib.bag
+</code></pre>
+<p>2.准备配置文件，包括imu内参信息文件orinx_imu_param_kalibr.yaml（通过imu_utils_modified标定得到），双目标定信息配置文件camchain-orinx_stereo_downsample_calib.yaml（kalibr_calibrate_cameras标定得到），其中imu的配置文件需要按照kalibr要求的格式填写，创建imu内参信息文件orinx_imu_param_kalibr.yaml，根据imu_utils_modified标定得到的orinx_imu_param.yaml中的内容进行填写，参考如下：</p>
+<pre><code class="language-bash">#Accelerometers
+accelerometer_noise_density: 1.9672627825158434e-03   #Noise density (continuous-time)
+accelerometer_random_walk:   2.5367471808698973e-04   #Bias random walk
+
+#Gyroscopes
+gyroscope_noise_density:     4.7137630579032418e-04   #Noise density (continuous-time)
+gyroscope_random_walk:       1.9902100767849608e-06   #Bias random walk
+
+rostopic:                    /mavros/imu/data_raw      #the IMU ROS topic
+update_rate:                 250.0      #Hz (for discretization of the values above)
+</code></pre>
+<p>双目的配置文件直接用kalibr标定双目的输出文件。</p>
+<p>3.执行标定程序：</p>
+<pre><code class="language-bash">rosrun kalibr kalibr_calibrate_imu_camera --target april_6x6.yaml --bag orinx_imu_stereo_downsample_calib.bag --bag-from-to 6 142 --cam camchain-orinx_stereo_downsample_calib.yaml --imu orinx_imu_param_kalibr.yaml --imu-models scale-misalignment --timeoffset-padding 0.01
+</code></pre>
+<p>注意修改--bag-from-to，表示要使用数据时间段的起始时间和结束时间，单位：秒(s)，这个参数可以剔除掉刚开始录制和结束时一些出入视野等画面。</p>
+<p>标定过程很慢，标定完后会输出以下文件：</p>
+<p>report-cam-％BAGNAME％.pdf：以PDF格式报告。包含所有用于文档的图。</p>
+<p>results-cam-％BAGNAME％.txt：结果摘要为文本文件。</p>
+<p>camchain-％BAGNAME％.yaml：结果为YAML格式。该文件可用作相机imu校准器的输入。</p>
+<h2 id="标定结构同步到vins-fusion">标定结构同步到Vins-Fusion</h2>
+<h3 id="外参">外参</h3>
+<p>\wsl.localhost\Ubuntu-22.04\home\zhangrun\tools\Calibration-Is-All-You-Need\kalibr\orin_10_v3_calib_res\results-imucam-orinx_imu_stereo_downsample_calib.txt</p>
+<pre><code class="language-bash">Transformation (cam0):
+-----------------------
+T_ci:  (imu0 to cam0): 
+[[ 0.00852045 -0.99995604 -0.00391508  0.02770411]
+ [ 0.0229631   0.00410985 -0.99972787  0.01948947]
+ [ 0.9997      0.00842823  0.02299711 -0.05175067]
+ [ 0.          0.          0.          1.        ]]
+
+T_ic:  (cam0 to imu0): 
+[[ 0.00852045  0.0229631   0.9997      0.05105155]
+ [-0.99995604  0.00410985  0.00842823  0.02805896]
+ [-0.00391508 -0.99972787  0.02299711  0.02078274]
+ [ 0.          0.          0.          1.        ]]
+
+timeshift cam0 to imu0: [s] (t_imu = t_cam + shift)
+-0.002596592642307161
+
+
+Transformation (cam1):
+-----------------------
+T_ci:  (imu0 to cam1): 
+[[ 0.00905962 -0.9999524  -0.00362097 -0.02222186]
+ [ 0.0254823   0.00385081 -0.99966786  0.01947286]
+ [ 0.99963422  0.00896434  0.02551597 -0.05204311]
+ [ 0.          0.          0.          1.        ]]
+
+T_ic:  (cam1 to imu0): 
+[[ 0.00905962  0.0254823   0.99963422  0.05172918]
+ [-0.9999524   0.00385081  0.00896434 -0.02182925]
+ [-0.00362097 -0.99966786  0.02551597  0.02071386]
+ [ 0.          0.          0.          1.        ]]
+
+timeshift cam1 to imu0: [s] (t_imu = t_cam + shift)
+-0.002675034273277853
+</code></pre>
+<p>要的是cam0 to imu0和cam1 to imu0，填写到Fast-Drone-XI35/src/realflight_modules/VINS-Fusion-gpu/config/fast_drone_250.yaml、</p>
+<pre><code class="language-bash">body_T_cam0: !!opencv-matrix
+   rows: 4
+   cols: 4
+   dt: d
+   data: [ 0.00852045,  0.0229631,   0.9997,      0.05105155,
+            -0.99995604,  0.00410985,  0.00842823,  0.02805896,
+            -0.00391508, -0.99972787,  0.02299711,  0.02078274,
+            0.          , 0.          , 0.          , 1.        ]
+
+body_T_cam1: !!opencv-matrix
+   rows: 4
+   cols: 4
+   dt: d
+   data: [ 0.00905962,  0.0254823,   0.99963422,  0.05172918,
+            -0.9999524,   0.00385081,  0.00896434, -0.02182925,
+            -0.00362097, -0.99966786,  0.02551597,  0.02071386,
+            0.          , 0.          , 0.          , 1.        ]
+
+td: -0.002596592642307161                           # -0.001 initial value of time offset. unit: s. readed image clock + td = real image clock (IMU clock)
+</code></pre>
+<h3 id="内参">内参</h3>
+<pre><code class="language-bash">cam0
+-----
+  Camera model: pinhole
+  Focal length: [383.7598888764043, 384.8925538781987]       #fx,fy
+  Principal point: [322.8198727696575, 237.94749700020026]   #cx,cy
+  Distortion model: radtan
+  Distortion coefficients: [-0.003006530398038659, -0.0019414681222989217, 0.0008514068817637035, 0.0006444348796559118]   #k1,k2,p1,p2
+  Type: aprilgrid
+  Tags: 
+    Rows: 6
+    Cols: 6
+    Size: 0.034244 [m]
+    Spacing 0.010216998747199998 [m]
+
+cam1
+-----
+  Camera model: pinhole
+  Focal length: [382.9464520416595, 384.09539614429093]			#fx,fy
+  Principal point: [322.5467809298544, 237.6637220880597]		#cx,cy
+  Distortion model: radtan
+  Distortion coefficients: [-0.0016124188794249222, -0.006258620277501587, 0.0006825571185065275, 0.0003767815568973883]		#k1,k2,p1,p2
+  Type: aprilgrid
+  Tags: 
+    Rows: 6
+    Cols: 6
+    Size: 0.034244 [m]
+    Spacing 0.010216998747199998 [m]
+</code></pre>
+<p>填写到/root/Fast-Drone-XI35/src/realflight_modules/VINS-Fusion-gpu/config/left.yaml和/root/Fast-Drone-XI35/src/realflight_modules/VINS-Fusion-gpu/config/right.yaml</p>
+<h1 id="使用服务器已有镜像进行标定">使用服务器已有镜像进行标定</h1>
+<p>拉取代码</p>
+<pre><code class="language-bash">git clone https://github.com/linClubs/Calibration-Is-All-You-Need.git
+</code></pre>
+<p>构建容器</p>
+<pre><code class="language-bash">docker run --entrypoint bash -it \
+    --runtime=nvidia --gpus all \
+    --shm-size=16g \
+    -e "ACCEPT_EULA=Y" --privileged \
+    --network=host \
+    --name zhangrun_calib_runtime \
+    -e "PRIVACY_CONSENT=Y" \
+    -e DISPLAY=$DISPLAY \
+    -e QT_X11_NO_MITSHM=1 \
+    -v /tmp/.X11-unix:/tmp/.X11-unix \
+    -v /mnt/k1928data01:/mnt/k1928data01 \
+    -v /mnt/k1928data02:/mnt/k1928data02 \
+    -v /home/zhangrun/tools/Calibration-Is-All-You-Need:/calibration_ws/src/calibration \
+    -v /home/zhangrun/code:/root/code \
+    calibrate:v1.0
+标黄部分为需要自行修改位置
+</code></pre>
+<p>修改imu_utils</p>
+<pre><code class="language-bash">#进入imu标定工具目录
+cd imu_calibration/
+#clone 改良的imu_utils
+git clone https://github.com/mintar/imu_utils imu_utils_modified
+#修改相关文件，防止命名冲突(把imu_utils替换为imu_utils_modified)
+cd imu_utils_modified/
+find . -maxdepth 1 -type f -exec sed -i 's/imu_utils/imu_utils_modified/g' {} \;
+cd launch/
+find . -type f -name "*.launch" -exec sed -i 's/imu_utils/imu_utils_modified/g' {} \;
+</code></pre>
+<p>编译</p>
+<pre><code class="language-bash">#进入容器
+docker exec -it calib_runtime bash
+cd /calibration_ws/src/calibration
+#在build.sh中加入编译imu_utils_modified选项
+echo -e "\ncatkin build imu_utils_modified" &gt;&gt; build.sh
+./build.sh
+</code></pre>
+</article><section class="related"><h2>引用本文</h2><ul><li><a href="../2a8cd8b354e528c827a0/">FastDrone-XI35</a></li></ul></section><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-fb7edbc431701b5fe393"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-2" href="#kalibr">Kalibr</a><a class="depth-2" href="#kalibr-allan">kalibr_allan</a><a class="depth-2" href="#imu-utils">imu_utils</a><a class="depth-2" href="#calibration-is-all-you-need">Calibration-is-All-You-Need</a><a class="depth-2" href="#%E6%9E%84%E5%BB%BA%E9%95%9C%E5%83%8F%E5%B9%B6%E8%BF%90%E8%A1%8C%E5%AE%B9%E5%99%A8">构建镜像并运行容器</a><a class="depth-2" href="#imu%E5%86%85%E5%8F%82%E6%A0%87%E5%AE%9A">IMU内参标定</a><a class="depth-2" href="#%E5%8F%8C%E7%9B%AE%E6%A0%87%E5%AE%9A">双目标定</a><a class="depth-2" href="#imu%E4%B8%8E%E7%9B%B8%E6%9C%BA%E8%81%94%E5%90%88%E6%A0%87%E5%AE%9A">IMU与相机联合标定</a><a class="depth-2" href="#%E6%A0%87%E5%AE%9A%E7%BB%93%E6%9E%84%E5%90%8C%E6%AD%A5%E5%88%B0vins-fusion">标定结构同步到Vins-Fusion</a><a class="depth-3" href="#%E5%A4%96%E5%8F%82">外参</a><a class="depth-3" href="#%E5%86%85%E5%8F%82">内参</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>

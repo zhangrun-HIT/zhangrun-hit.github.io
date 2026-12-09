@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="cdd0da7104a04ceaa4e3" data-note-title="LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details ><summary>工程手册</summary><ul><li><details ><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details ><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details ><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details ><summary>松延动力</summary><ul><li><details ><summary>张润</summary><ul><li><details ><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details ><summary><a href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details open><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details open><summary>项目</summary><ul><li><details open><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details ><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details open><summary>VLN视觉语言导航</summary><ul><li><details open><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a aria-current="page" href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details ><summary>资料</summary><ul><li><details ><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details ><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>项目</span><span>VLN视觉语言导航</span><span>论文</span></nav>
+<div class="article-title"><h1>LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><h1 id="lightnav-0-eliciting-vlm-spatial-intelligence-for-generalist-embodied-navigation">LightNav-0: Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</h1>
+<p>LightNav-0：激发视觉语言模型的空间智能以实现通用具身导航</p>
+<p><strong>独特点：</strong></p>
+<p>动作 Token 的设计，</p>
+<p>基于 Qwen3-VL-4B-Instruct，通过三个关键设计，让一个统一模型支持 VLN、ObjectNav 和视觉目标跟踪：</p>
+<ol>
+<li>Temporally Aware Visual History Compression：时间感知的视觉历史压缩。</li>
+<li>Dual-Channel Pointing：双通道空间指点，预测可通行点和目标点。</li>
+<li>Residual Vector-Quantized Action Tokenizer（RVQ）：将连续导航轨迹编码为离散动作 Token。</li>
+</ol>
+<p>结合时间感知视觉历史压缩、ER 中期训练、监督微调和强化学习，该形式化方法在单一模型中支持指令跟随、开放词汇物体导航和视觉跟踪。</p>
+<ul>
+<li>AwareVLN 使用 <code>[REASON]</code> 和 <code>[ACT]</code>，为什么 LightNav-0 选择用空间 Pointing Token 表达推理？</li>
+<li>为什么要将连续轨迹离散化为 RVQ Token，而不是直接回归航点？</li>
+<li>这三个 RVQ Token 如何还原成 10 个连续航点？</li>
+<li>为什么 LightNav-0 能用统一的动作表示适配不同机器人？</li>
+<li>为什么训练流程分为 Embodied Reasoning Mid-training → SFT → Online RL（GRPO） 三个阶段？</li>
+</ul>
+<p>Affordance Point（可供性点）：机器人下一步可以朝哪里运动，强调可通行性。</p>
+<p>Object Point（目标点）：机器人需要寻找或到达的目标在哪里，强调任务目标定位。</p>
+<p><strong>缺陷：</strong></p>
+<p><strong>按照时间远近进行指数衰减采样，这种方式虽然是非均匀采样，但是历史信息不一定保留的是具有关键信息的帧</strong></p>
+<h2 id="iii-模型架构model-architecture"><strong>III. 模型架构（Model Architecture）</strong></h2>
+<h3 id="双通道指点作为潜在空间推理">双通道指点作为潜在空间推理</h3>
+<p><eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>⟨</mo><mi>a</mi><mi>p</mi><mi>o</mi><msub><mi>s</mi><msup><mi>i</mi><mi>a</mi></msup></msub><mo>⟩</mo></mrow><annotation encoding="application/x-tex">\langle apos_{i^a}\rangle</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">⟨</span><span class="mord mathnormal">a</span><span class="mord mathnormal">p</span><span class="mord mathnormal">o</span><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5935em"><span style="top:-2.786em;margin-right:0.0714em"><span class="pstrut" style="height:2.5em"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">a</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mclose">⟩</span></span></span></span></eq>（Affordance Point）是可供性点的特殊token，对应的网格位置指示自由空间中的一个可行的局部运动方向或可到达位置</p>
+<section><eqn><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>⟨</mo><mi>o</mi><mi>p</mi><mi>o</mi><msub><mi>s</mi><msup><mi>i</mi><mi>o</mi></msup></msub><mo>⟩</mo></mrow><annotation encoding="application/x-tex">
+\langle opos_{i^o}\rangle
+
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">⟨</span><span class="mord mathnormal">o</span><span class="mord mathnormal">p</span><span class="mord mathnormal">o</span><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5935em"><span style="top:-2.786em;margin-right:0.0714em"><span class="pstrut" style="height:2.5em"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">o</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mclose">⟩</span></span></span></span></span></eqn></section><p>（Object Point）是目标点的特殊token。对应的位置是目标物体或目标位置</p>
+<p>这两个Token都是将图像网格进行一维展平得到的一维索引</p>
+<p>两类 Token 中还预留了特殊索引，用于表示无法对应到有效图像网格的情况，包括<strong>原地转向、停止以及目标不可见</strong>。</p>
+<p>双通道空间指点的自动标注是靠仿真环境中的真值投影到RGB相机的二维平面上得到的监督标签，其中目标标签只在目标可见的时候有真实token，否则用预留token表示</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/f1/f18faca0cfcd83994599b188bca55049b2e1632e97dd26ca06883c53c282a367.png" alt="1794811905357-2d21e130-22c7-4c23-a2a8-f2-da10e91c1833.png" loading="lazy" decoding="async"></p>
+<h3 id="残差向量量化动作分词器">残差向量量化动作分词器</h3>
+<h3 id="统一的自回归训练目标">统一的自回归训练目标</h3>
+<section><eqn><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>L</mi><mrow><mi>C</mi><mi>E</mi></mrow></msub><mo>=</mo><mo>−</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><mi>M</mi></mrow></munder><mi>log</mi><mo>⁡</mo><msub><mi>p</mi><mi>θ</mi></msub><mo>(</mo><msub><mi>y</mi><mi>j</mi></msub><mo>∣</mo><mi>x</mi><mo>,</mo><msub><mi>y</mi><mrow><mo>&lt;</mo><mi>j</mi></mrow></msub><mo>)</mo></mrow><annotation encoding="application/x-tex">
+\mathcal L_{CE}
+=-\sum_{j\in M}\log p_\theta(y_j\mid x,y_{&lt;j})
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em"></span><span class="mord"><span class="mord mathcal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.07153em">C</span><span class="mord mathnormal mtight" style="margin-right:0.05764em">E</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:2.4804em;vertical-align:-1.4304em"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.05em"><span style="top:-1.8557em;margin-left:0em"><span class="pstrut" style="height:3.05em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em">j</span><span class="mrel mtight">∈</span><span class="mord mathnormal mtight" style="margin-right:0.10903em">M</span></span></span></span><span style="top:-3.05em"><span class="pstrut" style="height:3.05em"></span><span><span class="mop op-symbol large-op">∑</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.4304em"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em"></span><span class="mop">lo<span style="margin-right:0.01389em">g</span></span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord"><span class="mord mathnormal">p</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em">θ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">∣</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:1.0361em;vertical-align:-0.2861em"></span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mrel mtight">&lt;</span><span class="mord mathnormal mtight" style="margin-right:0.05724em">j</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></span></eqn></section><p>计算每个位置的loss，每个 Token 的预测都以之前的 Token 为条件。</p>
+<h2 id="数据和基准">数据和基准</h2>
+<p>场景目标标注：</p>
+<p>RGB多视角观测-&gt;Molmo2-&gt;三维目标清单</p>
+<p>导航数据生成：</p>
+<p>选择目标+起点-&gt;NavMesh专家路径</p>
+<p>渲染RGB视频+自动生成语言指令</p>
+<p>构建LightNav-0 SFT样本</p>
+<h2 id="复现">复现</h2>
+<ol>
+<li>安装uv，下载模型</li>
+</ol>
+<pre><code class="language-bash">cd /home/zhangrun/code/LightNav-0
+
+# 下载uv并添加环境变量
+curl -LsSf https://astral.sh/uv/install.sh | sh
+echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.bashrc
+source ~/.bashrc
+
+# 下载模型权重
+mkdir -p checkpoints/LightNav-0
+uvx --from huggingface_hub hf download LightOriginsHQ/LightNav-0 \
+  --revision 826dc5fbfa37afa8293d2e336d329b6ffc0bfb64 \
+  --local-dir checkpoints/LightNav-0
+
+
+</code></pre>
+<ol>
+<li>在docker中启动LightNav（快速复现推理使用docker这一步，进行训练使用宿主机uv管理推理）</li>
+</ol>
+<pre><code class="language-bash"># 构建容器
+docker build -t lightnav0:demo .
+
+# 上面的构建容器方法如果遇到代理网络问题，使用下面的这个
+docker buildx build --builder default --load \
+  --network=host --allow=network.host \
+  --build-arg HTTP_PROXY=http://127.0.0.1:7897 \
+  --build-arg HTTPS_PROXY=http://127.0.0.1:7897 \
+  --build-arg http_proxy=http://127.0.0.1:7897 \
+  --build-arg https_proxy=http://127.0.0.1:7897 \
+  --progress=plain -t lightnav0:demo .
+
+
+# 启动容器
+docker run -d --rm --name lightnav-server \
+  --gpus all --shm-size=8g \
+  -p 127.0.0.1:8050:8050 \
+  -v "$PWD/checkpoints/LightNav-0:/models/LightNav-0:ro" \
+  -e MODEL_PATH=/models/LightNav-0 \
+  -e TASK=vln \
+  lightnav0:demo
+
+# 查看推理程序日志
+docker logs -f lightnav-server
+
+</code></pre>
+<p>推理日志正常输出READY</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/21/21393f699ce08594a8e1e35406400feb267caa8538db6e1699b8090f2edf3304.png" alt="1794835459958-1bdb81a9-69fd-44f0-ae07-ec-718520cddc92.png" loading="lazy" decoding="async"></p>
+<p>推理显存占用：12406MiB</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/25/256b9be839ee9d3861d0fb0f9cfda5712b745798f6089e5990e81ad505069ccc.png" alt="1794835741556-df9075de-3150-442c-907f-83-ed5d094686e3.png" loading="lazy" decoding="async"></p>
+<ol>
+<li>用 MuJoCo 验证导航闭环</li>
+</ol>
+<pre><code class="language-bash"># 安装依赖
+sudo apt update
+sudo apt install -y libgl1 libegl1 libglfw3
+
+cd /home/zhangrun/code/LightNav-0/mujoco_demo
+uv sync --locked --python 3.11
+
+MUJOCO_GL=egl uv run --no-sync vln-mujoco \
+  --vln-server ws://127.0.0.1:8050
+</code></pre>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/eb/eb34532506ce6c64c07ff118cbd6efd1f8c98cdf2d719e0b92e6d60135454c4c.png" alt="1794836470128-5d6d83ca-06b5-46c6-a7e6-db-7557d5dac274.png" loading="lazy" decoding="async"></p>
+<p>浏览器访问127.0.0.1:8088</p>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/97/97e0fb3644be1398ddba8298b116e411465f244ac8e7c4bfcd7b0b3eef86ffad.png" alt="1794836532449-204228b5-0829-4a7b-a1a6-b7-303961750ef3.png" loading="lazy" decoding="async"></p>
+<table>
+<thead>
+<tr>
+<th>端口</th>
+<th>用途</th>
+<th>在哪里设置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>8088</strong></td>
+<td>MuJoCo 演示网页。浏览器访问 <code>http://127.0.0.1:8088</code>。</td>
+<td><a href="https://www.yuque.com/home/zhangrun/code/LightNav-0/mujoco_demo/vln_mujoco/__main__.py:16">MuJoCo 启动代码</a> 把 <code>--port</code> 的默认值设为 <code>8088</code>。你的启动命令没传 <code>--port</code>，所以用了默认值。</td>
+</tr>
+<tr>
+<td><strong>8050</strong></td>
+<td>LightNav 的 WebSocket 推理服务。MuJoCo 用 <code>ws://127.0.0.1:8050</code> 发送相机图像和指令，接收航点。</td>
+<td><a href="https://www.yuque.com/home/zhangrun/code/LightNav-0/Dockerfile:99">Dockerfile</a> 默认设定 <code>PORT=8050</code>。<code>docker run</code> 里的 <code>-p 127.0.0.1:8050:8050</code> 把宿主机的 <code>8050</code> 映射到容器的 <code>8050</code>。</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>可以用uv运行LightNav推理来替代上面的Docker服务（第2步）</li>
+</ol>
+<pre><code class="language-bash">sudo apt install -y build-essential
+
+cd /home/zhangrun/code/LightNav-0
+uv sync --python 3.11 --extra vllm --extra video --extra habitat
+
+.venv/bin/lightnav-serve \
+  --model_path "$PWD/checkpoints/LightNav-0" \
+  --task vln --backend vllm_local \
+  --host 127.0.0.1 --port 8050
+</code></pre>
+<ol>
+<li>复现R2R，安装Habitat
+需要安装第4步的uv，用uv进行lightnav-0的推理服务</li>
+</ol>
+<pre><code class="language-bash"># 安装依赖
+sudo apt install -y build-essential libgl1 libglx-mesa0 libegl1 \
+  libopengl0 libglvnd0 libglib2.0-0t64 libsm6 libxext6 libxrender1
+
+cd /home/zhangrun/code/LightNav-0
+conda env create -f habitat_server/environment.yml
+conda activate habitat
+
+python -m pip install --no-deps 'habitat-lab==0.3.20231024'
+python -m pip install -e habitat_server
+
+python -m pip check
+python -c 'import numpy, fastdtw, habitat, habitat_sim, lightnav_habitat.serve; print("Habitat imports OK, NumPy:", numpy.__version__)'
+
+# 下载数据集
+https://github.com/jacobkrantz/VLN-CE#data
+
+# 下载download_mp.py脚本，也可以使用下面的脚本内容
+curl -fL --proxy http://127.0.0.1:7897 \
+  -o /home/zhangrun/Downloads/download_mp.py \
+  https://raw.githubusercontent.com/jlin816/dynalang/5e3b93d4cdf3318537a97faa64a01219b82912a8/scripts/download_mp.py
+mkdir -p /home/zhangrun/Downloads/mp3d-download
+
+# 在容器中使用python下载
+docker run --rm -it --network=host \
+  --user "$(id -u):$(id -g)" \
+  -e http_proxy=http://127.0.0.1:7897 \
+  -e https_proxy=http://127.0.0.1:7897 \
+  --mount type=bind,src=/home/zhangrun/Downloads/download_mp.py,dst=/download_mp.py,readonly \
+  --mount type=bind,src=/home/zhangrun/Downloads/mp3d-download,dst=/output \
+  python:2.7.18-slim-buster \
+  python -u /download_mp.py --task_data habitat -o /output
+# 脚本在 Habitat ZIP 下载完后，还会询问是否继续下载原始 RGB-D 图像等数据。看到 Done downloading task_data for ['habitat'] 后，按 Ctrl+C 退出
+
+# python download_mp.py --task habitat -o data/scene_datasets/mp3d/
+
+# 将数据放在项目中的以下位置
+# R2R_VLNCE_v1-3_preprocessed.zip解压后放入第1、2个位置，使用download_mp.py下载的解压后放在第3个位置
+data/datasets/R2R_VLNCE_v1-3_preprocessed/val_unseen/val_unseen.json.gz
+data/datasets/R2R_VLNCE_v1-3_preprocessed/val_unseen/val_unseen_gt.json.gz
+data/scene_datasets/mp3d/&lt;scene&gt;/&lt;scene&gt;.glb
+
+</code></pre>
+<p>download_mp.py</p>
+<pre><code class="language-bash">#!/usr/bin/env python
+# Downloads MP public data release
+# Run with ./download_mp.py (or python download_mp.py on Windows)
+# -*- coding: utf-8 -*-
+import argparse
+import collections
+import os
+import tempfile
+import urllib
+
+BASE_URL = 'http://kaldir.vc.in.tum.de/matterport/'
+RELEASE = 'v1/scans'
+RELEASE_TASKS = 'v1/tasks/'
+RELEASE_SIZE = '1.3TB'
+TOS_URL = BASE_URL + 'MP_TOS.pdf'
+FILETYPES = [
+    'cameras',
+    'matterport_camera_intrinsics',
+    'matterport_camera_poses',
+    'matterport_color_images',
+    'matterport_depth_images',
+    'matterport_hdr_images',
+    'matterport_mesh',
+    'matterport_skybox_images',
+    'undistorted_camera_parameters',
+    'undistorted_color_images',
+    'undistorted_depth_images',
+    'undistorted_normal_images',
+    'house_segmentations',
+    'region_segmentations',
+    'image_overlap_data',
+    'poisson_meshes',
+    'sens'
+]
+TASK_FILES = {
+    'keypoint_matching_data': ['keypoint_matching/data.zip'],
+    'keypoint_matching_models': ['keypoint_matching/models.zip'],
+    'surface_normal_data': ['surface_normal/data_list.zip'],
+    'surface_normal_models': ['surface_normal/models.zip'],
+    'region_classification_data': ['region_classification/data.zip'],
+    'region_classification_models': ['region_classification/models.zip'],
+    'semantic_voxel_label_data': ['semantic_voxel_label/data.zip'],
+    'semantic_voxel_label_models': ['semantic_voxel_label/models.zip'],
+    'minos': ['mp3d_minos.zip'],
+    'gibson': ['mp3d_for_gibson.tar.gz'],
+    'habitat': ['mp3d_habitat.zip'],
+    'pixelsynth': ['mp3d_pixelsynth.zip'],
+    'igibson': ['mp3d_for_igibson.zip'],
+    'mp360': ['mp3d_360/data_00.zip', 'mp3d_360/data_01.zip', 'mp3d_360/data_02.zip', 'mp3d_360/data_03.zip', 'mp3d_360/data_04.zip', 'mp3d_360/data_05.zip', 'mp3d_360/data_06.zip']
+}
+
+
+def get_release_scans(release_file):
+    scan_lines = urllib.urlopen(release_file)
+    scans = []
+    for scan_line in scan_lines:
+        scan_id = scan_line.rstrip('\n')
+        scans.append(scan_id)
+    return scans
+
+
+def download_release(release_scans, out_dir, file_types):
+    print('Downloading MP release to ' + out_dir + '...')
+    for scan_id in release_scans:
+        scan_out_dir = os.path.join(out_dir, scan_id)
+        download_scan(scan_id, scan_out_dir, file_types)
+    print('Downloaded MP release.')
+
+
+def download_file(url, out_file):
+    out_dir = os.path.dirname(out_file)
+    if not os.path.isfile(out_file):
+        print '\t' + url + ' &gt; ' + out_file
+        fh, out_file_tmp = tempfile.mkstemp(dir=out_dir)
+        f = os.fdopen(fh, 'w')
+        f.close()
+        urllib.urlretrieve(url, out_file_tmp)
+        os.rename(out_file_tmp, out_file)
+    else:
+        print('WARNING: skipping download of existing file ' + out_file)
+
+def download_scan(scan_id, out_dir, file_types):
+    print('Downloading MP scan ' + scan_id + ' ...')
+    if not os.path.isdir(out_dir):
+        os.makedirs(out_dir)
+    for ft in file_types:
+        url = BASE_URL + RELEASE + '/' + scan_id + '/' + ft + '.zip'
+        out_file = out_dir + '/' + ft + '.zip'
+        download_file(url, out_file)
+    print('Downloaded scan ' + scan_id)
+
+
+def download_task_data(task_data, out_dir):
+    print('Downloading MP task data for ' + str(task_data) + ' ...')
+    for task_data_id in task_data:
+        if task_data_id in TASK_FILES:
+            file = TASK_FILES[task_data_id]
+            for filepart in file:
+                url = BASE_URL + RELEASE_TASKS + '/' + filepart
+                localpath = os.path.join(out_dir, filepart)
+                localdir = os.path.dirname(localpath)
+                if not os.path.isdir(localdir):
+                    os.makedirs(localdir)
+                    download_file(url, localpath)
+                    print('Downloaded task data ' + task_data_id)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=
+        '''
+        Downloads MP public data release.
+        Example invocation:
+          python download_mp.py -o base_dir --id ALL --type object_segmentations --task_data semantic_voxel_label_data semantic_voxel_label_models
+        The -o argument is required and specifies the base_dir local directory.
+        After download base_dir/v1/scans is populated with scan data, and base_dir/v1/tasks is populated with task data.
+        Unzip scan files from base_dir/v1/scans and task files from base_dir/v1/tasks/task_name.
+        The --type argument is optional (all data types are downloaded if unspecified).
+        The --id ALL argument will download all house data. Use --id house_id to download specific house data.
+        The --task_data argument is optional and will download task data and model files.
+        ''',
+        formatter_class=argparse.RawTextHelpFormatter)
+    parser.add_argument('-o', '--out_dir', required=True, help='directory in which to download')
+    parser.add_argument('--task_data', default=[], nargs='+', help='task data files to download. Any of: ' + ','.join(TASK_FILES.keys()))
+    parser.add_argument('--id', default='ALL', help='specific scan id to download or ALL to download entire dataset')
+    parser.add_argument('--type', nargs='+', help='specific file types to download. Any of: ' + ','.join(FILETYPES))
+    args = parser.parse_args()
+
+    print('By pressing any key to continue you confirm that you have agreed to the MP terms of use as described at:')
+    print(TOS_URL)
+    print('***')
+    print('Press any key to continue, or CTRL-C to exit.')
+    key = "y" # raw_input('')
+
+    release_file = BASE_URL + RELEASE + '.txt'
+    release_scans = get_release_scans(release_file)
+    file_types = FILETYPES
+
+    # download task data
+    if args.task_data:
+        if set(args.task_data) &amp; set(TASK_FILES.keys()):  # download task data
+            out_dir = os.path.join(args.out_dir, RELEASE_TASKS)
+            download_task_data(args.task_data, out_dir)
+        else:
+            print('ERROR: Unrecognized task data id: ' + args.task_data)
+        print('Done downloading task_data for ' + str(args.task_data))
+        key = raw_input('Press any key to continue on to main dataset download, or CTRL-C to exit.')
+
+    # download specific file types?
+    if args.type:
+        if not set(args.type) &amp; set(FILETYPES):
+            print('ERROR: Invalid file type: ' + file_type)
+            return
+        file_types = args.type
+
+    if args.id and args.id != 'ALL':  # download single scan
+        scan_id = args.id
+        if scan_id not in release_scans:
+            print('ERROR: Invalid scan id: ' + scan_id)
+        else:
+            out_dir = os.path.join(args.out_dir, RELEASE, scan_id)
+            download_scan(scan_id, out_dir, file_types)
+    elif 'minos' not in args.task_data and args.id == 'ALL' or args.id == 'all':  # download entire release
+        if len(file_types) == len(FILETYPES):
+            print('WARNING: You are downloading the entire MP release which requires ' + RELEASE_SIZE + ' of space.')
+        else:
+            print('WARNING: You are downloading all MP scans of type ' + file_types[0])
+        print('Note that existing scan directories will be skipped. Delete partially downloaded directories to re-download.')
+        print('***')
+        print('Press any key to continue, or CTRL-C to exit.')
+        key = raw_input('')
+        out_dir = os.path.join(args.out_dir, RELEASE)
+        download_release(release_scans, out_dir, file_types)
+
+if __name__ == "__main__": main()
+</code></pre>
+<p>开启评测</p>
+<pre><code class="language-bash">MODEL_PATH="$PWD/checkpoints/LightNav-0" \
+  GPU_IDS=0 EPISODES=-1 \
+  bash scripts/eval_habitat.sh
+</code></pre>
+</article><section class="related"><h2>引用本文</h2><ul><li><a href="../cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></section><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-cdd0da7104a04ceaa4e3"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-2" href="#iii-%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84model-architecture">III. 模型架构（Model Architecture）</a><a class="depth-3" href="#%E5%8F%8C%E9%80%9A%E9%81%93%E6%8C%87%E7%82%B9%E4%BD%9C%E4%B8%BA%E6%BD%9C%E5%9C%A8%E7%A9%BA%E9%97%B4%E6%8E%A8%E7%90%86">双通道指点作为潜在空间推理</a><a class="depth-3" href="#%E6%AE%8B%E5%B7%AE%E5%90%91%E9%87%8F%E9%87%8F%E5%8C%96%E5%8A%A8%E4%BD%9C%E5%88%86%E8%AF%8D%E5%99%A8">残差向量量化动作分词器</a><a class="depth-3" href="#%E7%BB%9F%E4%B8%80%E7%9A%84%E8%87%AA%E5%9B%9E%E5%BD%92%E8%AE%AD%E7%BB%83%E7%9B%AE%E6%A0%87">统一的自回归训练目标</a><a class="depth-2" href="#%E6%95%B0%E6%8D%AE%E5%92%8C%E5%9F%BA%E5%87%86">数据和基准</a><a class="depth-2" href="#%E5%A4%8D%E7%8E%B0">复现</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>

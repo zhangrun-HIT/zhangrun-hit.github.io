@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLA入门 · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="d5854170dc73c780a036" data-note-title="VLA入门"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details ><summary>工程手册</summary><ul><li><details ><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details ><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details ><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details ><summary>松延动力</summary><ul><li><details ><summary>张润</summary><ul><li><details ><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details ><summary><a href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details ><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details ><summary>项目</summary><ul><li><details ><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details ><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details ><summary>VLN视觉语言导航</summary><ul><li><details ><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details open><summary>资料</summary><ul><li><details open><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details open><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a aria-current="page" href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>资料</span><span>专题</span><span>VLA入门</span></nav>
+<div class="article-title"><h1>VLA入门</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><p>Vision-Language-Action Models</p>
+<p>视觉提供感知能力，语言模型提供理解与推理能力，强化学习提供决策与行动能力，而 VLA 将三者统一到具身智能系统中。</p>
+<h1 id="发展历史">发展历史</h1>
+<h2 id="11vla从哪里来">1.1VLA从哪里来</h2>
+<p>VLA 并不是突然出现的一种独立技术，而是<strong>视觉模型、语言模型以及强化学习/机器人决策技术不断融合的结果</strong>。视觉模型解决“看见什么”，语言模型解决“如何理解和推理”，强化学习解决“应该采取什么行动”。最终，这三种能力逐渐汇合到 Vision-Language-Action Model 中。</p>
+<p><strong>Vision + Language → Action = VLA Model</strong>。</p>
+<h2 id="12视觉模型的发展">1.2视觉模型的发展</h2>
+<p>视觉模型是 VLA 的<strong>感知基础（perception foundation）</strong>。</p>
+<p>早期视觉研究重点是提高图像识别能力。例如 <strong>ResNet</strong> 通过残差连接解决深层网络训练困难的问题，提高了图像识别性能；随后 <strong>SENet</strong> 引入通道注意力机制，根据不同通道的重要程度动态调整特征权重。</p>
+<p>之后，<strong>Vision Transformer（ViT）</strong> 将 Transformer 引入视觉任务，不再只依赖局部卷积，而能够利用 self-attention 建模图像中的<strong>全局依赖关系（global dependencies）</strong>。再往后，<strong>SAM（Segment Anything Model）</strong> 展现出更强的通用视觉分割能力，可以对各种对象进行开放式分割。</p>
+<p><strong>图像识别 → 注意力机制 → 全局视觉表征 → 通用视觉理解</strong></p>
+<p><strong>视觉模型为 VLA 提供感知能力。</strong></p>
+<h2 id="13语言模型的发展">1.3语言模型的发展</h2>
+<p>语言模型为 VLA 提供的核心能力是<strong>语义理解、推理和任务规划</strong>。</p>
+<p>早期的 <strong>GRU</strong> 主要解决序列中的时间依赖关系；2017 年 Transformer 的出现是一个重要转折点，它利用 attention mechanism 建模长距离依赖，使大规模语言模型成为可能。</p>
+<p>之后，<strong>BERT</strong> 显著提升了语义表征能力。随着视觉和语言进一步融合，<strong>ViLBERT</strong> 开始研究视觉—语言联合表示；<strong>CLIP</strong> 利用大规模图文对比学习建立视觉与自然语言之间的语义对应关系。</p>
+<p>之后，ChatGPT 展现了强大的自然语言生成与交互能力，而 <strong>LLaVA</strong> 等视觉语言模型进一步使模型能够同时处理图像与文本，从而为 VLA 中的视觉理解和任务推理奠定基础。</p>
+<p><strong>序列建模 → Transformer → 语义理解 → 视觉语言对齐 → 多模态推理</strong></p>
+<h2 id="14强化学习的发展">1.4强化学习的发展</h2>
+<p>如果说视觉和语言分别解决“看”和“理解”，那么强化学习解决的是<strong>决策和行动</strong>（decision and action）。</p>
+<p><strong>DQN</strong> 将深度神经网络与 Q-learning 结合，使强化学习能够处理高维视觉输入。随后，强化学习逐渐从游戏扩展到复杂决策和机器人任务。</p>
+<p>**PPO（Proximal Policy Optimization） **通过限制每次策略更新的幅度，提高了 policy optimization 的稳定性，因此后来成为机器人强化学习中非常重要的一类算法。</p>
+<p>进一步地，<strong>Decision Transformer（DT）</strong> 将强化学习问题转化成 sequence modeling 问题，即根据历史状态、动作和回报序列生成下一步动作；Trajectory Transformer 则进一步从轨迹序列角度建模未来状态和动作。</p>
+<p><strong>价值学习 → 策略优化 → 机器人控制 → 序列建模</strong></p>
+<p><strong>强化学习赋予智能体行动执行能力。</strong></p>
+<h2 id="15从vlm走向vla">1.5从VLM走向VLA</h2>
+<p>随着 VLM/LLM 的能力不断增强，一个自然的问题出现了：<strong>模型能否不只是理解世界，而是真正进入物理世界并采取行动？</strong></p>
+<p>因此，研究逐渐从：</p>
+<p><strong>Vision + Language → Understanding</strong></p>
+<p><strong>发展到：</strong></p>
+<p><strong>Vision + Language → Planning → Action</strong></p>
+<p><strong>最终形成：</strong></p>
+<p><strong>Vision + Language → Action = VLA</strong></p>
+<p>VLA 的核心目标，是让模型直接根据<strong>视觉输入、语言指令以及机器人自身状态</strong>生成可以在物理世界执行的行为。它代表人工智能从 information intelligence 向 <strong>physical intelligence</strong> 的进一步延伸。PPT 将其描述为由 VLM/LLM planning、multimodal reasoning 等能力逐步走向 end-to-end VLA。</p>
+<h1 id="当前发展现状">当前发展现状</h1>
+<p>PPT 将当前 VLA 技术大体划分为三类：</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>中文</th>
+<th>核心思想</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Skill-level VLA</td>
+<td>技能级 VLA</td>
+<td>VLM/LLM 选择或生成高级技能</td>
+</tr>
+<tr>
+<td>Interface-level VLA</td>
+<td>接口级 VLA</td>
+<td>VLA 预测中间表示，再由底层 policy 执行</td>
+</tr>
+<tr>
+<td>Action-level VLA</td>
+<td>动作级 VLA</td>
+<td>端到端直接预测机器人动作</td>
+</tr>
+</tbody>
+</table>
+<p>这三种方法最大的区别，其实就是：</p>
+<p><strong>基础模型到底在多大程度上直接控制机器人？</strong></p>
+<p>从 Skill-level → Interface-level → Action-level，模型与底层机器人控制的结合越来越紧密。</p>
+<h2 id="21技能级vla">2.1技能级VLA</h2>
+<p>Skill-level VLA 并不直接输出机器人关节动作，而是让 LLM/VLM 做<strong>高层规划器（high-level planner）</strong>。</p>
+<p>PPT 主要介绍了两种 action representation：</p>
+<p><strong>Language as Action Tokens</strong> 和 <strong>Code as Action Tokens</strong>。</p>
+<h3 id="221language-as-action-tokens-使用语言表示动作">2.2.1<strong>Language as Action Tokens</strong> 使用语言表示动作</h3>
+<p>为什么使用语言？最重要的原因是它能够直接利用现有 LLM/VLM 已经具备的<strong>规划、推理和生成能力</strong>，而且符合人类描述任务的方式。</p>
+<p>PPT 进一步区分：**<br>
+语言规划：告诉机器人“做什么”。**</p>
+<p><strong>例如：<br>
+拿起茶壶。</strong></p>
+<p>**<br>
+语言动作：告诉机器人“怎么做”。**</p>
+<p><strong>例如：<br>
+手臂向右下移动，然后合拢手指。</strong></p>
+<p><strong>也就是说：</strong></p>
+<p><strong>Plan = task semantics<br>
+Motion = physical execution</strong></p>
+<h4 id="基于语言的-vla-演化">基于语言的 VLA 演化</h4>
+<p>其技术演进可以理解为四个阶段。</p>
+<p><strong>Ungrounded LLM Planner → Grounding → VLM Planning → Hierarchical Generalist Policy</strong></p>
+<p>早期方法只让 LLM 做任务分解，但最大问题是<strong>缺乏物理世界 grounding</strong>。LLM 可能生成语言上合理、物理上却不可执行的计划。</p>
+<p>随后，系统开始引入 affordance、视觉反馈以及环境反馈，让语言计划与真实环境建立联系。</p>
+<p>之后，VLM 可以直接接收 visual input 进行规划，实现视觉和语言信息的深度融合。</p>
+<p>目前更先进的方向则是：</p>
+<p><strong>High-level VLM Planner + Low-level Generalist Policy</strong></p>
+<p>即让 VLM 负责长时程、抽象的任务推理，而将精确动作执行交给底层通用策略。</p>
+<h4 id="优势和局限">优势和局限</h4>
+<p>Language-based VLA 的主要优势是：<strong>与大模型集成方便、语言数据丰富、适合长时程规划、可解释性较强。</strong></p>
+<p>但是语言本身并不适合表示非常精确的连续物理运动。</p>
+<p>其核心问题是：</p>
+<p><strong>Imperfect Expressiveness</strong>：语言存在歧义，很难准确表示毫米级位置、速度和力矩。<br>
+<strong>Latency</strong>：大型模型推理可能带来较高延迟。</p>
+<p>因此未来更合理的模式可能是：</p>
+<p><strong>Language for high-level planning + precise representations for low-level control.</strong></p>
+<p>即：</p>
+<p><strong>高层用语言，底层用 affordance、trajectory 或 continuous action。</strong></p>
+<h3 id="222code-as-action-tokens-使用代码表示动作">2.2.2Code as Action Tokens 使用代码表示动作</h3>
+<p>相比自然语言，Code as Action Tokens 更进一步：模型不再只是生成“应该干什么”的描述，而是直接生成<strong>可执行程序</strong>。</p>
+<p>代码可以包含：<strong>if/else、for、while、function calls、robot APIs</strong></p>
+<p>因此它能够表达复杂的逻辑结构。</p>
+<p>相比语言，代码具有三个明显优势：</p>
+<p><strong>Structured and Logical</strong>：结构明确，歧义更小。<br>
+<strong>Modular and Reusable</strong>：能够调用已有 API 和第三方库。<br>
+<strong>Verifiable and Transparent</strong>：程序逻辑可以检查、调试和验证。</p>
+<p>PPT 以 <strong>Code as Policies</strong> 为早期代表，即通过 LLM 将自然语言任务转换成 Python 程序；随后 Instruct2Act 加入多模态模型增强 grounding，RoboCodeX 进一步融合视觉、语言和物理线索，Text2Motion 则利用代码定义目标状态并处理长时程任务。</p>
+<h4 id="code-based-vla-的问题">Code-Based VLA 的问题</h4>
+<p>代码虽然逻辑明确，但一个关键问题是：<strong>现实世界不像程序那么确定。</strong></p>
+<p>代码通常依赖 predefined APIs。例如：</p>
+<p><code>grasp(object)</code></p>
+<p>这个函数可能默认物体是干燥、坚硬、规则的。但是现实中的物体可能是湿的、柔软的或者易碎的。</p>
+<p>即使代码语法完全正确，也可能执行失败。</p>
+<p>另外，机器人的能力最终会被 API library 限制：</p>
+<p><strong>No API → No corresponding capability.</strong></p>
+<p>因此未来方向包括建立更全面的 function library、加入 formal verification，并利用代码天然的可解释性实现 human-in-the-loop debugging 和 human-robot collaboration。</p>
+<h2 id="22接口级vla">2.2接口级VLA</h2>
+<p>Interface-level VLA 是非常值得理解的一种折中方案。</p>
+<p>它既不像 skill-level VLA 只负责高层规划，也不像 action-level VLA 直接生成底层动作，而是在 perception 和 execution 之间生成一种<strong>中间接口表示（intermediate representation）</strong>。</p>
+<p>整体流程是：</p>
+<p><strong>Observation → VLA → Intermediate Representation → Low-level Policy / Motion Planner → Action</strong></p>
+<p>PPT 将中间表示主要划分成：</p>
+<p><strong>Affordance、Trajectory、Goal State</strong>。</p>
+<h3 id="221affordance">2.2.1Affordance</h3>
+<p>Affordance 可以理解成：</p>
+<p><strong>Where and how can the robot interact with the environment?</strong></p>
+<p>即：<strong>环境中哪里可以交互，以及应该在哪里交互？</strong></p>
+<p>PPT 将 affordance 分成四类：</p>
+<table>
+<thead>
+<tr>
+<th>Representation</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Key Point</td>
+<td>精确交互锚点，如抓取点</td>
+</tr>
+<tr>
+<td>Bounding Box</td>
+<td>粗粒度物体位置</td>
+</tr>
+<tr>
+<td>Segmentation Mask</td>
+<td>像素级物体/交互区域</td>
+</tr>
+<tr>
+<td>Affordance Map</td>
+<td>稠密的空间交互可能性分布</td>
+</tr>
+</tbody>
+</table>
+<p>例如 <strong>ReKep</strong> 使用 DINOv2 和 SAM 提取 keypoints，然后利用 VLM 建立关键点之间的约束，再通过 motion planning 完成机器人运动。</p>
+<p>SOFAR 则通过 SAM、Florence-2 获得 segmentation mask，再预测抓取方向和姿态。</p>
+<h3 id="222trajectory">2.2.2Trajectory</h3>
+<p>Trajectory-based methods 让模型先预测：</p>
+<p><strong>Where should the robot move over time?</strong></p>
+<p>即先产生一条运动轨迹，再让底层 policy 把轨迹转换成真正的机器人控制。</p>
+<p>PPT 分为：</p>
+<p><strong>Point Trajectory</strong>：真实 3D 空间中的运动轨迹。<br>
+<strong>Visual Trajectory</strong>：图像平面中的 2D 运动轨迹。<br>
+<strong>Optical Flow</strong>：像素级运动轨迹。</p>
+<p>例如 FLIP 预测未来空间点的运动 trajectory，再将 trajectory 和 observation 一起输入 Diffusion Policy。</p>
+<p>RT-Trajectory 则使用视觉空间中的 trajectory sketch，可以来自人工绘制、human video 或 VLM generation。</p>
+<h3 id="223goal-state">2.2.3Goal State</h3>
+<p>Goal-state 方法不明确规定机器人每一步应该怎么移动，而是预测：</p>
+<p><strong>What should the world look like after the task is completed?</strong></p>
+<p>即：<strong>任务完成之后，环境应该变成什么状态？</strong></p>
+<p>模型可以生成：</p>
+<p><strong>Single-frame goal state</strong> 或 <strong>Multi-frame future video</strong>。</p>
+<p>之后由下游策略决定如何从当前状态到达目标状态。</p>
+<p>例如 PPT 中的 VPP：</p>
+<p><strong>Current observation → Stable Video Diffusion → Future video → Diffusion Policy → Action</strong></p>
+<p>这种思路与 world model 非常接近：先预测未来，再根据预测结果决策。</p>
+<h2 id="23-action-level-vla-动作级-vla">2.3 Action-Level VLA 动作级 VLA</h2>
+<p>Action-level VLA 是目前 VLA 研究中非常核心的一条路线。</p>
+<p>它试图像语言大模型生成 token 一样：</p>
+<p><strong>Train a general-purpose robotic model that directly generates raw actions.</strong></p>
+<p>即：<strong>建立一个通用机器人 foundation model，端到端地从视觉、语言和机器人状态直接输出动作。</strong></p>
+<p>流程可以写成：</p>
+<p><strong>Image + Language + Robot State → VLA → Action</strong></p>
+<p>相比 Skill-level 和 Interface-level 方法，这种方式减少了人为设计的中间模块，但是对数据规模和模型设计提出了更高要求。PPT 将其目标概括为收集大规模、多样化的数据，并端到端训练 VLA 直接预测 raw actions。</p>
+<hr>
+<h3 id="rt-series">RT Series</h3>
+<p><strong>RT-1</strong> 是 Robot Transformer，使用大量机器人 demonstrations 训练 Transformer policy。</p>
+<p><strong>RT-2</strong> 则进一步将 PaLI-X / PaLM-E 等 vision-language backbone 与机器人动作学习结合，将 web-scale vision-language knowledge transfer 到机器人控制任务。</p>
+<hr>
+<h3 id="openvla">OpenVLA</h3>
+<p>OpenVLA 的重要意义在于<strong>开源</strong>。</p>
+<p>According to the PPT, OpenVLA is an open-source Transformer-based VLA built on a <strong>Llama 2 7B backbone</strong>, with <strong>DINOv2 and SigLIP</strong> serving as visual encoders.</p>
+<p>它使用 Open X-Embodiment 中的大规模机器人轨迹进行训练。</p>
+<p>由于模型、训练代码和数据较开放，因此进一步催生了：</p>
+<p><strong>OpenVLA-OFT</strong>：通过 parallel decoding、action chunking 等方式改善 fine-tuning 和推理。</p>
+<p><strong>TinyVLA</strong>：采用 diffusion action head，强调更快和更高的数据效率。</p>
+<hr>
+<h3 id="π-series">π Series</h3>
+<p>π0 的主要思路是：</p>
+<p><strong>Pre-trained VLM + Flow-based Action Expert</strong></p>
+<p>即利用预训练 VLM 提供语义和视觉能力，再通过 flow-based action model 生成机器人连续动作。</p>
+<p>π0-FAST 则探索了不同的 action tokenization，例如 PPT 中提到的 DCT action tokenization。</p>
+<hr>
+<h3 id="diffusion-based-vla">Diffusion-Based VLA</h3>
+<p><strong>RDT</strong> 是 PPT 中介绍的一种 diffusion-based VLA。</p>
+<p>扩散模型的优势之一，是能够表达机器人任务中的：</p>
+<p><strong>Multimodal action distributions</strong></p>
+<p>例如面对同一个物体，机器人可能从左边绕过去，也可能从右边绕过去。传统单峰回归往往会把两种合理动作平均掉，而 diffusion model 更适合表达这种多模态动作分布。</p>
+<p>The diffusion model is particularly useful for representing <strong>multimodal action distributions</strong>, where multiple distinct behaviors may all be valid solutions to the same task.</p>
+<hr>
+<h3 id="3d-aware-vla">3D-aware VLA</h3>
+<p>PPT 中的 <strong>GeoVLA</strong> 将 3D point-cloud information 引入 action head。</p>
+<p>其核心思想是：</p>
+<p><strong>2D image semantics are useful, but physical manipulation fundamentally happens in 3D space.</strong></p>
+<p>因此显式加入几何结构，有助于理解物体距离、位置和空间关系。</p>
+<hr>
+<h3 id="leveraging-large-scale-human-data">Leveraging Large-Scale Human Data</h3>
+<p>机器人动作数据非常昂贵，但互联网上存在海量 human videos。</p>
+<p>因此出现一个非常重要的问题：</p>
+<p><strong>Can we learn action-related representations from web-scale human videos?</strong></p>
+<p>PPT 给出了三类代表方向。</p>
+<p><strong>GR Series</strong>：先利用大规模数据进行 VLM pretraining，并预测 future frames，再在真实机器人数据上 fine-tune。</p>
+<p><strong>GO-1</strong>：从 web data 中训练 latent action encoder，再让 VLM-conditioned planner 预测 latent action，最后通过 diffusion policy 将 latent action 转换成 executable action。</p>
+<p><strong>UniVLA</strong>：从 human videos 中学习通用 latent action representation，再针对不同机器人任务训练相应 action decoder。</p>
+<p>这一方向的核心意义在于：</p>
+<p><strong>Separate action representation learning from robot-specific action decoding.</strong></p>
+<p>即先从海量数据中学习“动作是什么”，再学习“具体机器人如何执行这个动作”。</p>
+<h1 id="未来趋势">未来趋势</h1>
+<p>PPT 中第三章可以概括成五条核心趋势：</p>
+<p><strong>Agentic VLA → Reasoning → RL Post-training → Efficient Real-world Deployment → 3D VLA</strong></p>
+<p>这五个方向分别解决：</p>
+<p><strong>更自主、更会思考、更会学习、更容易部署、更理解三维世界。</strong></p>
+<hr>
+<h2 id="31-agentic-vla-智能体化-vla">3.1 Agentic VLA 智能体化 VLA</h2>
+<p>传统 VLA 更像：</p>
+<p><strong>Observation → Action</strong></p>
+<p>而 Agentic VLA 希望形成：</p>
+<p><strong>Perception → Reasoning → Planning → Action → Feedback → Reflection → Replanning</strong></p>
+<p>也就是说，机器人不再只是“一次输入、一次动作”，而是具有<strong>长期目标、规划、执行、检查和反思能力</strong>。</p>
+<p>Agentic VLA extends conventional VLA systems from simple perception-action mappings toward autonomous agents capable of <strong>reasoning, planning, execution, feedback, reflection, and long-horizon decision making</strong>.</p>
+<p>PPT 将 Agentic VLA 称为 VLA 从<strong>单一本体、固定平台</strong>中解放出来的重要路径。其 Agent Brain 可能整合 representation、reasoning、world model、planning、pre-training/post-training 等多个模块。</p>
+<hr>
+<h3 id="integration-and-planning">Integration and Planning</h3>
+<p>以 PPT 中的 RoboBrain / RoboOS 为例，Agentic VLA 强调两种能力：</p>
+<p><strong>Planning capability</strong>：复杂任务分解、hierarchical task planning、failure analysis。</p>
+<p><strong>Integration capability</strong>：能够调用不同模型，例如 affordance、depth、goal generation 等，并协调不同 embodied agents。</p>
+<p>The agent therefore becomes an <strong>orchestrator</strong>, rather than merely a policy network.</p>
+<p>Agent 不只是一个控制器，而更像一个负责组织不同模块的“大脑”。</p>
+<hr>
+<h2 id="32-reasoning-capability-推理能力">3.2 Reasoning Capability 推理能力</h2>
+<p>Reasoning 被 PPT 称为：</p>
+<p><strong>The core of long-horizon tasks.</strong></p>
+<p>原因是长时程机器人任务通常不能通过简单的 stimulus-response 完成。</p>
+<p>例如：“把桌子上的杯子清洗干净然后放回橱柜。”</p>
+<p>机器人需要理解：<strong>找到杯子 → 判断是否可抓取 → 抓取 → 前往水槽 → 清洗 → 判断完成情况 → 前往橱柜 → 放置</strong></p>
+<p>因此 VLA 必须逐渐从 single-step policy 发展为具有 reasoning capability 的系统。</p>
+<p>PPT 中涉及：</p>
+<p><strong>End-to-end text reasoning</strong><br>
+端到端文本推理</p>
+<p><strong>End-to-end visual reasoning</strong><br>
+端到端视觉推理</p>
+<p><strong>Hierarchical text reasoning</strong><br>
+分层文本推理</p>
+<p>最终目标是让模型不仅能够预测“下一步做什么”，还能够理解：</p>
+<p><strong>Why should I do it, what should happen next, and whether the task has been successfully completed?</strong></p>
+<hr>
+<h2 id="33-from-imitation-learning-to-reinforcement-learning-从模仿学习走向强化学习">3.3 From Imitation Learning to Reinforcement Learning 从模仿学习走向强化学习</h2>
+<p>目前大量 VLA 依赖 imitation learning：</p>
+<p><strong>Expert Demonstration → Supervised Learning → Robot Policy</strong></p>
+<p>它最大的优势是训练简单稳定。</p>
+<p>但是问题也很明显：</p>
+<p><strong>The robot only learns to imitate what exists in the demonstration data.</strong></p>
+<p>机器人只是学习已有 demonstration 中的行为。</p>
+<p>一旦实际执行状态偏离训练数据分布，就会产生：</p>
+<p><strong>Covariate Shift</strong></p>
+<p>即：<strong>训练时看到的状态与执行时实际遇到的状态不同。</strong></p>
+<p>随着动作误差不断累积，机器人可能进入训练数据中从未出现过的状态，然后无法恢复。</p>
+<p>PPT 因此提出一个关键问题：</p>
+<p><strong>Can we continue improving VLA policies with reinforcement learning after imitation learning?</strong></p>
+<p>答案就是：<strong>SFT / Imitation Learning → RL Post-training</strong></p>
+<hr>
+<h3 id="why-rl">Why RL?</h3>
+<p>强化学习和模仿学习最大的区别是：</p>
+<p><strong>Imitation learning learns from existing behavior.</strong>**<br>
+**<strong>Reinforcement learning learns through interaction with the environment.</strong></p>
+<p>模仿学习学习“别人怎么做”。</p>
+<p>强化学习则通过：</p>
+<p><strong>Action → Environment → Reward → Policy Update</strong></p>
+<p>不断试错，从而可能找到比 demonstration 更好的策略。</p>
+<p>这对于 VLA 尤其重要，因为机器人真实任务中会出现：</p>
+<p><strong>unseen states、execution errors、environment variations、recovery behaviors</strong></p>
+<p>这些情况很难仅通过 demonstration 覆盖。</p>
+<hr>
+<h3 id="rl-for-diffusion-and-flow-policies">RL for Diffusion and Flow Policies</h3>
+<p>现代 VLA 的 action head 不一定是简单 Transformer，还可能使用：</p>
+<p><strong>Diffusion Model</strong><br>
+<strong>Flow Matching Model</strong><br>
+<strong>Transformer Policy</strong></p>
+<p>因此将 RL 应用到 VLA 时，一个核心研究问题变成：</p>
+<p><strong>How can policy-gradient RL be applied to generative action models such as diffusion and flow-matching policies?</strong></p>
+<p>PPT 列举了 Diff-QL、IDQL、DIPO、QSM、DPPO、FQL、NCDPO 和 ReinFlow 等工作，体现出这一领域正在从传统 continuous-control RL 向<strong>生成式策略强化学习</strong>发展。</p>
+<hr>
+<h3 id="different-ways-of-using-rl-in-vla">Different Ways of Using RL in VLA</h3>
+<p>PPT 中还体现了几种 RL 使用方式：</p>
+<p><strong>Offline RL</strong>：从已有机器人数据中寻找高质量策略。</p>
+<p><strong>Human correction / intervention</strong>：执行过程中由人类进行纠正。</p>
+<p><strong>Online RL</strong>：机器人自主探索，与环境交互优化策略。</p>
+<p>因此未来 VLA 训练可能不再是单一的：</p>
+<p><strong>Pretraining → SFT</strong></p>
+<p>而是：</p>
+<p><strong>Pretraining → SFT / Imitation Learning → RL Post-training → Real-world Adaptation</strong></p>
+<hr>
+<h2 id="34-highly-efficient-real-world-deployment-高效可靠的真机部署">3.4 Highly Efficient Real-World Deployment 高效可靠的真机部署</h2>
+<p>VLA 最终必须运行在真实机器人上，因此：</p>
+<p><strong>Simulation performance ≠ Real-world performance</strong></p>
+<p>仿真中的光照、材质、动力学、摩擦、传感器噪声等都可能与真实世界不同。</p>
+<p>这就形成：<strong>Sim-to-Real Gap</strong></p>
+<p>PPT 强调的一个重要方法是：<strong>Domain Randomization</strong></p>
+<p>也就是在仿真训练时随机改变：</p>
+<p><strong>Lighting、Texture、Physical Parameters、Environment Configuration 等。</strong></p>
+<p>这样模型不会过度依赖某一种固定仿真环境，而是学习更加 robust 的 policy。</p>
+<p>The goal of domain randomization is to expose the policy to diverse environments during training so that the real world becomes just another variation encountered by the model.</p>
+<p>即：<strong>通过在仿真中制造变化，提高真机中的鲁棒性。</strong></p>
+<hr>
+<h2 id="35-3d-in-vla-vla-中的三维空间理解">3.5 3D in VLA VLA 中的三维空间理解</h2>
+<p>当前很多 VLM 本质上主要从 2D 图像中获取信息。</p>
+<p>但是机器人行动发生在：<strong>3D Physical Space</strong></p>
+<p>因此，仅有 2D semantics 并不足以实现精确机器人操作。</p>
+<p>未来 VLA 的重要趋势之一，就是把：</p>
+<p><strong>Semantic Understanding + 3D Geometry</strong></p>
+<p>真正结合起来。</p>
+<p>PPT 中给出了 <strong>3D-VLA</strong> 和 <strong>SpatialVLA</strong> 等方向。</p>
+<p>3D-VLA 强调 3D embodied instruction tuning data，并利用 3D future representation 进行输入或目标预测。</p>
+<p>SpatialVLA 则将：</p>
+<p><strong>2D semantic features + Ego3D positional encoding</strong></p>
+<p>进行结合。</p>
+<p>其目标是获得：</p>
+<p><strong>True spatial understanding and stronger zero-shot generalization.</strong></p>
+<p>即通过显式三维空间结构，使机器人能够真正理解：</p>
+<p>“上、下、左、右、前、后、远、近、遮挡、可达空间”等物理关系，而不仅仅是识别图像中的物体。</p>
+</article><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-d5854170dc73c780a036"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-2" href="#11vla%E4%BB%8E%E5%93%AA%E9%87%8C%E6%9D%A5">1.1VLA从哪里来</a><a class="depth-2" href="#12%E8%A7%86%E8%A7%89%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%8F%91%E5%B1%95">1.2视觉模型的发展</a><a class="depth-2" href="#13%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%8F%91%E5%B1%95">1.3语言模型的发展</a><a class="depth-2" href="#14%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%8F%91%E5%B1%95">1.4强化学习的发展</a><a class="depth-2" href="#15%E4%BB%8Evlm%E8%B5%B0%E5%90%91vla">1.5从VLM走向VLA</a><a class="depth-2" href="#21%E6%8A%80%E8%83%BD%E7%BA%A7vla">2.1技能级VLA</a><a class="depth-3" href="#221language-as-action-tokens-%E4%BD%BF%E7%94%A8%E8%AF%AD%E8%A8%80%E8%A1%A8%E7%A4%BA%E5%8A%A8%E4%BD%9C">2.2.1Language as Action Tokens 使用语言表示动作</a><a class="depth-4" href="#%E5%9F%BA%E4%BA%8E%E8%AF%AD%E8%A8%80%E7%9A%84-vla-%E6%BC%94%E5%8C%96">基于语言的 VLA 演化</a><a class="depth-4" href="#%E4%BC%98%E5%8A%BF%E5%92%8C%E5%B1%80%E9%99%90">优势和局限</a><a class="depth-3" href="#222code-as-action-tokens-%E4%BD%BF%E7%94%A8%E4%BB%A3%E7%A0%81%E8%A1%A8%E7%A4%BA%E5%8A%A8%E4%BD%9C">2.2.2Code as Action Tokens 使用代码表示动作</a><a class="depth-4" href="#code-based-vla-%E7%9A%84%E9%97%AE%E9%A2%98">Code-Based VLA 的问题</a><a class="depth-2" href="#22%E6%8E%A5%E5%8F%A3%E7%BA%A7vla">2.2接口级VLA</a><a class="depth-3" href="#221affordance">2.2.1Affordance</a><a class="depth-3" href="#222trajectory">2.2.2Trajectory</a><a class="depth-3" href="#223goal-state">2.2.3Goal State</a><a class="depth-2" href="#23-action-level-vla-%E5%8A%A8%E4%BD%9C%E7%BA%A7-vla">2.3 Action-Level VLA 动作级 VLA</a><a class="depth-3" href="#rt-series">RT Series</a><a class="depth-3" href="#openvla">OpenVLA</a><a class="depth-3" href="#%CF%80-series">π Series</a><a class="depth-3" href="#diffusion-based-vla">Diffusion-Based VLA</a><a class="depth-3" href="#3d-aware-vla">3D-aware VLA</a><a class="depth-3" href="#leveraging-large-scale-human-data">Leveraging Large-Scale Human Data</a><a class="depth-2" href="#31-agentic-vla-%E6%99%BA%E8%83%BD%E4%BD%93%E5%8C%96-vla">3.1 Agentic VLA 智能体化 VLA</a><a class="depth-3" href="#integration-and-planning">Integration and Planning</a><a class="depth-2" href="#32-reasoning-capability-%E6%8E%A8%E7%90%86%E8%83%BD%E5%8A%9B">3.2 Reasoning Capability 推理能力</a><a class="depth-2" href="#33-from-imitation-learning-to-reinforcement-learning-%E4%BB%8E%E6%A8%A1%E4%BB%BF%E5%AD%A6%E4%B9%A0%E8%B5%B0%E5%90%91%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0">3.3 From Imitation Learning to Reinforcement Learning 从模仿学习走向强化学习</a><a class="depth-3" href="#why-rl">Why RL?</a><a class="depth-3" href="#rl-for-diffusion-and-flow-policies">RL for Diffusion and Flow Policies</a><a class="depth-3" href="#different-ways-of-using-rl-in-vla">Different Ways of Using RL in VLA</a><a class="depth-2" href="#34-highly-efficient-real-world-deployment-%E9%AB%98%E6%95%88%E5%8F%AF%E9%9D%A0%E7%9A%84%E7%9C%9F%E6%9C%BA%E9%83%A8%E7%BD%B2">3.4 Highly Efficient Real-World Deployment 高效可靠的真机部署</a><a class="depth-2" href="#35-3d-in-vla-vla-%E4%B8%AD%E7%9A%84%E4%B8%89%E7%BB%B4%E7%A9%BA%E9%97%B4%E7%90%86%E8%A7%A3">3.5 3D in VLA VLA 中的三维空间理解</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>

@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小米路由器AX6000配置OpenWRT · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="f8eb14edec48ac4e65e7" data-note-title="小米路由器AX6000配置OpenWRT"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details open><summary>工程手册</summary><ul><li><details ><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details open><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a aria-current="page" href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details ><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details ><summary>松延动力</summary><ul><li><details ><summary>张润</summary><ul><li><details ><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details ><summary><a href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details ><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details ><summary>项目</summary><ul><li><details ><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details ><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details ><summary>VLN视觉语言导航</summary><ul><li><details ><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details ><summary>资料</summary><ul><li><details ><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details ><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>工程手册</span><span>实验室设备</span></nav>
+<div class="article-title"><h1>小米路由器AX6000配置OpenWRT</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/86/86232752d4172bbb2c6bdc3952d757b06090b312319234bbc871492f5316f96a.png" alt="1784383830804-b15b96e8-dfef-4b30-a485-77-0ec8570b9a1c.png" loading="lazy" decoding="async"></p>
+<p>适用拓扑：一台 AX6000 主路由 + 同一物理 WAN 端口多拨 + 第二台 AX6000 有线桥接 AP</p>
+<h1 id="使用说明">使用说明</h1>
+<table>
+<thead>
+<tr>
+<th>**适用范围：**主路由为小米 AX6000（OpenWrt），LAN 使用 192.168.31.0/24；WAN 物理口接入校园网；第1个账号直接在 wan 上拨号，其余账号通过 MACVLAN 虚拟设备拨号；mwan3 负责 IPv4 多线负载均衡；第二台 AX6000 仅作为有线 AP。</th>
+</tr>
+</thead>
+</table>
+<p>所有 PPPoE 用户名和密码均以占位符表示。实际部署时应替换为自己的账号，且不要在公开文档、截图或脚本中泄露凭据。</p>
+<p>本文保留 IPv6-PD 的标准配置：仅主 wan 对应的 wan6 请求公网 IPv6 前缀，新增的 wan2、wan3、wan4、wan5 等接口只负责 IPv4。</p>
+<h1 id="ax6000刷机">AX6000刷机</h1>
+<p>下载官方固件</p>
+<p>openwrt-25.12.4-qualcommax-ipq50xx-xiaomi_ax6000-initramfs-factory.ubi</p>
+<p>openwrt-25.12.4-qualcommax-ipq50xx-xiaomi_ax6000-squashfs-sysupgrade.bin</p>
+<p>使用<a href="https://github.com/openwrt-xiaomi/xmir-patcher">https://github.com/openwrt-xiaomi/xmir-patcher</a> <code>openwrt-xiaomi/xmir-patcher</code> 项目。Windows 运行 <code>run.bat</code>；Linux/macOS 使用 <code>run.sh</code></p>
+<p>ssh连接小米路由器时使用下面方式：</p>
+<p>ssh -o HostKeyAlgorithms=+ssh-rsa -o PubkeyAcceptedAlgorithms=+ssh-rsa root@192.168.31.1</p>
+<h1 id="1-最终参数规划与网络拓扑">1. 最终参数规划与网络拓扑</h1>
+<h2 id="11-地址与角色规划">1.1 地址与角色规划</h2>
+<table>
+<thead>
+<tr>
+<th><strong>设备/接口</strong></th>
+<th><strong>最终用途</strong></th>
+<th><strong>地址或参数</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主 AX6000 LAN</td>
+<td>全网默认网关、DHCP、DNS、防火墙</td>
+<td>192.168.31.1/24</td>
+</tr>
+<tr>
+<td>k1928-a</td>
+<td>服务器固定 IPv4</td>
+<td>192.168.31.2</td>
+</tr>
+<tr>
+<td>k1928-b</td>
+<td>服务器固定 IPv4</td>
+<td>192.168.31.3</td>
+</tr>
+<tr>
+<td>k1928-c</td>
+<td>服务器固定 IPv4</td>
+<td>192.168.31.4</td>
+</tr>
+<tr>
+<td>k1928-d</td>
+<td>服务器固定 IPv4</td>
+<td>192.168.31.5</td>
+</tr>
+<tr>
+<td>第二台 AX6000</td>
+<td>有线 AP 管理地址</td>
+<td>192.168.31.6</td>
+</tr>
+<tr>
+<td>DHCP 动态地址池</td>
+<td>手机、电脑、临时设备</td>
+<td>建议 192.168.31.100～249</td>
+</tr>
+<tr>
+<td>wan</td>
+<td>第1个 PPPoE，主 IPv4/IPv6 上游</td>
+<td>network metric 10</td>
+</tr>
+<tr>
+<td>wan2 / wan3 / wan4 / wan5…</td>
+<td>附加 PPPoE，仅 IPv4</td>
+<td>network metric 20 / 30 / 40 / 50…</td>
+</tr>
+<tr>
+<td>wan6</td>
+<td>DHCPv6 客户端，绑定 @wan</td>
+<td>请求 DHCPv6-PD，给 LAN 下发公网 IPv6</td>
+</tr>
+</tbody>
+</table>
+<h2 id="12-逻辑拓扑">1.2 逻辑拓扑</h2>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/e4/e4979728c134a3645d5fc664cc0fcbaad14fbfa40153fffd0da29bfe4e0be299.jpg" alt="1784383954903-5326c657-c776-4600-a344-dd-7459133acfa9.jpg" loading="lazy" decoding="async"></p>
+<table>
+<thead>
+<tr>
+<th><strong>两类 Metric 必须区分：</strong>/etc/config/network 中的 10、20、30、40…用于区分各 WAN 的默认路由；mwan3 成员中的 metric 全部填写 1，weight 全部填写 1，表示所有线路同一优先级、等权分配新连接。</th>
+</tr>
+</thead>
+</table>
+<h1 id="2-主-ax6000-基础配置">2. 主 AX6000 基础配置</h1>
+<h2 id="21-修改-lan-地址">2.1 修改 LAN 地址</h2>
+<p>在 LuCI 中进入“网络 → 接口 → LAN → 编辑”，将 LAN 设置为静态地址：</p>
+<table>
+<thead>
+<tr>
+<th><strong>项目</strong></th>
+<th><strong>值</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IPv4 地址</td>
+<td>192.168.31.1</td>
+</tr>
+<tr>
+<td>IPv4 子网掩码</td>
+<td>255.255.255.0（/24）</td>
+</tr>
+<tr>
+<td>IPv4 网关</td>
+<td>留空</td>
+</tr>
+<tr>
+<td>广播地址</td>
+<td>自动/留空</td>
+</tr>
+<tr>
+<td>防火墙区域</td>
+<td>lan</td>
+</tr>
+</tbody>
+</table>
+<p>保存并应用后，管理地址变为 http://192.168.31.1。电脑需要重新获取 DHCP 地址，或断开再连接网线/Wi-Fi。</p>
+<h2 id="22-dhcp-地址池与静态租约">2.2 DHCP 地址池与静态租约</h2>
+<p>进入“网络 → DHCP/DNS → 静态租约”，为四台服务器绑定固定 IPv4。动态地址池建议从 100 开始，避免和服务器地址冲突。</p>
+<table>
+<thead>
+<tr>
+<th><strong>主机名</strong></th>
+<th><strong>MAC 地址</strong></th>
+<th><strong>固定 IPv4</strong></th>
+<th><strong>租期</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>k1928-a</td>
+<td>54:BF:64:9D:2D:33</td>
+<td>192.168.31.2</td>
+<td>无限</td>
+</tr>
+<tr>
+<td>k1928-b</td>
+<td>F0:2F:74:96:B5:EA</td>
+<td>192.168.31.3</td>
+<td>无限</td>
+</tr>
+<tr>
+<td>k1928-c</td>
+<td>08:BF:B8:A2:5D:50</td>
+<td>192.168.31.4</td>
+<td>无限</td>
+</tr>
+<tr>
+<td>k1928-d</td>
+<td>E8:9C:25:2A:A3:8C</td>
+<td>192.168.31.5</td>
+<td>无限</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>**注意：**静态租约按网卡 MAC 生效。有线网卡和无线网卡是不同 MAC；服务器通过 Wi-Fi 连接时，需要为无线 MAC 单独创建租约。</th>
+</tr>
+</thead>
+</table>
+<h2 id="23-配置主-pppoe-接口-wan">2.3 配置主 PPPoE 接口 wan</h2>
+<p>现有 wan 直接绑定物理设备 wan，协议选择 PPPoE，填写第1个校园网账号。高级设置中将“网关跃点/Metric”设为 10，防火墙区域选择 wan。</p>
+<table>
+<thead>
+<tr>
+<th><strong>项目</strong></th>
+<th><strong>值</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>接口名称</td>
+<td>wan</td>
+</tr>
+<tr>
+<td>协议</td>
+<td>PPPoE</td>
+</tr>
+<tr>
+<td>设备</td>
+<td>wan（物理 WAN 口）</td>
+</tr>
+<tr>
+<td>Metric</td>
+<td>10</td>
+</tr>
+<tr>
+<td>获取 IPv6</td>
+<td>由 wan6 单独管理</td>
+</tr>
+<tr>
+<td>防火墙区域</td>
+<td>wan</td>
+</tr>
+</tbody>
+</table>
+<h1 id="3-无线网络稳定配置">3. 无线网络稳定配置</h1>
+<h2 id="31-24-ghzradio1">3.1 2.4 GHz：radio1</h2>
+<table>
+<thead>
+<tr>
+<th><strong>项目</strong></th>
+<th><strong>推荐设置</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模式</td>
+<td>AX</td>
+</tr>
+<tr>
+<td>信道</td>
+<td>1 / 6 / 11 中扫描后选择最空闲者；当前可用信道 1</td>
+</tr>
+<tr>
+<td>带宽</td>
+<td>20 MHz（HE20）</td>
+</tr>
+<tr>
+<td>发射功率</td>
+<td>driver default</td>
+</tr>
+<tr>
+<td>国家代码</td>
+<td>设备实际所在国家/地区</td>
+</tr>
+<tr>
+<td>SSID</td>
+<td>k1928</td>
+</tr>
+<tr>
+<td>网络</td>
+<td>lan</td>
+</tr>
+<tr>
+<td>加密</td>
+<td>WPA2-PSK（CCMP/AES）</td>
+</tr>
+<tr>
+<td>WMM</td>
+<td>开启</td>
+</tr>
+<tr>
+<td>802.11r/k/v</td>
+<td>单 AP 时关闭</td>
+</tr>
+</tbody>
+</table>
+<h2 id="32-5-ghzradio2">3.2 5 GHz：radio2</h2>
+<table>
+<thead>
+<tr>
+<th><strong>项目</strong></th>
+<th><strong>推荐设置</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模式</td>
+<td>AX</td>
+</tr>
+<tr>
+<td>信道</td>
+<td>36</td>
+</tr>
+<tr>
+<td>带宽</td>
+<td>80 MHz（HE80）</td>
+</tr>
+<tr>
+<td>发射功率</td>
+<td>driver default</td>
+</tr>
+<tr>
+<td>SSID</td>
+<td>k1928_5G</td>
+</tr>
+<tr>
+<td>网络</td>
+<td>lan</td>
+</tr>
+<tr>
+<td>加密</td>
+<td>WPA2-PSK 或已验证兼容的 WPA2/WPA3 混合模式</td>
+</tr>
+<tr>
+<td>WMM</td>
+<td>开启</td>
+</tr>
+<tr>
+<td>隐藏 SSID</td>
+<td>关闭</td>
+</tr>
+</tbody>
+</table>
+<p>本环境已经验证：radio2 使用信道 36、HE80 时，客户端能够稳定关联并正常获取 DHCP 地址。160 MHz 不作为稳定配置使用。</p>
+<h2 id="33-radio0-的处理">3.3 radio0 的处理</h2>
+<p>radio0（QCA9887）保持禁用。主路由已经由 radio1 提供 2.4 GHz、radio2 提供主 5 GHz；启用 radio0 不会叠加单客户端速度，反而可能让客户端连接到较慢的辅助无线电。</p>
+<table>
+<thead>
+<tr>
+<th>**同 SSID 规则：**只有在两个 AP 都确认有线回程正常、DHCP 和互联网均可用后，才允许使用相同 SSID。未联网的 AP 绝不能广播与正常 AP 相同的 SSID，否则客户端可能自动连接到错误 BSSID。</th>
+</tr>
+</thead>
+</table>
+<h1 id="4-ipv6-pd-配置">4. IPv6-PD 配置</h1>
+<h2 id="41-wan6-绑定-pppoe-主接口">4.1 wan6 绑定 PPPoE 主接口</h2>
+<p>wan6 使用 DHCPv6 客户端协议，并绑定“@wan”（wan 的别名），不要绑定物理设备 wan。</p>
+<table>
+<thead>
+<tr>
+<th><strong>项目</strong></th>
+<th><strong>值</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>接口名称</td>
+<td>wan6</td>
+</tr>
+<tr>
+<td>协议</td>
+<td>DHCPv6 客户端</td>
+</tr>
+<tr>
+<td>设备</td>
+<td>@wan</td>
+</tr>
+<tr>
+<td>请求 IPv6 地址</td>
+<td>try/尝试</td>
+</tr>
+<tr>
+<td>请求 IPv6 前缀</td>
+<td>auto/自动</td>
+</tr>
+<tr>
+<td>新增 PPPoE 的 IPv6</td>
+<td>wan2～wanN 全部禁用</td>
+</tr>
+</tbody>
+</table>
+<h2 id="42-lan-下发公网-ipv6">4.2 LAN 下发公网 IPv6</h2>
+<p>当 ifstatus wan6 中出现 ipv6-prefix 且 assigned → lan 后，配置 LAN：</p>
+<table>
+<thead>
+<tr>
+<th><strong>项目</strong></th>
+<th><strong>值</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LAN IPv6 分配长度</td>
+<td>64</td>
+</tr>
+<tr>
+<td>RA 服务</td>
+<td>服务器模式</td>
+</tr>
+<tr>
+<td>DHCPv6 服务</td>
+<td>服务器模式</td>
+</tr>
+<tr>
+<td>SLAAC</td>
+<td>启用</td>
+</tr>
+<tr>
+<td>NDP 代理</td>
+<td>禁用</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>uci set network.lan.ip6assign='64'  <br>uci -q delete network.lan.ip6hint  <br>uci set dhcp.lan.ra='server'  <br>uci set dhcp.lan.dhcpv6='server'  <br>uci set dhcp.lan.ndp='disabled'  <br>uci set dhcp.lan.slaac='1'  <br>uci commit network  <br>uci commit dhcp  <br>service odhcpd restart</th>
+</tr>
+</thead>
+</table>
+<p>验证：</p>
+<table>
+<thead>
+<tr>
+<th>ifstatus wan6 | grep -A12 '"ipv6-prefix"'  <br>ip -6 addr show dev br-lan</th>
+</tr>
+</thead>
+</table>
+<p>正常情况下，br-lan 会出现 2406:…::1/64，终端设备会同时拥有 2406: 公网地址、fdxx: ULA 地址和 fe80: 链路本地地址。</p>
+<h1 id="5-单物理端口创建多账号-pppoe">5. 单物理端口创建多账号 PPPoE</h1>
+<h2 id="51-备份与安装组件">5.1 备份与安装组件</h2>
+<table>
+<thead>
+<tr>
+<th>STAMP="<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>(</mo><mi>d</mi><mi>a</mi><mi>t</mi><mi>e</mi><mo>+</mo></mrow><annotation encoding="application/x-tex">(date +%Y%m%d-%H%M%S)"  &lt;br&gt;cp /etc/config/network "/root/network.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">(</span><span class="mord mathnormal">d</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mord">+</span></span></span></span></eq>STAMP.bak"  <br>cp /etc/config/firewall "/root/firewall.<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>T</mi><mi>A</mi><mi>M</mi><mi>P</mi><mi>.</mi><mi>b</mi><mi>a</mi><mi>k</mi><mi>"</mi><mo>&lt;</mo><mi>b</mi><mi>r</mi><mo>&gt;</mo><mi>c</mi><mi>p</mi><mi>/</mi><mi>e</mi><mi>t</mi><mi>c</mi><mi>/</mi><mi>c</mi><mi>o</mi><mi>n</mi><mi>f</mi><mi>i</mi><mi>g</mi><mi>/</mi><mi>m</mi><mi>w</mi><mi>a</mi><mi>n</mi><mn>3</mn><mi>"</mi><mi>/</mi><mi>r</mi><mi>o</mi><mi>o</mi><mi>t</mi><mi>/</mi><mi>m</mi><mi>w</mi><mi>a</mi><mi>n</mi><mn>3.</mn></mrow><annotation encoding="application/x-tex">STAMP.bak"  &lt;br&gt;cp /etc/config/mwan3 "/root/mwan3.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal" style="margin-right:0.05764em">S</span><span class="mord mathnormal" style="margin-right:0.13889em">T</span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.10903em">M</span><span class="mord mathnormal" style="margin-right:0.13889em">P</span><span class="mord">.</span><span class="mord mathnormal" style="margin-right:0.03148em">bak</span><span class="mord">"</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal">c</span><span class="mord mathnormal">p</span><span class="mord">/</span><span class="mord mathnormal">e</span><span class="mord mathnormal">t</span><span class="mord mathnormal">c</span><span class="mord">/</span><span class="mord mathnormal">co</span><span class="mord mathnormal">n</span><span class="mord mathnormal" style="margin-right:0.10764em">f</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.03588em">g</span><span class="mord">/</span><span class="mord mathnormal">m</span><span class="mord mathnormal" style="margin-right:0.02691em">w</span><span class="mord mathnormal">an</span><span class="mord">3"/</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord mathnormal">oo</span><span class="mord mathnormal">t</span><span class="mord">/</span><span class="mord mathnormal">m</span><span class="mord mathnormal" style="margin-right:0.02691em">w</span><span class="mord mathnormal">an</span><span class="mord">3.</span></span></span></span></eq>STAMP.bak" 2&gt;/dev/null || true  <br>if command -v apk &gt;/dev/null 2&gt;&amp;1; then  <br>apk update  <br>apk add kmod-macvlan mwan3 luci-app-mwan3  <br>else  <br>opkg update  <br>opkg install kmod-macvlan mwan3 luci-app-mwan3  <br>fi  <br>modprobe macvlan</th>
+</tr>
+</thead>
+</table>
+<h2 id="52-创建-macvlan-设备">5.2 创建 MACVLAN 设备</h2>
+<p>在“网络 → 接口 → 设备 → 添加设备配置”中，为第2个及之后的账号各创建一个 MAC VLAN。父设备均为物理 wan，模式选择 bridge，每个设备使用唯一 MAC。</p>
+<table>
+<thead>
+<tr>
+<th><strong>设备名称</strong></th>
+<th><strong>基础设备</strong></th>
+<th><strong>模式</strong></th>
+<th><strong>示例 MAC</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mvwan2</td>
+<td>wan</td>
+<td>bridge</td>
+<td>02:00:00:00:00:02</td>
+</tr>
+<tr>
+<td>mvwan3</td>
+<td>wan</td>
+<td>bridge</td>
+<td>02:00:00:00:00:03</td>
+</tr>
+<tr>
+<td>mvwan4</td>
+<td>wan</td>
+<td>bridge</td>
+<td>02:00:00:00:00:04</td>
+</tr>
+<tr>
+<td>mvwan5</td>
+<td>wan</td>
+<td>bridge</td>
+<td>02:00:00:00:00:05</td>
+</tr>
+</tbody>
+</table>
+<h2 id="53-创建附加-pppoe-接口">5.3 创建附加 PPPoE 接口</h2>
+<p>在“网络 → 接口 → 添加新接口”中，按一一对应关系创建 wan2、wan3、wan4、wan5。</p>
+<table>
+<thead>
+<tr>
+<th><strong>接口</strong></th>
+<th><strong>设备</strong></th>
+<th><strong>Metric</strong></th>
+<th><strong>IPv6</strong></th>
+<th><strong>防火墙区域</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wan2</td>
+<td>mvwan2</td>
+<td>20</td>
+<td>禁用</td>
+<td>wan</td>
+</tr>
+<tr>
+<td>wan3</td>
+<td>mvwan3</td>
+<td>30</td>
+<td>禁用</td>
+<td>wan</td>
+</tr>
+<tr>
+<td>wan4</td>
+<td>mvwan4</td>
+<td>40</td>
+<td>禁用</td>
+<td>wan</td>
+</tr>
+<tr>
+<td>wan5</td>
+<td>mvwan5</td>
+<td>50</td>
+<td>禁用</td>
+<td>wan</td>
+</tr>
+</tbody>
+</table>
+<p>填写每个账号对应的 PPPoE 用户名和密码。所有接口勾选“使用默认网关”，但必须使用不同的 network metric。</p>
+<h2 id="54-正确应用配置并逐个拨号">5.4 正确应用配置并逐个拨号</h2>
+<table>
+<thead>
+<tr>
+<th>**稳定操作方式：**保存配置后不要执行 service network restart。使用 ubus call network reload，然后逐个 ifup 新接口，可以避免运行中的 MACVLAN 设备被重复接管。</th>
+</tr>
+</thead>
+</table>
+<table>
+<thead>
+<tr>
+<th>ubus call network reload  <br>sleep 5  <br>ifup wan2  <br>sleep 3  <br>ifup wan3  <br>sleep 3  <br>ifup wan4  <br>sleep 3  <br>ifup wan5</th>
+</tr>
+</thead>
+</table>
+<p>新增单个接口（例如 wan5）时，只需要：</p>
+<table>
+<thead>
+<tr>
+<th>ifdown wan5 2&gt;/dev/null  <br>sleep 2  <br>ip link del mvwan5 2&gt;/dev/null  <br>ubus call network reload  <br>sleep 5  <br>ifup wan5</th>
+</tr>
+</thead>
+</table>
+<h2 id="55-验证多拨状态">5.5 验证多拨状态</h2>
+<table>
+<thead>
+<tr>
+<th>for I in wan wan2 wan3 wan4 wan5; do  <br>echo "========== <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mi>"</mi><mo>&lt;</mo><mi>b</mi><mi>r</mi><mo>&gt;</mo><mi>i</mi><mi>f</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>t</mi><mi>u</mi><mi>s</mi><mi>"</mi></mrow><annotation encoding="application/x-tex">I =========="  &lt;br&gt;ifstatus "</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.07847em">I</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">==========</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord">"</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em"></span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.10764em">f</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord mathnormal">u</span><span class="mord mathnormal">s</span><span class="mord">"</span></span></span></span></eq>I" | jsonfilter -e 'up=@.up' -e 'device=@.l3_device' -e 'address=@["ipv4-address"][0].address' -e 'peer=@["ipv4-address"][0].ptpaddress'  <br>echo  <br>done</th>
+</tr>
+</thead>
+</table>
+<p>每条接口都应显示 up=1、独立的 pppoe-wanX 设备和独立的 10.70.x.x/32 地址。</p>
+<h1 id="6-防火墙与-nat-配置">6. 防火墙与 NAT 配置</h1>
+<h2 id="61-wan-防火墙区域">6.1 WAN 防火墙区域</h2>
+<p>进入“网络 → 防火墙 → 常规设置 → wan 区域 → 编辑”，将所有上游接口加入同一个 wan 区域：</p>
+<p>· wan</p>
+<p>· wan2</p>
+<p>· wan3</p>
+<p>· wan4</p>
+<p>· wan5（以及后续 wanN）</p>
+<p>· wan6</p>
+<table>
+<thead>
+<tr>
+<th><strong>项目</strong></th>
+<th><strong>设置</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IP 动态伪装</td>
+<td>开启</td>
+</tr>
+<tr>
+<td>MSS 钳制</td>
+<td>开启</td>
+</tr>
+<tr>
+<td>LAN → WAN 转发</td>
+<td>保留</td>
+</tr>
+<tr>
+<td>软件流量卸载</td>
+<td>调试 mwan3 时关闭</td>
+</tr>
+<tr>
+<td>硬件流量卸载</td>
+<td>关闭</td>
+</tr>
+</tbody>
+</table>
+<h2 id="62-ipv6-入站开放可选高风险">6.2 IPv6 入站开放（可选，高风险）</h2>
+<table>
+<thead>
+<tr>
+<th>**安全风险：**若在 wan 区域允许转发到 lan，或添加“wan → lan、任意协议、任意地址”的通信规则，所有拥有 2406: 公网 IPv6 的 LAN 设备都会暴露给校园网。普通家庭/校园网络不建议这样做；更合理的是只放行服务器和必要端口。</th>
+</tr>
+</thead>
+</table>
+<p>如确实需要全开放，应在服务器本机启用 UFW/nftables，仅放行必要服务。IPv4 因 NAT 存在，开放 WAN→LAN 转发并不会自动把一个 WAN IPv4 的所有端口同时映射到多台 192.168.31.x 主机。</p>
+<h1 id="7-mwan3-负载均衡配置">7. MWAN3 负载均衡配置</h1>
+<h2 id="71-清理默认示例">7.1 清理默认示例</h2>
+<p>首次安装 luci-app-mwan3 后，默认可能包含 wanb、wanb6、wan6 以及若干示例成员和策略。当前仅做 IPv4 多拨，应在 MultiWAN 管理器中保留 wan、wan2、wan3、wan4、wan5；删除 mwan3 内的 wanb、wanb6 和 IPv6 示例项。不要删除“网络 → 接口”中的真实 wan6。</p>
+<h2 id="72-接口">7.2 接口</h2>
+<table>
+<thead>
+<tr>
+<th><strong>MWAN 接口</strong></th>
+<th><strong>启用</strong></th>
+<th><strong>地址族</strong></th>
+<th><strong>对应 network metric</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wan</td>
+<td>是</td>
+<td>IPv4</td>
+<td>10</td>
+</tr>
+<tr>
+<td>wan2</td>
+<td>是</td>
+<td>IPv4</td>
+<td>20</td>
+</tr>
+<tr>
+<td>wan3</td>
+<td>是</td>
+<td>IPv4</td>
+<td>30</td>
+</tr>
+<tr>
+<td>wan4</td>
+<td>是</td>
+<td>IPv4</td>
+<td>40</td>
+</tr>
+<tr>
+<td>wan5</td>
+<td>是</td>
+<td>IPv4</td>
+<td>50</td>
+</tr>
+</tbody>
+</table>
+<p>跟踪 IP 只填写已经验证可响应的地址。校园网可能屏蔽部分公共 Ping 地址；若不确定，可先留空，避免把正常线路误判为离线。</p>
+<h2 id="73-成员">7.3 成员</h2>
+<table>
+<thead>
+<tr>
+<th><strong>成员名称</strong></th>
+<th><strong>接口</strong></th>
+<th><strong>mwan3 metric</strong></th>
+<th><strong>权重</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wan_m1_w1</td>
+<td>wan</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>wan2_m1_w1</td>
+<td>wan2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>wan3_m1_w1</td>
+<td>wan3</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>wan4_m1_w1</td>
+<td>wan4</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>wan5_m1_w1</td>
+<td>wan5</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="74-策略">7.4 策略</h2>
+<p>创建策略 balanced_5，加入全部五个成员。若只有四条线路则使用 balanced_4；策略名称只用于识别，实际权重由成员决定。</p>
+<table>
+<thead>
+<tr>
+<th><strong>策略</strong></th>
+<th><strong>成员</strong></th>
+<th><strong>最后使用</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>balanced_5</td>
+<td>wan_m1_w1、wan2_m1_w1、wan3_m1_w1、wan4_m1_w1、wan5_m1_w1</td>
+<td>不可达</td>
+</tr>
+</tbody>
+</table>
+<h2 id="75-规则">7.5 规则</h2>
+<p>为了最大化 Motrix 分片下载的多线利用率，测速阶段只保留一条默认 IPv4 规则：</p>
+<table>
+<thead>
+<tr>
+<th><strong>规则名称</strong></th>
+<th><strong>地址族</strong></th>
+<th><strong>协议</strong></th>
+<th><strong>目标地址</strong></th>
+<th><strong>策略</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>default_ipv4</td>
+<td>IPv4</td>
+<td>全部</td>
+<td>0.0.0.0/0</td>
+<td>balanced_5</td>
+</tr>
+</tbody>
+</table>
+<p>日常浏览若出现登录状态异常，可在 default_ipv4 上方添加 HTTPS sticky 规则：TCP、目标端口 443、粘滞 600 秒、策略 balanced_5。启用后，同一 HTTPS 站点的一组连接更可能固定在同一出口，但单个 HTTPS 下载的多线叠加能力会降低。</p>
+<h2 id="76-启用并检查">7.6 启用并检查</h2>
+<table>
+<thead>
+<tr>
+<th>/etc/init.d/mwan3 enable  <br>/etc/init.d/mwan3 restart  <br>mwan3 status  <br>mwan3 interfaces  <br>mwan3 policies  <br>mwan3 rules</th>
+</tr>
+</thead>
+</table>
+<p>状态中所有接口应为 online，balanced_5 中五条线路均为 active。mwan3 按连接分流：单个 TCP 连接通常只走一条线；多个连接、多个任务和多台设备才能利用总带宽。</p>
+<h1 id="8-motrix-多线下载验证">8. Motrix 多线下载验证</h1>
+<h2 id="81-motrix-参数">8.1 Motrix 参数</h2>
+<table>
+<thead>
+<tr>
+<th><strong>参数</strong></th>
+<th><strong>建议值</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全局下载限速</td>
+<td>0 / 不限速</td>
+</tr>
+<tr>
+<td>最大同时下载任务</td>
+<td>4～8</td>
+</tr>
+<tr>
+<td>单任务连接数/分片数</td>
+<td>16 或 64（服务器允许时）</td>
+</tr>
+<tr>
+<td>单服务器最大连接数</td>
+<td>16</td>
+</tr>
+<tr>
+<td>最小分片大小</td>
+<td>5 MB 或 10 MB</td>
+</tr>
+<tr>
+<td>代理/VPN</td>
+<td>测速期间关闭</td>
+</tr>
+</tbody>
+</table>
+<h2 id="82-pppoe-实时速度脚本">8.2 PPPoE 实时速度脚本</h2>
+<table>
+<thead>
+<tr>
+<th>cat &gt; /tmp/watch-pppoe-speed.sh &lt;&lt;'EOF'  <br>#!/bin/sh  <br>DEVS="pppoe-wan pppoe-wan2 pppoe-wan3 pppoe-wan4 pppoe-wan5"  <br>for d in <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>V</mi><mi>S</mi><mo>;</mo><mi>d</mi><mi>o</mi><mo>&lt;</mo><mi>b</mi><mi>r</mi><mo>&gt;</mo><mo>[</mo><mo>−</mo><mi>r</mi><mi>"</mi><mi>/</mi><mi>s</mi><mi>y</mi><mi>s</mi><mi>/</mi><mi>c</mi><mi>l</mi><mi>a</mi><mi>s</mi><mi>s</mi><mi>/</mi><mi>n</mi><mi>e</mi><mi>t</mi><mi>/</mi></mrow><annotation encoding="application/x-tex">DEVS; do  &lt;br&gt;[ -r "/sys/class/net/</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em"></span><span class="mord mathnormal" style="margin-right:0.02778em">D</span><span class="mord mathnormal" style="margin-right:0.05764em">E</span><span class="mord mathnormal" style="margin-right:0.22222em">V</span><span class="mord mathnormal" style="margin-right:0.05764em">S</span><span class="mpunct">;</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">[</span><span class="mord">−</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord">"/</span><span class="mord mathnormal" style="margin-right:0.03588em">sy</span><span class="mord mathnormal">s</span><span class="mord">/</span><span class="mord mathnormal">c</span><span class="mord mathnormal" style="margin-right:0.01968em">l</span><span class="mord mathnormal">a</span><span class="mord mathnormal">ss</span><span class="mord">/</span><span class="mord mathnormal">n</span><span class="mord mathnormal">e</span><span class="mord mathnormal">t</span><span class="mord">/</span></span></span></span></eq>d/statistics/rx_bytes" ] || continue  <br>cat "/sys/class/net/<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>/</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>t</mi><mi>i</mi><mi>s</mi><mi>t</mi><mi>i</mi><mi>c</mi><mi>s</mi><mi>/</mi><mi>r</mi><msub><mi>x</mi><mi>b</mi></msub><mi>y</mi><mi>t</mi><mi>e</mi><mi>s</mi><mi>"</mi><mo>&gt;</mo><mi>"</mi><mi>/</mi><mi>t</mi><mi>m</mi><mi>p</mi><mi>/</mi></mrow><annotation encoding="application/x-tex">d/statistics/rx_bytes" &gt; "/tmp/</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal">d</span><span class="mord">/</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord mathnormal">i</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">i</span><span class="mord mathnormal">cs</span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.03588em">y</span><span class="mord mathnormal">t</span><span class="mord mathnormal">es</span><span class="mord">"</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord">"/</span><span class="mord mathnormal">t</span><span class="mord mathnormal">m</span><span class="mord mathnormal">p</span><span class="mord">/</span></span></span></span></eq>{d}.rx"  <br>cat "/sys/class/net/<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>/</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>t</mi><mi>i</mi><mi>s</mi><mi>t</mi><mi>i</mi><mi>c</mi><mi>s</mi><mi>/</mi><mi>t</mi><msub><mi>x</mi><mi>b</mi></msub><mi>y</mi><mi>t</mi><mi>e</mi><mi>s</mi><mi>"</mi><mo>&gt;</mo><mi>"</mi><mi>/</mi><mi>t</mi><mi>m</mi><mi>p</mi><mi>/</mi></mrow><annotation encoding="application/x-tex">d/statistics/tx_bytes" &gt; "/tmp/</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal">d</span><span class="mord">/</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord mathnormal">i</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">i</span><span class="mord mathnormal">cs</span><span class="mord">/</span><span class="mord mathnormal">t</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.03588em">y</span><span class="mord mathnormal">t</span><span class="mord mathnormal">es</span><span class="mord">"</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord">"/</span><span class="mord mathnormal">t</span><span class="mord mathnormal">m</span><span class="mord mathnormal">p</span><span class="mord">/</span></span></span></span></eq>{d}.tx"  <br>done  <br>while sleep 1; do  <br>printf '\x1b[2J\x1b[H'  <br>echo "多线 PPPoE 实时速度"  <br>echo "===================================================="  <br>total_rx=0; total_tx=0  <br>for d in <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>V</mi><mi>S</mi><mo>;</mo><mi>d</mi><mi>o</mi><mo>&lt;</mo><mi>b</mi><mi>r</mi><mo>&gt;</mo><mo>[</mo><mo>−</mo><mi>r</mi><mi>"</mi><mi>/</mi><mi>s</mi><mi>y</mi><mi>s</mi><mi>/</mi><mi>c</mi><mi>l</mi><mi>a</mi><mi>s</mi><mi>s</mi><mi>/</mi><mi>n</mi><mi>e</mi><mi>t</mi><mi>/</mi></mrow><annotation encoding="application/x-tex">DEVS; do  &lt;br&gt;[ -r "/sys/class/net/</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em"></span><span class="mord mathnormal" style="margin-right:0.02778em">D</span><span class="mord mathnormal" style="margin-right:0.05764em">E</span><span class="mord mathnormal" style="margin-right:0.22222em">V</span><span class="mord mathnormal" style="margin-right:0.05764em">S</span><span class="mpunct">;</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">[</span><span class="mord">−</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord">"/</span><span class="mord mathnormal" style="margin-right:0.03588em">sy</span><span class="mord mathnormal">s</span><span class="mord">/</span><span class="mord mathnormal">c</span><span class="mord mathnormal" style="margin-right:0.01968em">l</span><span class="mord mathnormal">a</span><span class="mord mathnormal">ss</span><span class="mord">/</span><span class="mord mathnormal">n</span><span class="mord mathnormal">e</span><span class="mord mathnormal">t</span><span class="mord">/</span></span></span></span></eq>d/statistics/rx_bytes" ] || continue  <br>rx=<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>(</mo><mi>c</mi><mi>a</mi><mi>t</mi><mi>"</mi><mi>/</mi><mi>s</mi><mi>y</mi><mi>s</mi><mi>/</mi><mi>c</mi><mi>l</mi><mi>a</mi><mi>s</mi><mi>s</mi><mi>/</mi><mi>n</mi><mi>e</mi><mi>t</mi><mi>/</mi></mrow><annotation encoding="application/x-tex">(cat "/sys/class/net/</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">(</span><span class="mord mathnormal">c</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord">"/</span><span class="mord mathnormal" style="margin-right:0.03588em">sy</span><span class="mord mathnormal">s</span><span class="mord">/</span><span class="mord mathnormal">c</span><span class="mord mathnormal" style="margin-right:0.01968em">l</span><span class="mord mathnormal">a</span><span class="mord mathnormal">ss</span><span class="mord">/</span><span class="mord mathnormal">n</span><span class="mord mathnormal">e</span><span class="mord mathnormal">t</span><span class="mord">/</span></span></span></span></eq>d/statistics/rx_bytes")  <br>tx=<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>(</mo><mi>c</mi><mi>a</mi><mi>t</mi><mi>"</mi><mi>/</mi><mi>s</mi><mi>y</mi><mi>s</mi><mi>/</mi><mi>c</mi><mi>l</mi><mi>a</mi><mi>s</mi><mi>s</mi><mi>/</mi><mi>n</mi><mi>e</mi><mi>t</mi><mi>/</mi></mrow><annotation encoding="application/x-tex">(cat "/sys/class/net/</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">(</span><span class="mord mathnormal">c</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord">"/</span><span class="mord mathnormal" style="margin-right:0.03588em">sy</span><span class="mord mathnormal">s</span><span class="mord">/</span><span class="mord mathnormal">c</span><span class="mord mathnormal" style="margin-right:0.01968em">l</span><span class="mord mathnormal">a</span><span class="mord mathnormal">ss</span><span class="mord">/</span><span class="mord mathnormal">n</span><span class="mord mathnormal">e</span><span class="mord mathnormal">t</span><span class="mord">/</span></span></span></span></eq>d/statistics/tx_bytes")  <br>old_rx=<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>(</mo><mi>c</mi><mi>a</mi><mi>t</mi><mi>"</mi><mi>/</mi><mi>t</mi><mi>m</mi><mi>p</mi><mi>/</mi></mrow><annotation encoding="application/x-tex">(cat "/tmp/</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">(</span><span class="mord mathnormal">c</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord">"/</span><span class="mord mathnormal">t</span><span class="mord mathnormal">m</span><span class="mord mathnormal">p</span><span class="mord">/</span></span></span></span></eq>{d}.rx"); old_tx=<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>(</mo><mi>c</mi><mi>a</mi><mi>t</mi><mi>"</mi><mi>/</mi><mi>t</mi><mi>m</mi><mi>p</mi><mi>/</mi></mrow><annotation encoding="application/x-tex">(cat "/tmp/</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">(</span><span class="mord mathnormal">c</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord">"/</span><span class="mord mathnormal">t</span><span class="mord mathnormal">m</span><span class="mord mathnormal">p</span><span class="mord">/</span></span></span></span></eq>{d}.tx")  <br>drx=<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>(</mo><mo>(</mo><mi>r</mi><mi>x</mi><mo>−</mo><mi>o</mi><mi>l</mi><msub><mi>d</mi><mi>r</mi></msub><mi>x</mi><mo>)</mo><mo>)</mo><mo>;</mo><mi>d</mi><mi>t</mi><mi>x</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">((rx-old_rx)); dtx=</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">((</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.01968em">l</span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mord mathnormal">x</span><span class="mclose">))</span><span class="mpunct">;</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">t</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span></span></span></span></eq>((tx-old_tx))  <br>total_rx=<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>(</mo><mo>(</mo><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><msub><mi>l</mi><mi>r</mi></msub><mi>x</mi><mo>+</mo><mi>d</mi><mi>r</mi><mi>x</mi><mo>)</mo><mo>)</mo><mo>;</mo><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><msub><mi>l</mi><mi>t</mi></msub><mi>x</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">((total_rx+drx)); total_tx=</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">((</span><span class="mord mathnormal">t</span><span class="mord mathnormal">o</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.01968em">l</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em"><span style="top:-2.55em;margin-left:-0.0197em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em">r</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord mathnormal">x</span><span class="mclose">))</span><span class="mpunct">;</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathnormal">t</span><span class="mord mathnormal">o</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.01968em">l</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em"><span style="top:-2.55em;margin-left:-0.0197em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span></span></span></span></eq>((total_tx+dtx))  <br>awk -v d="<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>"</mi><mo>−</mo><mi>v</mi><mi>r</mi><mi>x</mi><mo>=</mo><mi>"</mi></mrow><annotation encoding="application/x-tex">d" -v rx="</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em"></span><span class="mord mathnormal">d</span><span class="mord">"</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:0.4306em"></span><span class="mord mathnormal" style="margin-right:0.03588em">v</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord">"</span></span></span></span></eq>drx" -v tx="<eq><span class="katex-error" style="color:#cc0000">dtx" 'BEGIN {printf "%-13s 下载 %8.2f Mbit/s 上传 %8.2f Mbit/s  &lt;br&gt;", d, rx*8/1000000, tx*8/1000000}'  &lt;br&gt;echo "</span></eq>rx" &gt; "/tmp/<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>.</mi><mi>r</mi><mi>x</mi><mi>"</mi><mo>;</mo><mi>e</mi><mi>c</mi><mi>h</mi><mi>o</mi><mi>"</mi></mrow><annotation encoding="application/x-tex">{d}.rx"; echo "</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em"></span><span class="mord"><span class="mord mathnormal">d</span></span><span class="mord">.</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord mathnormal">x</span><span class="mord">"</span><span class="mpunct">;</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathnormal">ec</span><span class="mord mathnormal">h</span><span class="mord mathnormal">o</span><span class="mord">"</span></span></span></span></eq>tx" &gt; "/tmp/<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>.</mi><mi>t</mi><mi>x</mi><mi>"</mi><mo>&lt;</mo><mi>b</mi><mi>r</mi><mo>&gt;</mo><mi>d</mi><mi>o</mi><mi>n</mi><mi>e</mi><mo>&lt;</mo><mi>b</mi><mi>r</mi><mo>&gt;</mo><mi>e</mi><mi>c</mi><mi>h</mi><mi>o</mi><mi>"</mi><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mo>=</mo><mi>"</mi><mo>&lt;</mo><mi>b</mi><mi>r</mi><mo>&gt;</mo><mi>a</mi><mi>w</mi><mi>k</mi><mo>−</mo><mi>v</mi><mi>r</mi><mi>x</mi><mo>=</mo><mi>"</mi></mrow><annotation encoding="application/x-tex">{d}.tx"  &lt;br&gt;done  &lt;br&gt;echo "===================================================="  &lt;br&gt;awk -v rx="</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord"><span class="mord mathnormal">d</span></span><span class="mord">.</span><span class="mord mathnormal">t</span><span class="mord mathnormal">x</span><span class="mord">"</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal">ec</span><span class="mord mathnormal">h</span><span class="mord mathnormal">o</span><span class="mord">"</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">====================================================</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord">"</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em"></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em"></span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.02691em">w</span><span class="mord mathnormal" style="margin-right:0.03148em">k</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:0.4306em"></span><span class="mord mathnormal" style="margin-right:0.03588em">v</span><span class="mord mathnormal" style="margin-right:0.02778em">r</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord">"</span></span></span></span></eq>total_rx" -v tx="$total_tx" 'BEGIN {printf "%-13s 下载 %8.2f Mbit/s 上传 %8.2f Mbit/s  <br>", "总计", rx<em>8/1000000, tx</em>8/1000000}'  <br>done  <br>EOF  <br>chmod +x /tmp/watch-pppoe-speed.sh  <br>/tmp/watch-pppoe-speed.sh</th>
+</tr>
+</thead>
+</table>
+<h2 id="83-成功判据">8.3 成功判据</h2>
+<p>· 所有 pppoe-wanX 均出现明显 RX/TX 增长，说明 mwan3 已将不同连接分配到不同出口。</p>
+<p>· Motrix 的 MB/s 与脚本的 Mbit/s 换算关系为：1 MB/s ≈ 8 Mbit/s。</p>
+<p>· 线路瞬时速度不必严格相等；mwan3 按新连接概率分配，并不会实时把每条线路补齐到完全相同。</p>
+<p>· 单个文件使用多个 Range 分片时可以利用多线；若下载源限制并发，应同时下载多个不同服务器的大文件。</p>
+<h1 id="9-第二台-ax6000-配置为有线-ap">9. 第二台 AX6000 配置为有线 AP</h1>
+<h2 id="91-设备角色">9.1 设备角色</h2>
+<p>第二台 AX6000 建议同样刷 OpenWrt，但只作为 Dumb AP/有线桥接 AP。它不拨 PPPoE、不运行 mwan3、不提供 DHCP、NAT、RA 或 DHCPv6。</p>
+<h2 id="92-管理地址与-dhcp">9.2 管理地址与 DHCP</h2>
+<table>
+<thead>
+<tr>
+<th><strong>项目</strong></th>
+<th><strong>设置</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LAN 协议</td>
+<td>静态地址</td>
+</tr>
+<tr>
+<td>IPv4 地址</td>
+<td>192.168.31.6</td>
+</tr>
+<tr>
+<td>子网掩码</td>
+<td>255.255.255.0</td>
+</tr>
+<tr>
+<td>网关</td>
+<td>192.168.31.1</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td>192.168.31.1</td>
+</tr>
+<tr>
+<td>LAN DHCP 服务器</td>
+<td>关闭</td>
+</tr>
+<tr>
+<td>RA/DHCPv6/NDP 代理</td>
+<td>全部关闭</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>uci set network.lan.proto='static'  <br>uci set network.lan.ipaddr='192.168.31.6'  <br>uci set network.lan.netmask='255.255.255.0'  <br>uci set network.lan.gateway='192.168.31.1'  <br>uci -q delete network.lan.dns  <br>uci add_list network.lan.dns='192.168.31.1'  <br>uci -q delete network.lan.ip6assign  <br>uci set dhcp.lan.ignore='1'  <br>uci set dhcp.lan.ra='disabled'  <br>uci set dhcp.lan.dhcpv6='disabled'  <br>uci set dhcp.lan.ndp='disabled'  <br>uci commit network  <br>uci commit dhcp  <br>service network reload  <br>service dnsmasq restart  <br>service odhcpd restart</th>
+</tr>
+</thead>
+</table>
+<h2 id="93-物理连接">9.3 物理连接</h2>
+<p>网线使用 LAN-to-LAN：主路由 LAN 口或交换机 → 第二台 AX6000 的 LAN 口。第二台的 WAN 口不参与路由。所有有线和无线终端仍由主路由 192.168.31.1 分配地址和提供默认网关。</p>
+<h2 id="94-无线配置与信道规划">9.4 无线配置与信道规划</h2>
+<table>
+<thead>
+<tr>
+<th><strong>频段</strong></th>
+<th><strong>主 AX6000</strong></th>
+<th><strong>第二台 AX6000</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.4 GHz</td>
+<td>信道 1、HE20</td>
+<td>信道 6 或 11、HE20</td>
+</tr>
+<tr>
+<td>5 GHz</td>
+<td>信道 36、HE80</td>
+<td>另一个不重叠的 80 MHz 信道块，按现场扫描选择</td>
+</tr>
+<tr>
+<td>SSID/密码</td>
+<td>可相同</td>
+<td>只有有线回程验证正常后才设为相同</td>
+</tr>
+<tr>
+<td>加密</td>
+<td>与主路由一致</td>
+<td>与主路由一致</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>**有线 AP 验收：**手机连接第二台 AP 后，应获得 192.168.31.x 地址，默认网关和 DNS 都是 192.168.31.1；能访问主路由、服务器和互联网后，再考虑将两个 AP 的 SSID 设置为相同。</th>
+</tr>
+</thead>
+</table>
+<h1 id="10-重启扩容与维护规范">10. 重启、扩容与维护规范</h1>
+<h2 id="101-扩容到-wan6wan7">10.1 扩容到 wan6、wan7…</h2>
+<p>每增加一条线路，按固定模式增加 mvwanN、wanN、network metric、wan 防火墙区域、mwan3 接口、成员和策略成员。</p>
+<table>
+<thead>
+<tr>
+<th><strong>新增项</strong></th>
+<th><strong>规则</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MACVLAN</td>
+<td>mvwanN，父设备 wan，bridge 模式，唯一 MAC</td>
+</tr>
+<tr>
+<td>PPPoE</td>
+<td>wanN → mvwanN</td>
+</tr>
+<tr>
+<td>network metric</td>
+<td>N×10，例如 wan6=60</td>
+</tr>
+<tr>
+<td>mwan3 成员</td>
+<td>wanN_m1_w1，metric=1，weight=1</td>
+</tr>
+<tr>
+<td>策略</td>
+<td>将新成员加入 balanced_N</td>
+</tr>
+<tr>
+<td>测速脚本</td>
+<td>在 DEVS 中加入 pppoe-wanN</td>
+</tr>
+</tbody>
+</table>
+<h2 id="102-配置变更原则">10.2 配置变更原则</h2>
+<p>· 不要直接覆盖整个 /etc/config/network；仅新增或修改目标配置段。</p>
+<p>· 修改 MACVLAN/PPPoE 后优先使用 ubus call network reload，再逐个 ifup；避免 service network restart。</p>
+<p>· wan6 始终绑定 @wan；新增 PPPoE 默认关闭 IPv6，避免多个前缀同时影响 LAN。</p>
+<p>· 每次大改前备份 network、firewall、dhcp、mwan3。</p>
+<p>· 保持主路由是全网唯一 DHCP/RA/DNS 网关；第二台 AP 不运行这些服务。</p>
+<p>· 调试 mwan3 时关闭软/硬件流量卸载；配置稳定后如要开启软件卸载，应重新验证分流。</p>
+<h2 id="103-常用状态命令">10.3 常用状态命令</h2>
+<table>
+<thead>
+<tr>
+<th># WAN/PPPoE  <br>ifstatus wan  <br>ifstatus wan2  <br>ip -4 route show default  <br># MWAN3  <br>mwan3 status  <br>mwan3 interfaces  <br>mwan3 policies  <br>mwan3 rules  <br># IPv6  <br>ifstatus wan6 | grep -A12 '"ipv6-prefix"'  <br>ip -6 addr show br-lan  <br># 无线  <br>bridge link  <br>iw dev phy2-ap0 station dump  <br># 防火墙  <br>fw4 print | grep -E 'masquerade|mwan|wan2|wan3|wan4|wan5'</th>
+</tr>
+</thead>
+</table>
+<h1 id="附录-a-关键-uci-配置模板">附录 A. 关键 UCI 配置模板</h1>
+<h2 id="a1-多拨网络模板示例到-wan5">A.1 多拨网络模板（示例到 wan5）</h2>
+<table>
+<thead>
+<tr>
+<th># 现有主 PPPoE  <br>uci set network.wan.metric='10'  <br># MACVLAN 设备  <br>uci set network.mvwan2='device'  <br>uci set network.mvwan2.name='mvwan2'  <br>uci set network.mvwan2.type='macvlan'  <br>uci set network.mvwan2.ifname='wan'  <br>uci set network.mvwan2.mode='bridge'  <br>uci set network.mvwan2.macaddr='02:00:00:00:00:02'  <br># wan2（wan3～wan5 按相同结构复制）  <br>uci set network.wan2='interface'  <br>uci set network.wan2.proto='pppoe'  <br>uci set network.wan2.device='mvwan2'  <br>uci set network.wan2.username='&lt;PPPOE_USER_2&gt;'  <br>uci set network.wan2.password='&lt;PPPOE_PASSWORD_2&gt;'  <br>uci set network.wan2.metric='20'  <br>uci set network.wan2.ipv6='0'  <br>uci commit network  <br>ubus call network reload  <br>sleep 5  <br>ifup wan2</th>
+</tr>
+</thead>
+</table>
+<h2 id="a2-mwan3-等权模板">A.2 MWAN3 等权模板</h2>
+<table>
+<thead>
+<tr>
+<th># 成员示例  <br>config member 'wan_m1_w1'  <br>option interface 'wan'  <br>option metric '1'  <br>option weight '1'  <br>config member 'wan2_m1_w1'  <br>option interface 'wan2'  <br>option metric '1'  <br>option weight '1'  <br># 策略示例  <br>config policy 'balanced_5'  <br>list use_member 'wan_m1_w1'  <br>list use_member 'wan2_m1_w1'  <br>list use_member 'wan3_m1_w1'  <br>list use_member 'wan4_m1_w1'  <br>list use_member 'wan5_m1_w1'  <br>option last_resort 'unreachable'  <br># 默认 IPv4 规则  <br>config rule 'default_ipv4'  <br>option family 'ipv4'  <br>option dest_ip '0.0.0.0/0'  <br>option proto 'all'  <br>option use_policy 'balanced_5'</th>
+</tr>
+</thead>
+</table>
+<h1 id="附录-b-验收检查清单">附录 B. 验收检查清单</h1>
+<table>
+<thead>
+<tr>
+<th><strong>检查项</strong></th>
+<th><strong>通过标准</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LAN</td>
+<td>主路由为 192.168.31.1/24；动态 DHCP 从 100 开始；服务器 .2～.5 固定。</td>
+</tr>
+<tr>
+<td>无线</td>
+<td>2.4G/5G 均绑定 lan；5G 为信道36、HE80；不存在未联网的同名 SSID。</td>
+</tr>
+<tr>
+<td>IPv6</td>
+<td>wan6 绑定 @wan；ifstatus wan6 有 ipv6-prefix；br-lan 有 2406: 公网地址。</td>
+</tr>
+<tr>
+<td>PPPoE</td>
+<td>wan、wan2…wanN 全部 up=1，并获得独立 10.70.x.x/32。</td>
+</tr>
+<tr>
+<td>Metric</td>
+<td>network metric 分别 10/20/30…；mwan3 成员全部 metric=1、weight=1。</td>
+</tr>
+<tr>
+<td>防火墙</td>
+<td>所有 WAN 接口属于 wan 区域；masquerading、MSS clamp 开启。</td>
+</tr>
+<tr>
+<td>MWAN3</td>
+<td>所有接口 online；balanced_N 中全部成员 active；default_ipv4 使用 balanced_N。</td>
+</tr>
+<tr>
+<td>下载验证</td>
+<td>Motrix 多分片运行时所有 pppoe-wanX 均有流量，总速度高于单线。</td>
+</tr>
+<tr>
+<td>第二 AP</td>
+<td>管理地址 192.168.31.6；DHCP/RA 关闭；LAN-to-LAN；客户端网关仍为 192.168.31.1。</td>
+</tr>
+<tr>
+<td>备份</td>
+<td>/root 下存在 network、firewall、mwan3 的配置备份。</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>**最终状态：**主 AX6000 统一负责路由、DHCP、IPv6-PD、防火墙和多拨负载均衡；第二台 AX6000 仅扩展无线覆盖；服务器和终端始终处于同一个 192.168.31.0/24 局域网。</th>
+</tr>
+</thead>
+</table>
+</article><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-f8eb14edec48ac4e65e7"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-2" href="#11-%E5%9C%B0%E5%9D%80%E4%B8%8E%E8%A7%92%E8%89%B2%E8%A7%84%E5%88%92">1.1 地址与角色规划</a><a class="depth-2" href="#12-%E9%80%BB%E8%BE%91%E6%8B%93%E6%89%91">1.2 逻辑拓扑</a><a class="depth-2" href="#21-%E4%BF%AE%E6%94%B9-lan-%E5%9C%B0%E5%9D%80">2.1 修改 LAN 地址</a><a class="depth-2" href="#22-dhcp-%E5%9C%B0%E5%9D%80%E6%B1%A0%E4%B8%8E%E9%9D%99%E6%80%81%E7%A7%9F%E7%BA%A6">2.2 DHCP 地址池与静态租约</a><a class="depth-2" href="#23-%E9%85%8D%E7%BD%AE%E4%B8%BB-pppoe-%E6%8E%A5%E5%8F%A3-wan">2.3 配置主 PPPoE 接口 wan</a><a class="depth-2" href="#31-24-ghzradio1">3.1 2.4 GHz：radio1</a><a class="depth-2" href="#32-5-ghzradio2">3.2 5 GHz：radio2</a><a class="depth-2" href="#33-radio0-%E7%9A%84%E5%A4%84%E7%90%86">3.3 radio0 的处理</a><a class="depth-2" href="#41-wan6-%E7%BB%91%E5%AE%9A-pppoe-%E4%B8%BB%E6%8E%A5%E5%8F%A3">4.1 wan6 绑定 PPPoE 主接口</a><a class="depth-2" href="#42-lan-%E4%B8%8B%E5%8F%91%E5%85%AC%E7%BD%91-ipv6">4.2 LAN 下发公网 IPv6</a><a class="depth-2" href="#51-%E5%A4%87%E4%BB%BD%E4%B8%8E%E5%AE%89%E8%A3%85%E7%BB%84%E4%BB%B6">5.1 备份与安装组件</a><a class="depth-2" href="#52-%E5%88%9B%E5%BB%BA-macvlan-%E8%AE%BE%E5%A4%87">5.2 创建 MACVLAN 设备</a><a class="depth-2" href="#53-%E5%88%9B%E5%BB%BA%E9%99%84%E5%8A%A0-pppoe-%E6%8E%A5%E5%8F%A3">5.3 创建附加 PPPoE 接口</a><a class="depth-2" href="#54-%E6%AD%A3%E7%A1%AE%E5%BA%94%E7%94%A8%E9%85%8D%E7%BD%AE%E5%B9%B6%E9%80%90%E4%B8%AA%E6%8B%A8%E5%8F%B7">5.4 正确应用配置并逐个拨号</a><a class="depth-2" href="#55-%E9%AA%8C%E8%AF%81%E5%A4%9A%E6%8B%A8%E7%8A%B6%E6%80%81">5.5 验证多拨状态</a><a class="depth-2" href="#61-wan-%E9%98%B2%E7%81%AB%E5%A2%99%E5%8C%BA%E5%9F%9F">6.1 WAN 防火墙区域</a><a class="depth-2" href="#62-ipv6-%E5%85%A5%E7%AB%99%E5%BC%80%E6%94%BE%E5%8F%AF%E9%80%89%E9%AB%98%E9%A3%8E%E9%99%A9">6.2 IPv6 入站开放（可选，高风险）</a><a class="depth-2" href="#71-%E6%B8%85%E7%90%86%E9%BB%98%E8%AE%A4%E7%A4%BA%E4%BE%8B">7.1 清理默认示例</a><a class="depth-2" href="#72-%E6%8E%A5%E5%8F%A3">7.2 接口</a><a class="depth-2" href="#73-%E6%88%90%E5%91%98">7.3 成员</a><a class="depth-2" href="#74-%E7%AD%96%E7%95%A5">7.4 策略</a><a class="depth-2" href="#75-%E8%A7%84%E5%88%99">7.5 规则</a><a class="depth-2" href="#76-%E5%90%AF%E7%94%A8%E5%B9%B6%E6%A3%80%E6%9F%A5">7.6 启用并检查</a><a class="depth-2" href="#81-motrix-%E5%8F%82%E6%95%B0">8.1 Motrix 参数</a><a class="depth-2" href="#82-pppoe-%E5%AE%9E%E6%97%B6%E9%80%9F%E5%BA%A6%E8%84%9A%E6%9C%AC">8.2 PPPoE 实时速度脚本</a><a class="depth-2" href="#83-%E6%88%90%E5%8A%9F%E5%88%A4%E6%8D%AE">8.3 成功判据</a><a class="depth-2" href="#91-%E8%AE%BE%E5%A4%87%E8%A7%92%E8%89%B2">9.1 设备角色</a><a class="depth-2" href="#92-%E7%AE%A1%E7%90%86%E5%9C%B0%E5%9D%80%E4%B8%8E-dhcp">9.2 管理地址与 DHCP</a><a class="depth-2" href="#93-%E7%89%A9%E7%90%86%E8%BF%9E%E6%8E%A5">9.3 物理连接</a><a class="depth-2" href="#94-%E6%97%A0%E7%BA%BF%E9%85%8D%E7%BD%AE%E4%B8%8E%E4%BF%A1%E9%81%93%E8%A7%84%E5%88%92">9.4 无线配置与信道规划</a><a class="depth-2" href="#101-%E6%89%A9%E5%AE%B9%E5%88%B0-wan6wan7">10.1 扩容到 wan6、wan7…</a><a class="depth-2" href="#102-%E9%85%8D%E7%BD%AE%E5%8F%98%E6%9B%B4%E5%8E%9F%E5%88%99">10.2 配置变更原则</a><a class="depth-2" href="#103-%E5%B8%B8%E7%94%A8%E7%8A%B6%E6%80%81%E5%91%BD%E4%BB%A4">10.3 常用状态命令</a><a class="depth-2" href="#a1-%E5%A4%9A%E6%8B%A8%E7%BD%91%E7%BB%9C%E6%A8%A1%E6%9D%BF%E7%A4%BA%E4%BE%8B%E5%88%B0-wan5">A.1 多拨网络模板（示例到 wan5）</a><a class="depth-2" href="#a2-mwan3-%E7%AD%89%E6%9D%83%E6%A8%A1%E6%9D%BF">A.2 MWAN3 等权模板</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>

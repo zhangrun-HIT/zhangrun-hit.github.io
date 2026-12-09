@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SimpleVLN 与 LightNav 0.5 · 润的知识库</title>
+<link rel="stylesheet" href="../../ui/site.css"><link rel="stylesheet" href="../../ui/katex/katex.min.css">
+<script src="../../ui/site.js" defer></script><script src="../../ui/reading-tabs.js" defer></script></head>
+<body data-base="../../" data-note-slug="cd23be82c991f195d543" data-note-title="SimpleVLN 与 LightNav 0.5"><a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><button class="nav-toggle" type="button" aria-expanded="false">目录</button><a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">润</span><span>润的知识库</span></a>
+<button class="search-open" type="button">搜索笔记 <kbd>Ctrl K</kbd></button><button class="theme" type="button" aria-label="切换浅色或深色主题">主题</button></header>
+<div class="frame"><aside class="sidebar" aria-label="知识库目录"><div class="side-heading"><strong>知识库目录</strong><span>182 篇</span></div><nav><ul><li><details open><summary>01-工作</summary><ul><li><details ><summary>工程手册</summary><ul><li><details ><summary>设备与飞控</summary><ul><li class="tree-leaf"><a href="../../notes/0c3afb153026383f5de0/">BUG解决</a></li><li class="tree-leaf"><a href="../../notes/a61387b80701de111323/">livox mid360</a></li><li class="tree-leaf"><a href="../../notes/cc65ea14492848bc434e/">px4ctrl</a></li><li class="tree-leaf"><a href="../../notes/8340e034f158de58252b/">rk3588-openeuler适配fastlivo2</a></li></ul></details></li><li><details ><summary>实验室设备</summary><ul><li><details ><summary>仿真器</summary><ul><li><details ><summary>isaac-sim</summary><ul><li><details ><summary>xtdrone</summary><ul><li class="tree-leaf"><a href="../../notes/2bdb6ce3772a4f6df49b/">px4问题</a></li><li class="tree-leaf"><a href="../../notes/99a63541a68d96fc43ab/">xtdrone</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/6a6485b37c23ac83e724/">isaac-sim</a></li><li class="tree-leaf"><a href="../../notes/524a7f1a29c5280bbd27/">isaac-sim-6.0.0仿真环境</a></li><li class="tree-leaf"><a href="../../notes/38f1c0e8e5e75dd45371/">omniDrones-isaac-sim-5.1.0</a></li><li class="tree-leaf"><a href="../../notes/978c399373ea642be652/">ros1、ros2通信桥</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/447a7163c16f0e74bf74/">仿真器</a></li><li class="tree-leaf"><a href="../../notes/46e26bd15153ddccd9e8/">isaac安装</a></li><li class="tree-leaf"><a href="../../notes/5cf2d79ca9e775a2dddb/">XTDrone所有模型总览</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/632c2ab47afc5138812b/">动捕数据转换成里程计</a></li><li class="tree-leaf"><a href="../../notes/d249a454c6638427b645/">动作捕捉系统</a></li><li class="tree-leaf"><a href="../../notes/e9f706acaf01073efdc3/">服务器管理和使用指南</a></li><li class="tree-leaf"><a href="../../notes/d42308b1b8c58cf7ebdc/">购买耗材</a></li><li class="tree-leaf"><a href="../../notes/f8eb14edec48ac4e65e7/">小米路由器AX6000配置OpenWRT</a></li><li class="tree-leaf"><a href="../../notes/8457a29c7cd0de2c9701/">新进实验室必知事项</a></li><li class="tree-leaf"><a href="../../notes/fc5e58cf0dd9df36035a/">Bamboo Lab 3D 打印机简明操作</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/88e2632de7aabeeeb3be/">工程手册</a></li></ul></details></li><li><details open><summary>汇报</summary><ul><li class="tree-leaf"><a href="../../notes/0283f5d4354bd72214e7/">260917无人机会</a></li><li class="tree-leaf"><a href="../../notes/cb3ff386ebd7836c753a/">261021无人机会</a></li><li class="tree-leaf"><a aria-current="page" href="../../notes/cd23be82c991f195d543/">SimpleVLN 与 LightNav 0.5</a></li></ul></details></li><li><details ><summary>松延动力</summary><ul><li><details ><summary>张润</summary><ul><li><details ><summary><a href="../../notes/2d2c40b3e7e08fc36883/">视觉语言导航</a></summary><ul><li><details ><summary><a href="../../notes/1ac639e4daa1bf6a0364/">部署记录</a></summary><ul><li class="tree-leaf"><a href="../../notes/18152f198feb9d1175f4/">12-1</a></li><li class="tree-leaf"><a href="../../notes/1373799535431d740a3d/">12-2</a></li><li class="tree-leaf"><a href="../../notes/49efaaff9fbbd532ed80/">12-3</a></li><li class="tree-leaf"><a href="../../notes/1257b0541e1c421eda1b/">12-4</a></li><li class="tree-leaf"><a href="../../notes/75371312191bacb85a93/">VLN 预研每日进展记录</a></li></ul></details></li><li><details ><summary><a href="../../notes/fc5e72ce280e0a36f32f/">论文</a></summary><ul><li class="tree-leaf"><a href="../../notes/7be177e4a3864d6398db/">论文阅读</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/32db6f6ba67fc282af4c/">硬件</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2619b9ef33d843964e56/">个人工作日报</a></li><li class="tree-leaf"><a href="../../notes/a85012c0c1288aaa4fd0/">首页</a></li></ul></details></li></ul></details></li><li><details ><summary>项目</summary><ul><li><details ><summary>论文</summary><ul><li><details ><summary>VINS-Mono</summary><ul><li class="tree-leaf"><a href="../../notes/72c2d65272a4e43a2aaf/">论文理解</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/dc400c74e5b25700f824/">（上交单目光流端到端）Seeing Through Pixel Motion  Learning Obstacle  Avoidance From Optical Flo</a></li><li class="tree-leaf"><a href="../../notes/5b5aaf1b7b1bb142f966/">（上交端到端）Learning vision-based agile flight via differentiable physics</a></li><li class="tree-leaf"><a href="../../notes/3a12803de12a34927e90/">26-06-02阅读计划</a></li><li class="tree-leaf"><a href="../../notes/f9fa586768dfec3aaf3d/">开题</a></li><li class="tree-leaf"><a href="../../notes/952e9035ab7d33919020/">我的IDEA／研电赛</a></li><li class="tree-leaf"><a href="../../notes/4f6ac7dff46ee9868511/">Fast-Planner</a></li><li class="tree-leaf"><a href="../../notes/ea384eac663fb333c62d/">Minimum Snap Trajectory Generation and Control for Quadrotors</a></li><li class="tree-leaf"><a href="../../notes/8a5da5fc14f51c72b571/">NavRL｜论文笔记</a></li></ul></details></li><li><details ><summary>松延动力导航老化测试</summary><ul><li class="tree-leaf"><a href="../../notes/b5b056629c64a23a11b9/">测试更新软件包</a></li></ul></details></li><li><details ><summary>FastDrone-XI35</summary><ul><li><details ><summary>飞机组装流程</summary><ul><li class="tree-leaf"><a href="../../notes/5feb62f37f2079baf460/">20260903无人机目前需要做的工作</a></li><li class="tree-leaf"><a href="../../notes/078757c821fbe1037984/">飞机零件</a></li><li class="tree-leaf"><a href="../../notes/4ef2786d4611ae9abbf6/">飞机组装流程</a></li><li class="tree-leaf"><a href="../../notes/10dd0261aadcf84514bb/">fastdrone-XI35整机零件</a></li><li class="tree-leaf"><a href="../../notes/50cbff5a3016b022ae5f/">PX4</a></li></ul></details></li><li><details ><summary>维护</summary><ul><li class="tree-leaf"><a href="../../notes/1ce9fcaa8d12d8dbf457/">飞控配置</a></li><li class="tree-leaf"><a href="../../notes/ec00becb90d5e30fc06c/">飞控ulog日志解析</a></li></ul></details></li><li><details ><summary>PX4的tof光流</summary><ul><li class="tree-leaf"><a href="../../notes/a3d80f0e589f1f97147a/">orin10的相机IMU联合设计</a></li><li class="tree-leaf"><a href="../../notes/254ff0e661a7fb26bd93/">PX4的tof光流</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/fb7edbc431701b5fe393/">标定</a></li><li class="tree-leaf"><a href="../../notes/6210f18cfe47c0b10704/">飞行过程中Orin与PX4通信频率下降问题排查记录</a></li><li class="tree-leaf"><a href="../../notes/1f9292e1c68d4d9745e7/">结构</a></li><li class="tree-leaf"><a href="../../notes/f768d249754776f9f824/">无人机整体架构</a></li><li class="tree-leaf"><a href="../../notes/2a8cd8b354e528c827a0/">FastDrone-XI35</a></li><li class="tree-leaf"><a href="../../notes/311e68b1306386956c36/">flyctrl重构</a></li><li class="tree-leaf"><a href="../../notes/2ebc2356f14a86f177d6/">orin NX开启高性能模式</a></li><li class="tree-leaf"><a href="../../notes/cb80960f2f678b9e8fd2/">orin-lidar-01控制架构调整对比</a></li><li class="tree-leaf"><a href="../../notes/862c2e2a513baeac2512/">orin局域网</a></li></ul></details></li><li><details ><summary>NavRL</summary><ul><li class="tree-leaf"><a href="../../notes/fd460411b1d85630bdd2/">NavRL｜部署与训练</a></li></ul></details></li><li><details ><summary>VLN视觉语言导航</summary><ul><li><details ><summary>论文</summary><ul><li class="tree-leaf"><a href="../../notes/d38fc91c8f94952ad156/">AwareVLN  Reasoning with Self-awareness for Vision-Language Navigation</a></li><li class="tree-leaf"><a href="../../notes/cdd0da7104a04ceaa4e3/">LightNav-0  Eliciting VLM Spatial Intelligence  for Generalist Embodied Navigation</a></li><li class="tree-leaf"><a href="../../notes/4b3a050f47d20bb1f9ed/">StreamVLN  Streaming Vision-and-Language Navigation via SlowFast Context Modeling</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/62340504ddf7078f15c9/">orin AGX 64GB</a></li><li class="tree-leaf"><a href="../../notes/4a48f9489ec4b31915ed/">VLN视觉语言导航</a></li></ul></details></li><li><details ><summary>YOPO</summary><ul><li class="tree-leaf"><a href="../../notes/52b136a8eb6113d07b59/">改进</a></li><li class="tree-leaf"><a href="../../notes/885441f968f64dbc664c/">controller</a></li><li class="tree-leaf"><a href="../../notes/b36336b85c5482475d88/">simulator</a></li><li class="tree-leaf"><a href="../../notes/f09f9c0540a46c566cdf/">YOPO</a></li><li class="tree-leaf"><a href="../../notes/cbd015006718ba4755f1/">YOPO｜研究与实现</a></li><li class="tree-leaf"><a href="../../notes/da9c1156ac701de55e44/">YOPO的部署</a></li></ul></details></li></ul></details></li><li><details ><summary>资料</summary><ul><li><details ><summary>专题</summary><ul><li><details ><summary>强化学习</summary><ul><li class="tree-leaf"><a href="../../notes/e18b63ffe220e6201d24/">贝尔曼方程</a></li><li class="tree-leaf"><a href="../../notes/79ada5309501b59b9f8f/">强化学习</a></li></ul></details></li><li><details ><summary>VLA入门</summary><ul><li class="tree-leaf"><a href="../../notes/8cfe296e3a870fdd451f/">open pi</a></li><li class="tree-leaf"><a href="../../notes/3e0a83cadf243b227791/">pi0</a></li><li class="tree-leaf"><a href="../../notes/d5854170dc73c780a036/">VLA入门</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/2afe0cfd3dd0e7246a51/">NMS非极大值抑制</a></li></ul></details></li><li><details ><summary>PDF书籍</summary><ul><li><details ><summary>slam-14</summary><ul><li class="tree-leaf"><a href="../../notes/4d08fddb4015aeb991f7/">README</a></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li><li><details ><summary>02-生活</summary><ul><li><details ><summary>出行</summary><ul><li><details ><summary>长沙广州珠海澳门深圳香港</summary><ul><li class="tree-leaf"><a href="../../notes/7b0a50dd258c8ba4cfb2/">香港</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/afbaef08ddeca94ed51d/">25-4-22需带物品</a></li></ul></details></li><li><details ><summary>健康</summary><ul><li class="tree-leaf"><a href="../../notes/53f4cd7b5f5464f3362d/">看病</a></li></ul></details></li><li><details ><summary>健身</summary><ul><li class="tree-leaf"><a href="../../notes/4708a4ea73daf447557b/">肱骨前移专项训练</a></li><li class="tree-leaf"><a href="../../notes/0e7368cb37cab73384c8/">拉伸</a></li><li class="tree-leaf"><a href="../../notes/30de494b56b23a8e55d0/">热身</a></li><li class="tree-leaf"><a href="../../notes/f4df76570d448308c586/">day1 背</a></li><li class="tree-leaf"><a href="../../notes/648d28b190b576a22910/">day2 胸</a></li><li class="tree-leaf"><a href="../../notes/382d18a10afcaf253948/">day3 腿</a></li></ul></details></li><li><details ><summary>日常</summary><ul><li class="tree-leaf"><a href="../../notes/98b4aaacc61634786def/">从磐石让赵文宇帮忙邮寄的东西</a></li><li class="tree-leaf"><a href="../../notes/c6ac985d027f5b6bc961/">发票</a></li></ul></details></li><li><details ><summary>日记</summary><ul><li><details ><summary>Monthly</summary><ul><li class="tree-leaf"><a href="../../notes/413e07886cfde3206a08/">2026-12</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/92c17699f54e3c4df204/">2025-05-06</a></li><li class="tree-leaf"><a href="../../notes/342874f8a86dcf85394f/">2025-05-14</a></li><li class="tree-leaf"><a href="../../notes/b9c6a34961591b19e92f/">2025-05-15</a></li><li class="tree-leaf"><a href="../../notes/a5eb1838c427535b2cf6/">2025-05-16</a></li><li class="tree-leaf"><a href="../../notes/c8f6691c0847f9c412b3/">2025-05-19</a></li><li class="tree-leaf"><a href="../../notes/5e96c6d9f0fd863b3823/">2025-05-22</a></li><li class="tree-leaf"><a href="../../notes/672d30592754ee47c4e8/">2025-05-26</a></li><li class="tree-leaf"><a href="../../notes/5fed202bcd983dc5dc85/">2025-05-27</a></li><li class="tree-leaf"><a href="../../notes/1b4fc9dcb56fd4af22dc/">2025-05-28</a></li><li class="tree-leaf"><a href="../../notes/808604b54e7a06d26c2f/">2025-05-29</a></li><li class="tree-leaf"><a href="../../notes/18552a553feae63f14aa/">2025-05-30</a></li><li class="tree-leaf"><a href="../../notes/52570df2c847f6ee3c22/">2025-05-31</a></li><li class="tree-leaf"><a href="../../notes/c1cf8ef7d2ad7c678405/">2025-06-03</a></li><li class="tree-leaf"><a href="../../notes/3c5fdb16a8d8b8bff37c/">2025-09-23</a></li><li class="tree-leaf"><a href="../../notes/d4b011a90457aa8bce34/">2025-10-14</a></li><li class="tree-leaf"><a href="../../notes/00abae2e77412f7740a0/">2025-10-15</a></li><li class="tree-leaf"><a href="../../notes/56cdabf49d7247d7313f/">2025-10-23</a></li><li class="tree-leaf"><a href="../../notes/efd3e15aa50c8b27daca/">2026-04-16</a></li><li class="tree-leaf"><a href="../../notes/acf7bfec27d86adb222d/">2026-04-17</a></li><li class="tree-leaf"><a href="../../notes/6dc6d84c229072f651df/">2026-12-05</a></li><li class="tree-leaf"><a href="../../notes/fdb54d44f93967d1159d/">2026-12-06</a></li><li class="tree-leaf"><a href="../../notes/ebde2547be03bc4c566c/">2026-12-07</a></li><li class="tree-leaf"><a href="../../notes/6e24e9b1f1df64906159/">2026-12-08</a></li><li class="tree-leaf"><a href="../../notes/faac70d1335c2f3ff8cf/">2026-12-09</a></li></ul></details></li></ul></details></li><li><details ><summary>90-归档</summary><ul><li><details ><summary>比赛与构想</summary><ul><li class="tree-leaf"><a href="../../notes/a4ca682e1fe925fa0a46/">比赛</a></li></ul></details></li><li><details ><summary>电脑与开发环境</summary><ul><li><details ><summary>obsidian多平台配置</summary><ul><li><details ><summary>ipad</summary><ul><li class="tree-leaf"><a href="../../notes/451d0a2b8575f64e3034/">ipad上的ssh和git</a></li></ul></details></li><li><details ><summary>win</summary><ul><li class="tree-leaf"><a href="../../notes/4b998d36c9caddfe709f/">windows平台</a></li></ul></details></li></ul></details></li><li><details ><summary>ubuntu</summary><ul><li class="tree-leaf"><a href="../../notes/310c20f622b6ba331f7a/">移动硬盘ubuntu</a></li><li class="tree-leaf"><a href="../../notes/f4bc7b194e03f8e0cd79/">ubuntu24安装搜狗输入法</a></li><li class="tree-leaf"><a href="../../notes/63d5e545e1baba495e91/">ubuntu安装的edge是英文的(系统英文)</a></li><li class="tree-leaf"><a href="../../notes/7742d0bab0ca58c54fd9/">ubuntu解压</a></li><li class="tree-leaf"><a href="../../notes/f5a74927ec6ce247c370/">ubuntu添加字体</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/8cc72e3c0856ee1bc28d/">安装cmake</a></li><li class="tree-leaf"><a href="../../notes/986a1e962d2fb4efcafc/">代理拉取必须使用特殊请求头</a></li><li class="tree-leaf"><a href="../../notes/9c6181a0467b685049fa/">电脑与开发环境</a></li><li class="tree-leaf"><a href="../../notes/c73ef56522c386bb0402/">更新软件包时域名解析失败</a></li><li class="tree-leaf"><a href="../../notes/c0f315496f539afe15f6/">凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/a36d2061254966387059/">ceres卸载与降级安装</a></li><li class="tree-leaf"><a href="../../notes/9ed0bf98846d516ae59b/">free vpn</a></li><li class="tree-leaf"><a href="../../notes/1df6d1ea4ae6c5f4ddbc/">git技巧</a></li><li class="tree-leaf"><a href="../../notes/d9b9c31e01330fa65c85/">git配置</a></li><li class="tree-leaf"><a href="../../notes/ac89d05f08691a95de3d/">git清除缓存（重写gitignore）</a></li><li class="tree-leaf"><a href="../../notes/a31c4a726994d9cf571e/">GitHub 凭据保存说明</a></li><li class="tree-leaf"><a href="../../notes/b099ad618ccebcd87248/">github使用Https方式上传代码需要Token</a></li><li class="tree-leaf"><a href="../../notes/c590d17345a81aed7cdf/">PD27官网最新版本M芯片激活教程</a></li><li class="tree-leaf"><a href="../../notes/ec9e6b165810c11139f3/">python3安装</a></li><li class="tree-leaf"><a href="../../notes/f8d5bfeadf5e86cea627/">ubuntu环境变量</a></li><li class="tree-leaf"><a href="../../notes/e5038096f9a58775d685/">ubuntu网易云音乐</a></li><li class="tree-leaf"><a href="../../notes/60daa87428ccf3e71cd0/">windows共享vpn到局域网设备(ios&amp;ipad)</a></li></ul></details></li><li><details ><summary>深蓝 VIO</summary><ul><li><details ><summary>ch01_overview</summary><ul><li class="tree-leaf"><a href="../../notes/be6a562d362774f12689/">README</a></li></ul></details></li><li><details ><summary>ch02_imu</summary><ul><li class="tree-leaf"><a href="../../notes/977f8f7b4878f8fdf02b/">README</a></li></ul></details></li><li><details ><summary>ch03_vi_fusion</summary><ul><li><details ><summary>code_curve_fitting_LM</summary><ul><li class="tree-leaf"><a href="../../notes/2c179b8dcb15887907e3/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/be302f9fbfad4d9d5f32/">README</a></li></ul></details></li><li><details ><summary>ch04_vio_observability_consistency</summary><ul><li><details ><summary>code_nullspace_test</summary><ul><li class="tree-leaf"><a href="../../notes/a68997110832bdff31a9/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/05f92efd24414c817f35/">README</a></li></ul></details></li><li><details ><summary>ch05_backend_optimization</summary><ul><li><details ><summary>code_ba_schur</summary><ul><li class="tree-leaf"><a href="../../notes/89cca7a55446bd180299/">readme</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/608b2075d06fadc8f6e6/">README</a></li></ul></details></li><li><details ><summary>ch06_visual_frontend</summary><ul><li class="tree-leaf"><a href="../../notes/564611a4e58fdc8ba423/">README</a></li></ul></details></li><li><details ><summary>ch07_vins_init</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/430a2b892177d4a7367f/">README</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/38a1afd47ec86129ffce/">README</a></li></ul></details></li><li><details ><summary>ch08_vins_summary</summary><ul><li class="tree-leaf"><a href="../../notes/4e81cbcba094caa2272e/">README</a></li></ul></details></li><li><details ><summary>final</summary><ul><li><details ><summary>code_vins_sys</summary><ul><li class="tree-leaf"><a href="../../notes/b566afb671a2ff59e410/">README</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ff50a75c5abc27f2c546/">README</a></li></ul></details></li><li><details ><summary>语雀旧资料</summary><ul><li class="tree-leaf"><a href="../../notes/f161385ed9f972d1bb78/">2025奇瑞国际创新大会讲解稿</a></li><li class="tree-leaf"><a href="../../notes/383bb340b6c6f5e06c97/">入党积极分子考试</a></li></ul></details></li><li><details ><summary>ROS</summary><ul><li><details ><summary>ROS</summary><ul><li class="tree-leaf"><a href="../../notes/c0e9ecce1d88c4807d92/">ROS的catkin_make机制</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/b47e461f9a9c76a328c5/">ROS2配置</a></li></ul></details></li><li><details ><summary>SLAM</summary><ul><li><details ><summary>book</summary><ul><li class="tree-leaf"><a href="../../notes/45a0cc1914be51fac4b0/">2初始SLAM</a></li><li class="tree-leaf"><a href="../../notes/32c31da3bf209322085b/">3三维空间刚体运动</a></li><li class="tree-leaf"><a href="../../notes/a844dbd997d6754ee9e2/">4李群和李代数</a></li><li class="tree-leaf"><a href="../../notes/dc433d8b7890500beab5/">5相机与图像</a></li><li class="tree-leaf"><a href="../../notes/0d94f4d1a04303ff69eb/">6非线性优化</a></li><li class="tree-leaf"><a href="../../notes/0187278abdf295223757/">7视觉里程计</a></li><li class="tree-leaf"><a href="../../notes/96fa9a2fd1a13af9f25e/">9后端1</a></li><li class="tree-leaf"><a href="../../notes/d242b0483728087c4cf8/">SLAM问题</a></li></ul></details></li><li><details ><summary>tempFile</summary><ul><li><details ><summary>Lecture Note</summary><ul><li class="tree-leaf"><a href="../../notes/9fd300e7abb8c61b7058/">L2-annotate</a></li></ul></details></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/ea48c258b1fdf2136e4b/">01-工作</a></li></ul></details></li><li><details ><summary>99-模板与附件</summary><ul><li><details ><summary>模板</summary><ul><li><details ><summary>daily note</summary><ul><li class="tree-leaf"><a href="../../notes/b63bc4ec24aaab721b22/">日记模板</a></li></ul></details></li><li class="tree-leaf"><a href="../../notes/a5e780636e74a031fb87/">工程手册模板</a></li><li class="tree-leaf"><a href="../../notes/b09dfcaaab75bf7edcb5/">论文笔记模板</a></li><li class="tree-leaf"><a href="../../notes/050d4ee332a45a562825/">实验与调试模板</a></li></ul></details></li></ul></details></li><li class="tree-leaf"><a href="../../notes/f235dac6de9bd1475179/">__表格批注检查-16c23bd4-f79f-49b6-bfd1-3526620bb3ca</a></li><li class="tree-leaf"><a href="../../notes/fc3ce1b109bd98e899f6/">__首行缩进检查-a6f504ef-387e-4828-b3a2-79fc95987b72</a></li><li class="tree-leaf"><a href="../../notes/c9bb249ed77fd15288c2/">__首行缩进检查-fc4a2478-e87c-49cc-a599-4495b701ee89</a></li><li class="tree-leaf"><a href="../../notes/516887d0bd5fa92f90a9/">__缩进结构验收-46c7072d-f73c-44e3-b51f-e576961033cb</a></li><li class="tree-leaf"><a href="../../notes/95073d359e1361a0676f/">收件箱</a></li><li class="tree-leaf"><a href="../../notes/253d9f42f082539732ee/">Homepage</a></li></ul></nav></aside>
+<main id="main" tabindex="-1"><nav class="reading-tabs" aria-label="打开的笔记" hidden></nav><div class="reading"><nav class="breadcrumbs" aria-label="当前位置"><a href="../../">知识库</a><span>01-工作</span><span>汇报</span></nav>
+<div class="article-title"><h1>SimpleVLN 与 LightNav 0.5</h1><button class="copy-link" type="button">复制链接</button></div>
+<article class="content"><h1 id="simplevlntowards-simple-and-frontier-vision-language-navigation">SimpleVLN：Towards Simple and Frontier Vision-Language Navigation</h1>
+<h2 id="问题在不修改原生多模态大模型架构的情况下能否仅通过导航任务建模数据构建和后训练获得更强的视觉语言导航能力">问题：在不修改原生多模态大模型架构的情况下，能否仅通过导航任务建模、数据构建和后训练，获得更强的视觉语言导航能力？</h2>
+<p><img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/ca/ca39908a1a481821c60d305035958be4fc98c42e344094c993f2b4ebab98653d.png" alt="SimpleVLN 与 LightNav 0.5-2.png" loading="lazy" decoding="async"></p>
+<p>VLN 要求机器人根据自然语言指令和第一人称视觉观测，在未见过的环境中完成长距离导航。此前 StreamVLN 强调流式上下文，GA-VLN 强调几何表征，DualVLN 强调快慢双系统。随着原生 VLM 的感知、推理和指令理解不断增强，作者希望先回答：我们是否已经充分挖掘了原生模型的能力？</p>
+<p>SimpleVLN 从三个方面入手：Formulation，即单轮决策、全局—局部记忆和动作组块；Data Construction，即专家示范、DAgger 数据和合成 RL 任务；Optimization，即 IL—DAgger—RL 递进式训练。最终，Qwen3.5-9B 版本在两个 Val-Unseen 基准上分别取得 76.7% 和 80.1% 的成功率。</p>
+<p><strong>SR</strong> 是成功回合比例。<strong>SPL</strong> 同时考虑成功与路径效率，绕远的成功回合得分更低。<strong>nDTW</strong> 衡量执行路径与参考路径的相似度，用它观察是否按指令走过指定路线。三项指标回答的问题不同。</p>
+<h1 id="simplevlnlightnav-05-与-harnessvln">SimpleVLN、LightNav 0.5 与 HarnessVLN</h1>
+<p>## 开场</p>
+<p>&gt; 今天从一句指令说起。“穿过门，在拐角右转，再右转，然后停下。”机器人怎样知道当前走到哪，下一步怎么动，以及什么时候停？SimpleVLN 把这些问题落到决策输入、动作块和训练过程上。LightNav 0.5 追问，房间布局、天气、视角和机器人都变化时，训练环境要怎么扩展。HarnessVLN 则用已经训练好的模型做规划，在执行时调工具、查证据、验结果。三篇工作分别从策略、训练环境和运行时入手。</p>
+<p>用一张口头示意说明闭环。</p>
+<p><code>语言指令 + 图像 → 模型决策 → 环境执行 → 新图像 → 下次决策</code></p>
+<p>提前交代三个指标。<strong>SR</strong> 是成功回合比例。<strong>SPL</strong> 同时考虑成功与路径效率，绕远的成功回合得分更低。<strong>nDTW</strong> 衡量执行路径与参考路径的相似度，用它观察是否按指令走过指定路线。三项指标回答的问题不同。</p>
+<h2 id="02000500simplevln-改进一决策接口和短历史">02:00–05:00｜SimpleVLN 改进一：决策接口和短历史</h2>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/85/85dc34cb840b1b90b2d187d259a0d3f42c12bd89e25c3e5d4b5b0c8defa144d8.png" alt="simplevln-fig2.png" width="900" loading="lazy" decoding="async">
+<p><em>SimpleVLN 论文图 2，方法总览。</em> <a href="https://arxiv.org/html/2610.23203#S3">论文 §3</a></p>
+<p><strong>读图顺序</strong></p>
+<ol>
+<li><strong>看上面</strong>。把完整指令、按时间顺序选出的历史帧和当前 RGB 拼成一个新请求。每次都重建本轮输入，历史由选帧保留。</li>
+<li><strong>看中间</strong>。蓝色表示图像观测 token，绿色表示指令 token。已有 MLLM 负责融合这两类信息和自回归预测，导航适配落在输入输出约定和权重训练上。</li>
+<li><strong>看下面</strong>。每个虚线框是一轮输出的 action chunk，框内的原子动作依次执行，每一步都有新观测。通常执行完整块后才问模型下一步，遇到 Stop 或步数上限则终止。</li>
+</ol>
+<p><strong>全局与局部记忆。</strong> 全局窗口对较早的原子步观测做均匀采样，保留门口、转角等远处线索的时间覆盖。局部窗口取最近的观测，保留当前决策附近的信息。论文公式把最新当前帧计入局部窗口，默认 <eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">M=8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.10903em">M</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord">8</span></span></span></span></eq>、<eq><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N=1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.10903em">N</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord">1</span></span></span></span></eq>，因此最多 <strong>9 张图</strong>。图 2 为了说明输入角色，单独画出了当前帧。</p>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/00/00a75f62d957b184fbc59de6c81f52953637b43205454e20b42eba27bc23677d.png" alt="simplevln-fig4.png" width="850" loading="lazy" decoding="async">
+<p><em>SimpleVLN 论文图 4，记忆预算。左图固定局部窗口为 1，扫描全局帧数。右图固定全局帧数为 8，扫描局部帧数。星号是作者选用的配置。</em> <a href="https://arxiv.org/html/2610.23203#S4.SS3">论文 §4.3</a></p>
+<table>
+<thead>
+<tr>
+<th>表 3 的独立消融</th>
+<th style="text-align:right">R2R-CE SR</th>
+<th>怎么解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单原子动作 → 动作块</td>
+<td style="text-align:right">45.6 → 53.6</td>
+<td>每次可以连续安排多个动作。该设置里成功率也上升</td>
+</tr>
+<tr>
+<td>多轮累积 → 单轮重建输入</td>
+<td style="text-align:right">35.7 → 53.6</td>
+<td>历史仍有视觉信息，输入长度受控</td>
+</tr>
+<tr>
+<td>仅保留块边界帧 / 保留全部原子步观测 / 均匀抽 8 张全局帧</td>
+<td style="text-align:right">46.3 / 51.9 / 53.6</td>
+<td>中间帧有用，有限采样也有收益</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>图上的重点是“看哪几帧”和“多久做一次决策”。动作块让模型少调用几次，代价是块内通常不会根据新画面立即重新决策。遇到突然出现的障碍，块长和重规划条件就会变得重要。表里三行是不同对照，不能把百分点相加。</p>
+</blockquote>
+<h2 id="05000900simplevln-改进二逐步改变训练信号">05:00–09:00｜SimpleVLN 改进二：逐步改变训练信号</h2>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/2e/2ebe4d536605e4ae4c1f6e8b5227a944214f676edd5e4b920a35217f959f84a0.png" alt="simplevln-fig3.png" width="960" loading="lazy" decoding="async">
+<p><em>SimpleVLN 论文图 3。按左上蓝区 → 左下绿区 → 右侧橙区讲。</em> <a href="https://arxiv.org/html/2610.23203#S3.SS3">论文 §3.3–3.4</a></p>
+<h3 id="左上il--sft-给模型动作监督">左上｜IL / SFT 给模型动作监督</h3>
+<p>把 R2R、RxR、ScaleVLN 的专家轨迹切成决策样本。输入是指令和选出的观测，目标是专家的下一个动作块。模型做自回归预测，对目标块的 token 计算负对数似然。此处要学的是“看到这样的状态、收到这样的指令，下一组动作长什么样”。</p>
+<h3 id="左下dagger-让训练数据见到策略自己走出的轨迹">左下｜DAgger 让训练数据见到策略自己走出的轨迹</h3>
+<p>专家轨迹通常只覆盖走对时看到的画面。策略滚动执行后，会遇到不同朝向、岔路和偏离。论文采用<strong>按偏离程度筛选轨迹的 DAgger</strong>。策略轨迹和 GT 比较，偏离大时选专家轨迹，偏离较小时保留策略轨迹。再把筛选结果切成决策样本并入 SFT 数据，继续使用动作监督。这里应按作者的轨迹级筛选来讲，避免把示意图说成对每个偏离状态逐步标注的实现。</p>
+<h3 id="右侧rl-用整段任务的结果训练">右侧｜RL 用整段任务的结果训练</h3>
+<p>从已有<strong>训练场景</strong>的导航图里重新选跨房间起终点，结合语义目标、参考路点和第一视角画面，让 MLLM 生成新指令。参考路线用于定义任务。对同一个任务，策略在 Habitat 中采样多条完整轨迹，按停止和到达判据给成功轨迹 1、失败轨迹 0。只要满足成功条件，有多条走法能拿到同样的回报。</p>
+<blockquote>
+<p>举个例子，专家示范从桌子左侧绕过去。SFT 用这条示范教动作。DAgger 让数据看到模型自己走出的路线。到了 RL，只要模型走到目标并按条件停下，从另一侧绕过去也可以拿 1 分。此时梯度来自整条 rollout 的结果与策略输出。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>论文表 4–6 的 4B 消融</th>
+<th style="text-align:right">R2R-CE SR</th>
+<th style="text-align:right">RxR-CE SR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只有 R2R 专家数据</td>
+<td style="text-align:right">53.6</td>
+<td style="text-align:right">50.3</td>
+</tr>
+<tr>
+<td>R2R + RxR + ScaleVLN 专家数据</td>
+<td style="text-align:right">57.9</td>
+<td style="text-align:right">55.3</td>
+</tr>
+<tr>
+<td>再加 DAgger，作为 pre-RL 起点</td>
+<td style="text-align:right">65.4</td>
+<td style="text-align:right">63.4</td>
+</tr>
+<tr>
+<td>GRPO + SPL 奖励</td>
+<td style="text-align:right">68.9</td>
+<td style="text-align:right">67.7</td>
+</tr>
+<tr>
+<td>GRPO + 二值成功奖励</td>
+<td style="text-align:right">70.1</td>
+<td style="text-align:right">71.0</td>
+</tr>
+<tr>
+<td>DAPO 配置 + 二值成功奖励</td>
+<td style="text-align:right">71.5</td>
+<td style="text-align:right">73.7</td>
+</tr>
+</tbody>
+</table>
+<p>建议重点读两组差值。加 DAgger 为 <strong>+7.5 / +8.1 个百分点</strong>。同为 GRPO 时，二值奖励相对 SPL 奖励为 <strong>+1.2 / +3.3 个百分点</strong>。DAPO 的一行属于论文评估的整套配置，主结果用的训练规模也不同。算法、配置和奖励应按各自对照来归因。<a href="https://arxiv.org/html/2610.23203#S4.SS4">论文 §4.4–4.5</a></p>
+<h2 id="09001000用单卡-sft-实例收尾">09:00–10:00｜用单卡 SFT 实例收尾</h2>
+<p><strong>现场主讲自己的实验，图 5 留给追问。</strong></p>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/15/15284c1af371a7a2b1bd24859f6eb910fdd18029df80af46e28cfc1adf171bfa.png" alt="simplevln-fig5.png" width="900" loading="lazy" decoding="async">
+<p><em>SimpleVLN 论文图 5。左是 rollout 回报，中间是验证 SR，右边是一条轨迹平均需要的模型决策次数。</em> <a href="https://arxiv.org/html/2610.23203#S4.SS5">论文 §4.5</a></p>
+<blockquote>
+<p>图 5 一起看三件事。模型拿到的奖励总体上升，验证成功率也上升，完成一条轨迹所需的模型决策次数整体下降。右图计数单位是 action chunk 决策次数。它不能单独说明原子动作数或真实机器人执行时延。论文另报了 4B 在 A100 上单次动作块决策的纯模型耗时 293 ms，预处理和环境执行在测量范围之外。</p>
+</blockquote>
+<p><strong>自己的实验，留 40 秒。</strong> 远程 Ubuntu 工作站 RTX 4090 上，用 Qwen3-VL-4B-Instruct、4 条 R2R 轨迹和 LoRA 完成了 35 次 SFT 更新。举其中一条样本，“离开卧室、进入卫生间，在马桶旁等待”加图像，目标是连续三次右转 15°。输入长 724 token，21 个答案 token 进交叉熵。这个实验验证了数据转换、梯度更新和 adapter 重载。论文 SR 来自完整闭环评估，本实验记录的是小样本的动作 token loss。</p>
+<h2 id="10001300lightnav-05-改进一从扫描重建扩展到程序化世界">10:00–13:00｜LightNav 0.5 改进一：从扫描重建扩展到程序化世界</h2>
+<p>先给前代 30 秒。LightNav-0 已经做了 Real2Sim2Real，在重建仿真环境里生成对齐数据，并做 SFT 和在线 RL。前代还有 Point CoT 与离散轨迹 token。后面提到的场景生成、规模和接口更新才是 0.5 的重点。<a href="https://arxiv.org/abs/2608.30935">LightNav-0 论文</a> · <a href="https://www.lightorigins.cn/en/blog/lightnav-0.5">LightNav 0.5 技术发布</a></p>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/95/956492d82847a04505df264b36a6435ce825fef97b9de301d3adaf6a95c1ac9e.jpg" alt="lightnav05-v02-codeasworld.jpg" width="900" loading="lazy" decoding="async">
+<p><em>LightNav 0.5 技术发布图 3 视频封面。原视频演示程序如何生成场景和配套数据。</em> <a href="https://www.lightorigins.cn/en/blog/lightnav-0.5">官方原页</a></p>
+<p>看图时按三个层级讲。</p>
+<ol>
+<li><strong>资产层</strong>。楼梯、家具等有尺寸、形状和材质参数。</li>
+<li><strong>布局层</strong>。程序能重采样建筑形状、房间分割和物体布局，让 agent 面对不同连通关系。</li>
+<li><strong>环境条件层</strong>。在同一布局里独立改时间、光照、天气、季节和能见度。动态元素也能按规则运行。</li>
+</ol>
+<p>场景生成时就知道对象类别、坐标和空间连接。作者用同一份几何生成路线和指令，渲染观测，并在运动和碰撞约束下产生示范。Real2Sim2Real 的扫描重建场景仍用于训练与评测。官方报告的训练环境从 <strong>2,000+ 到 10,000+</strong>，后训练数据从 <strong>4,000+ 到约 20,000 小时</strong>。</p>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/87/8770ee89fe8d15c33fce3f34b0a10eead43e6108438531a35010bbf7e4c74908.webp" alt="lightnav05-p01-real-to-generated.webp" width="760" loading="lazy" decoding="async">
+<p><em>官方图 4 交互展示的静态预览。原页可切换真实参考和生成场景。</em> <a href="https://www.lightorigins.cn/en/blog/lightnav-0.5">官方原页</a></p>
+<blockquote>
+<p>同一个商场录一千条路线，可以覆盖更多起终点。换一批全新的商场，还会改变路网、标识、楼层和过道结构。0.5 的投入主要放在怎样持续生成这种变化。这里的 Light World Engine 是可执行规则驱动的仿真环境生成器，和 Dreamer 一类学习潜空间转移的世界模型属于两类方法。</p>
+</blockquote>
+<h2 id="13001600lightnav-05-改进二扩大在线-rl-的交互环境">13:00–16:00｜LightNav 0.5 改进二：扩大在线 RL 的交互环境</h2>
+<p>按官方技术发布的图 2 → 图 5 → 图 6 讲。<strong>图 2 是纯 SFT 的环境规模实验</strong>。从一半环境扩到全部环境，R2R SR <strong>68.5 → 72.8</strong>，RxR <strong>75.1 → 79.9</strong>，LightWorld-Bench <strong>55.1 → 61.0</strong>。这个规模实验每个环境的数据量与前代实验不同。</p>
+<table>
+<thead>
+<tr>
+<th>官方图 5、6 的任务</th>
+<th style="text-align:right">仅 SFT</th>
+<th style="text-align:right">RL 1/8 环境</th>
+<th style="text-align:right">RL 1/2 环境</th>
+<th style="text-align:right">RL 全部环境</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MP3D ObjectNav</td>
+<td style="text-align:right">47.2</td>
+<td style="text-align:right">61.0</td>
+<td style="text-align:right">65.1</td>
+<td style="text-align:right">65.8</td>
+</tr>
+<tr>
+<td>HM3D-OVON Unseen</td>
+<td style="text-align:right">33.9</td>
+<td style="text-align:right">56.4</td>
+<td style="text-align:right">57.6</td>
+<td style="text-align:right">58.0</td>
+</tr>
+<tr>
+<td>LightWorld-Bench 安全过街</td>
+<td style="text-align:right">52.4</td>
+<td style="text-align:right">74.3</td>
+<td style="text-align:right">81.0</td>
+<td style="text-align:right">86.7</td>
+</tr>
+<tr>
+<td>LightWorld-Bench 视觉比较</td>
+<td style="text-align:right">34.4</td>
+<td style="text-align:right">51.2</td>
+<td style="text-align:right">54.4</td>
+<td style="text-align:right">70.4</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>先看 MP3D 和 OVON，在线 RL 在较小环境池上已带来明显提升，继续加环境后的边际收益小了。再看最后两行，程序化任务从一半扩大到全部，视觉比较增加 16.0 个百分点，安全过街增加 5.7 个百分点。两组曲线支持继续研究环境覆盖。表格本身没有把场景数量、布局多样性和任务类型逐个隔离。</p>
+</blockquote>
+<p>训练示范由能访问真值几何的规划器生成。到在线 RL 和评测，动作由模型产生，沿用同一引擎的运动、碰撞、终止和评分规则。官方说明评测环境和物体留出。LightWorld-Bench 与训练共用生成引擎，因而这个成绩重点说明同一生成体系下的留出泛化。可与公开 VLN-CE、INSIGHT-Bench v2 和实机例子结合看。<a href="https://www.lightorigins.cn/en/blog/lightnav-0.5">官方技术发布第 1、3、4 节</a></p>
+<h2 id="16001900lightnav-05-改进三相机与机器人条件">16:00–19:00｜LightNav 0.5 改进三：相机与机器人条件</h2>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/f2/f2854c70ae06157a96102cb5c26f17deabcb48089df55113b25bd60d7b656ec9.jpg" alt="lightnav05-v06-cam-pano.jpg" width="760" loading="lazy" decoding="async">
+<p><em>官方图 13 的全景相机视频封面之一。完整图在原页还展示针孔、鱼眼、多相机，以及多种机器人本体。</em> <a href="https://www.lightorigins.cn/en/blog/lightnav-0.5">官方原页</a></p>
+<ul>
+<li><strong>相机</strong>。官方发布展示针孔、鱼眼、多视角和全景。公开服务接口可用 <code>camera</code> 声明配置，多视角请求使用 <code>images</code>，服务端按相机顺序拼合。</li>
+<li><strong>运动接口</strong>。公开协议的 <code>embodiment</code> 可描述底盘类型、尺寸、速度上限。支持该先验的 checkpoint 会按限制缩放解码轨迹。服务输出机器人当前坐标系下的一段累积航点 <code>[forward_m, lateral_m, yaw_rad]</code>，以及时间间隔和停止标志。上层模型给航点，本体控制器负责执行。</li>
+<li><strong>实机范围</strong>。官方展示室内商场和室外长路线。室外长路线例子使用第三方地图服务提供逐转文字指令，由模型根据视觉执行局部导航。把这一点讲清楚，便于区分高层路线来源和视觉控制。</li>
+</ul>
+<blockquote>
+<p>前两项工作都从训练入手。现在换一个角度。如果手上已有能看图、能规划的模型，保持权重固定，能不能只改它在机器人上怎样查证据、调用工具、处理失败？</p>
+</blockquote>
+<p><a href="https://github.com/lightorigins/LightNav-0.5/blob/main/docs/PROTOCOL.md">LightNav 0.5 服务协议</a> · <a href="https://www.lightorigins.cn/en/blog/lightnav-0.5">实机与相机示例</a></p>
+<h2 id="19002400harnessvln让-agent-根据证据调用导航工具">19:00–24:00｜HarnessVLN：让 Agent 根据证据调用导航工具</h2>
+<p><strong>先给结论。</strong> HarnessVLN 用同一个 Agent Harness 支持<strong>按指令走路线</strong>和<strong>找指定物体</strong>。论文的 training-free 指<strong>没有进行任务专用导航训练或 RL</strong>。预训练 MLLM、检测与分割模型以及导航执行器共同构成系统。运行时变化的是子目标、记忆和地图状态，模型权重保持固定。<a href="https://arxiv.org/html/2609.15195v3#S3">论文 §3–4</a></p>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/31/310d1ab456c42b1f05a9573c32c1f428c2507849347d86763b78c9b520a22160.png" alt="harnessvln-fig2.png" width="960" loading="lazy" decoding="async">
+<p><em>Chen 等，HarnessVLN v3 论文图 2。上方是 Planner，中间是 Harness，左侧是事件记忆，右侧是时空图谱，下方是工具与环境。</em> <a href="https://arxiv.org/html/2609.15195v3#S3.F2">论文图 2</a></p>
+<h3 id="19002130沿图走一圈">19:00–21:30｜沿图走一圈</h3>
+<ol>
+<li><strong>上方 MLLM 给出提议。</strong> 例如“找到白色床”“在门口右转”。它看到当前任务、RGB-D 与位姿、子目标进度和检索到的证据，返回要调的工具及参数。</li>
+<li><strong>中间 Harness 先验证，再调度。</strong> 检查证据的来源和时效、目标几何可达性、提议与当前子目标的一致性。通过后，才调用统一接口下的观察、检索、定位、导航或回退工具。</li>
+<li><strong>下方执行器将验证过的空间目标变成运动。</strong> 导航工具返回到达、碰撞、不可达或无进展等结构化反馈。Harness 把结果写回记忆和图谱，再组织下一次规划。模型调用贯穿这个闭环，局部路径和控制由执行器处理。</li>
+<li><strong>Stop 单独验证。</strong> Agent 发出 <code>request_stop</code>，Harness 检查目标语义、几何条件和任务进度。看到打印机和到达可以完成任务的位置是两件事。如果检查未通过，就继续观察、接近或回退。</li>
+</ol>
+<blockquote>
+<p>用“找打印机”举例。先主动观察，再给图像里的候选目标定位，查询深度并检查能否到达。若某条接近路线失败，就把失败位置及证据记下来。下一次规划可以查到从哪个位置曾看见目标，并据此换路线。这个例子用于说明闭环，具体工具顺序由观测和执行反馈决定。</p>
+</blockquote>
+<h3 id="21302230两套记忆分别回答什么">21:30–22:30｜两套记忆分别回答什么</h3>
+<table>
+<thead>
+<tr>
+<th>图中模块</th>
+<th>保存什么</th>
+<th>用来回答</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>事件记忆</strong></td>
+<td>工作记忆记当前观测和近期反馈，进度记忆记子目标，反思记忆记执行事件与失败</td>
+<td>这条任务走到哪一步？刚才为什么失败？</td>
+</tr>
+<tr>
+<td><strong>ST Graph 时空图谱</strong></td>
+<td>已到过的地点、实体、可通行关系、观测来源及时间，以及对失败事件的引用</td>
+<td>目标从哪里看见过？哪些位置能回退？这条证据还适用吗？</td>
+</tr>
+</tbody>
+</table>
+<p>事件记忆按任务组织，图谱按空间组织。图谱可以随探索增长，给模型的上下文则通过当前子目标检索相关节点来控制。SimpleVLN 用有限的历史帧给模型提供视觉线索，HarnessVLN 可检索地点和实体，也可按需要求重新观察。</p>
+<h3 id="22302400证据开销和实机gh">22:30–24:00｜证据、开销和实机g'h</h3>
+<p><strong>先读消融，再读大表。</strong> 论文表 4 在固定 100 回合子集上累积加入模块。R2R SR 从 <strong>43 → 50 → 56 → 58</strong>，对应基础 Agent、事件记忆、再加图谱、再加 Stop 验证。HM3D-OVON 子集从 <strong>45 → 52 → 53 → 55</strong>。这些是子集消融值。全量 R2R / RxR val-unseen 的 SR 是 <strong>59.6 / 51.4</strong>，HM3D-v2 / HM3D-OVON 的 SR 是 <strong>76.0 / 59.3</strong>。<a href="https://arxiv.org/html/2609.15195v3#S4">论文表 2–4</a></p>
+<p><strong>提醒听众看开销。</strong> 主动观察、重复规划和回退都要付出执行代价。论文附录的 R2R Rand100、上限 1,000 步实验中，观察旋转占实际执行步数的 <strong>54.85%</strong>。这个比例描述的是模拟器动作计数，不能换算成跨系统的端到端延迟。<a href="https://arxiv.org/html/2609.15195v3">论文附录 1.3</a></p>
+<img src="https://raw.githubusercontent.com/zhangrun-HIT/run-notes-assets/main/files/1a/1a1ff14e3ab736fa775f8a3c3e4442e5ce34f7044a0ea385df84f35b04e3324e.png" alt="harnessvln-fig3.png" width="900" loading="lazy" decoding="async">
+<p><em>HarnessVLN v3 论文图 3，实机备用。三行依次是按指令走、找打印机、走到入口标牌后再找自动售货机。第三行最适合说明同一个 Harness 如何衔接两类导航任务。</em> <a href="https://arxiv.org/html/2609.15195v3#S5">论文 §5</a></p>
+<h2 id="24002700先按输入条件读指标再对照改进位置">24:00–27:00｜先按输入条件读指标，再对照改进位置</h2>
+<p><strong>R2R-CE / RxR-CE val-unseen</strong>。以下为论文和官方仓库的报告值。HarnessVLN 这一行使用全量 split，保留 RGB-D 与位姿输入条件。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>观测</th>
+<th style="text-align:right">R2R SR ↑</th>
+<th style="text-align:right">R2R SPL ↑</th>
+<th style="text-align:right">RxR SR ↑</th>
+<th style="text-align:right">RxR SPL ↑</th>
+<th style="text-align:right">RxR nDTW ↑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LightNav-0</td>
+<td>单目</td>
+<td style="text-align:right">68.5</td>
+<td style="text-align:right">62.8</td>
+<td style="text-align:right">73.6</td>
+<td style="text-align:right">64.5</td>
+<td style="text-align:right">67.4</td>
+</tr>
+<tr>
+<td>HarnessVLN，GPT-5.5</td>
+<td>RGB-D + 位姿，可主动扫视</td>
+<td style="text-align:right">59.6</td>
+<td style="text-align:right">43.6</td>
+<td style="text-align:right">51.4</td>
+<td style="text-align:right">38.1</td>
+<td style="text-align:right">55.6</td>
+</tr>
+<tr>
+<td>SimpleVLN Qwen3.5-9B，RL 后</td>
+<td>单目 RGB</td>
+<td style="text-align:right"><strong>76.7</strong></td>
+<td style="text-align:right"><strong>72.6</strong></td>
+<td style="text-align:right">80.1</td>
+<td style="text-align:right">69.9</td>
+<td style="text-align:right"><strong>79.8</strong></td>
+</tr>
+<tr>
+<td>LightNav 0.5</td>
+<td>单目针孔</td>
+<td style="text-align:right">76.0</td>
+<td style="text-align:right">70.0</td>
+<td style="text-align:right"><strong>82.2</strong></td>
+<td style="text-align:right"><strong>70.8</strong></td>
+<td style="text-align:right">75.3</td>
+</tr>
+<tr>
+<td>LightNav 0.5</td>
+<td>全景</td>
+<td style="text-align:right">79.5</td>
+<td style="text-align:right">74.4</td>
+<td style="text-align:right">85.3</td>
+<td style="text-align:right">74.0</td>
+<td style="text-align:right">78.5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>讲法</strong></p>
+<ol>
+<li><strong>先看版本进步。</strong> LightNav 0.5 的针孔版相比前代报告值，R2R SR <strong>+7.5</strong>，RxR SR <strong>+8.6 个百分点</strong>。</li>
+<li><strong>再看两种单目。</strong> SimpleVLN 在 R2R 的 SR 和 SPL 均较高。0.5 在 RxR 的 SR 和 SPL 较高，SimpleVLN 在 RxR 的 nDTW 更高。到达目标、绕路效率和参考路径一致性可以给出不同排序。</li>
+<li><strong>最后看全景。</strong> 0.5 的全景比针孔分别高 <strong>3.5 / 3.1 个 SR 百分点</strong>。官方报告这里使用同一组权重。全景是额外的观测能力，因此这组成绩要带着相机条件一起报。</li>
+</ol>
+<p>单目对比帮助控制了输入视角数量，模型规模、训练数据、动作表示、执行器与评测实现仍有差异。HarnessVLN 还使用深度、位姿、主动观测和独立执行器，宜用它的同框架消融讨论 Agent 的贡献。<a href="https://arxiv.org/html/2610.23203#S4">SimpleVLN 表 1</a> · <a href="https://github.com/lightorigins/LightNav-0.5#-benchmarks">LightNav 0.5 官方评测表</a> · <a href="https://arxiv.org/html/2609.15195v3#S4">HarnessVLN 表 2</a></p>
+<table>
+<thead>
+<tr>
+<th>路线</th>
+<th>主要改进位置</th>
+<th>高层输出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SimpleVLN</td>
+<td>决策输入、动作表示，以及 IL → DAgger → RL 后训练</td>
+<td>离散动作文本块</td>
+</tr>
+<tr>
+<td>LightNav 0.5</td>
+<td>程序化场景、在线 RL 环境覆盖、相机与本体适配</td>
+<td>服务接口解码为连续航点序列</td>
+</tr>
+<tr>
+<td>HarnessVLN</td>
+<td>推理时的工具调度、显式记忆、证据验证与恢复</td>
+<td>工具调用与空间目标，交给执行器</td>
+</tr>
+</tbody>
+</table>
+<h2 id="27003000总结和问答">27:00–30:00｜总结和问答</h2>
+<blockquote>
+<p>三项工作把主要改进放在不同位置。SimpleVLN 改策略怎样决策、怎样学。LightNav 0.5 改模型在哪些世界里学。HarnessVLN 改已有模型在执行阶段能够查什么、验证什么、失败后怎么恢复。如果机器人错过了厕所门口，分别会诉诸策略训练、场景覆盖，或显式的证据检索与回退。这些改进也可以在一个系统里组合验证。</p>
+</blockquote>
+<p><strong>可能会被问到</strong></p>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>可以怎么答</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SimpleVLN 的贡献是提出了 DAgger 或 action chunk 吗？</td>
+<td>两者均有前序工作。贡献是把决策接口、数据构建和逐阶段训练组合到原生 MLLM 上，并用消融定位哪些设计在这个设置下起作用。</td>
+</tr>
+<tr>
+<td>LightNav 0.5 的 RL 细节能原样复现吗？</td>
+<td>公开技术发布提供环境扩展、在线 RL 以及结果。公开仓库和模型卡主要提供权重、推理、服务和部分评测；我没有找到可按发布设置重跑的完整 World Engine 与训练流水线，也不把前代 GRPO 细节直接套到 0.5。</td>
+</tr>
+<tr>
+<td>自己跑的小规模 SFT 能说明模型会导航吗？</td>
+<td>它验证了图文到动作 token 的学习和权重更新。导航能力要进一步用未见场景闭环测 SR、SPL 和失败类型。</td>
+</tr>
+<tr>
+<td>全景最佳和单目最佳怎么选？</td>
+<td>先按目标机器已有相机定输入，再比较该条件下的 SR、SPL、路线一致性和端到端延迟。</td>
+</tr>
+<tr>
+<td>HarnessVLN 也会在环境里跑，为什么不算 RL？</td>
+<td>执行反馈用于更新记忆、图谱和当前计划。系统没有用奖励和梯度更新导航策略权重。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>备用讨论题。</strong> 如果在固定的训练预算里只能做一件事，是给现有场景增加更多指令，还是新增不同布局、光照和动态状态的场景？怎么使两个实验的数据量、计算量和测试场景严格可比？</p>
+<p><strong>无人机追问备用。</strong> 官方图 14 的 IndoorUAV-VLN unseen，LightNav 0.5 固定高度零样本为 28.6% SR，另加航空训练数据达到 61.9%。只看 unseen 的平飞路线子集，0.5 和 SimpleVLN 的零样本 SR 都是 38.9%，nDTW 分别是 46.7 和 42.2。单独说清评测子集和训练条件。<a href="https://www.lightorigins.cn/en/blog/lightnav-0.5">官方图 14</a></p>
+<h2 id="原始资料">原始资料</h2>
+<ul>
+<li>Hong 等，<em>SimpleVLN: Towards Simple and Frontier Vision-Language Navigation</em>。<a href="https://arxiv.org/pdf/2610.23203">论文 PDF</a> · <a href="https://github.com/simplevln/SimpleVLN">官方仓库</a></li>
+<li>Light Origins，<em>LightNav-0.5: Scaling Real2Sim2Real with Code as World, Toward General Navigation in the Wild</em>，2026-12-03。<a href="https://www.lightorigins.cn/en/blog/lightnav-0.5">官方发布</a> · <a href="https://github.com/lightorigins/LightNav-0.5">官方仓库</a> · <a href="https://huggingface.co/LightOriginsHQ/LightNav-0.5">模型卡</a></li>
+<li>LightNav-0 前代方法。<a href="https://arxiv.org/abs/2608.30935">arXiv 技术报告</a> · <a href="../cdd0da7104a04ceaa4e3/">本库 LightNav-0 读书笔记</a></li>
+<li>Chen 等，<em>HarnessVLN: Unifying Training-Free Embodied Navigation through an Agent Harness</em>。<a href="https://arxiv.org/pdf/2609.15195v3">论文 v3 PDF</a> · <a href="https://harnessvln.netlify.app/">项目页和视频</a></li>
+<li><a href="../4a48f9489ec4b31915ed/">本库 VLN 项目索引</a></li>
+</ul>
+</article><section class="comments" aria-labelledby="comments-title"><h2 id="comments-title">评论</h2><div id="giscus" data-repo="zhangrun-HIT/run-notes" data-repo-id="R_kgDOWIGJng" data-category="Announcements" data-category-id="DIC_kwDOWIGJns4DMv-p" data-term="note-cd23be82c991f195d543"><button type="button" class="comment-load">加载评论</button></div></section><footer class="page-foot"><a href="#main">回到顶部</a></footer></div></main>
+<aside class="right-rail"><nav class="outline" aria-label="本文大纲"><h2>本文大纲</h2><a class="depth-2" href="#%E9%97%AE%E9%A2%98%E5%9C%A8%E4%B8%8D%E4%BF%AE%E6%94%B9%E5%8E%9F%E7%94%9F%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84%E7%9A%84%E6%83%85%E5%86%B5%E4%B8%8B%E8%83%BD%E5%90%A6%E4%BB%85%E9%80%9A%E8%BF%87%E5%AF%BC%E8%88%AA%E4%BB%BB%E5%8A%A1%E5%BB%BA%E6%A8%A1%E6%95%B0%E6%8D%AE%E6%9E%84%E5%BB%BA%E5%92%8C%E5%90%8E%E8%AE%AD%E7%BB%83%E8%8E%B7%E5%BE%97%E6%9B%B4%E5%BC%BA%E7%9A%84%E8%A7%86%E8%A7%89%E8%AF%AD%E8%A8%80%E5%AF%BC%E8%88%AA%E8%83%BD%E5%8A%9B">问题：在不修改原生多模态大模型架构的情况下，能否仅通过导航任务建模、数据构建和后训练，获得更强的视觉语言导航能力？</a><a class="depth-2" href="#02000500simplevln-%E6%94%B9%E8%BF%9B%E4%B8%80%E5%86%B3%E7%AD%96%E6%8E%A5%E5%8F%A3%E5%92%8C%E7%9F%AD%E5%8E%86%E5%8F%B2">02:00–05:00｜SimpleVLN 改进一：决策接口和短历史</a><a class="depth-2" href="#05000900simplevln-%E6%94%B9%E8%BF%9B%E4%BA%8C%E9%80%90%E6%AD%A5%E6%94%B9%E5%8F%98%E8%AE%AD%E7%BB%83%E4%BF%A1%E5%8F%B7">05:00–09:00｜SimpleVLN 改进二：逐步改变训练信号</a><a class="depth-3" href="#%E5%B7%A6%E4%B8%8Ail--sft-%E7%BB%99%E6%A8%A1%E5%9E%8B%E5%8A%A8%E4%BD%9C%E7%9B%91%E7%9D%A3">左上｜IL / SFT 给模型动作监督</a><a class="depth-3" href="#%E5%B7%A6%E4%B8%8Bdagger-%E8%AE%A9%E8%AE%AD%E7%BB%83%E6%95%B0%E6%8D%AE%E8%A7%81%E5%88%B0%E7%AD%96%E7%95%A5%E8%87%AA%E5%B7%B1%E8%B5%B0%E5%87%BA%E7%9A%84%E8%BD%A8%E8%BF%B9">左下｜DAgger 让训练数据见到策略自己走出的轨迹</a><a class="depth-3" href="#%E5%8F%B3%E4%BE%A7rl-%E7%94%A8%E6%95%B4%E6%AE%B5%E4%BB%BB%E5%8A%A1%E7%9A%84%E7%BB%93%E6%9E%9C%E8%AE%AD%E7%BB%83">右侧｜RL 用整段任务的结果训练</a><a class="depth-2" href="#09001000%E7%94%A8%E5%8D%95%E5%8D%A1-sft-%E5%AE%9E%E4%BE%8B%E6%94%B6%E5%B0%BE">09:00–10:00｜用单卡 SFT 实例收尾</a><a class="depth-2" href="#10001300lightnav-05-%E6%94%B9%E8%BF%9B%E4%B8%80%E4%BB%8E%E6%89%AB%E6%8F%8F%E9%87%8D%E5%BB%BA%E6%89%A9%E5%B1%95%E5%88%B0%E7%A8%8B%E5%BA%8F%E5%8C%96%E4%B8%96%E7%95%8C">10:00–13:00｜LightNav 0.5 改进一：从扫描重建扩展到程序化世界</a><a class="depth-2" href="#13001600lightnav-05-%E6%94%B9%E8%BF%9B%E4%BA%8C%E6%89%A9%E5%A4%A7%E5%9C%A8%E7%BA%BF-rl-%E7%9A%84%E4%BA%A4%E4%BA%92%E7%8E%AF%E5%A2%83">13:00–16:00｜LightNav 0.5 改进二：扩大在线 RL 的交互环境</a><a class="depth-2" href="#16001900lightnav-05-%E6%94%B9%E8%BF%9B%E4%B8%89%E7%9B%B8%E6%9C%BA%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%A1%E4%BB%B6">16:00–19:00｜LightNav 0.5 改进三：相机与机器人条件</a><a class="depth-2" href="#19002400harnessvln%E8%AE%A9-agent-%E6%A0%B9%E6%8D%AE%E8%AF%81%E6%8D%AE%E8%B0%83%E7%94%A8%E5%AF%BC%E8%88%AA%E5%B7%A5%E5%85%B7">19:00–24:00｜HarnessVLN：让 Agent 根据证据调用导航工具</a><a class="depth-3" href="#19002130%E6%B2%BF%E5%9B%BE%E8%B5%B0%E4%B8%80%E5%9C%88">19:00–21:30｜沿图走一圈</a><a class="depth-3" href="#21302230%E4%B8%A4%E5%A5%97%E8%AE%B0%E5%BF%86%E5%88%86%E5%88%AB%E5%9B%9E%E7%AD%94%E4%BB%80%E4%B9%88">21:30–22:30｜两套记忆分别回答什么</a><a class="depth-3" href="#22302400%E8%AF%81%E6%8D%AE%E5%BC%80%E9%94%80%E5%92%8C%E5%AE%9E%E6%9C%BAgh">22:30–24:00｜证据、开销和实机g&#39;h</a><a class="depth-2" href="#24002700%E5%85%88%E6%8C%89%E8%BE%93%E5%85%A5%E6%9D%A1%E4%BB%B6%E8%AF%BB%E6%8C%87%E6%A0%87%E5%86%8D%E5%AF%B9%E7%85%A7%E6%94%B9%E8%BF%9B%E4%BD%8D%E7%BD%AE">24:00–27:00｜先按输入条件读指标，再对照改进位置</a><a class="depth-2" href="#27003000%E6%80%BB%E7%BB%93%E5%92%8C%E9%97%AE%E7%AD%94">27:00–30:00｜总结和问答</a><a class="depth-2" href="#%E5%8E%9F%E5%A7%8B%E8%B5%84%E6%96%99">原始资料</a></nav></aside></div>
+<dialog id="search"><form method="dialog"><label for="query">搜索知识库</label><button aria-label="关闭搜索">关闭</button></form><input id="query" type="search" placeholder="输入标题或正文关键词" autocomplete="off"><ul id="results"></ul></dialog>
+</body></html>
